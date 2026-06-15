@@ -1,0 +1,95 @@
+2026-06-15 18:51:30,873 [ 1] INFO  Unity: LoadingManager start
+2026-06-15 18:51:33,876 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-15 18:51:36,437 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-06-15 18:51:36,438 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-15 18:51:36,440 [ 1] INFO  Unity: DoConnect
+2026-06-15 18:51:36,441 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-15 18:51:36,444 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+
+2026-06-15 18:51:36,446 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-15 18:51:36,497 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-06-15 18:51:36,498 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-15 18:51:36,612 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-15 18:51:37,408 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
+2026-06-15 18:51:37,949 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-15 18:51:37,963 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-15 18:51:37,963 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-15 18:51:37,964 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:(0:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-15 18:51:37,966 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-15 18:51:38,259 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-15 18:51:38,268 [ 1] INFO  Unity: SetPosition:(4072, 3309, 796)
+2026-06-15 18:51:39,008 [ 1] INFO  Unity: MoveForward
+2026-06-15 18:51:39,008 [ 1] INFO  Unity: MoveForward
+2026-06-15 18:51:39,157 [ 1] INFO  Unity: SetDirection:(18, 98, 0)
+2026-06-15 18:51:39,157 [ 1] INFO  Unity: SetDirection:(98, -18, 0)
+2026-06-15 18:51:39,158 [ 1] INFO  Unity: SetPosition:(4072, 3361, 804)
+2026-06-15 18:51:39,260 [ 1] INFO  Unity: SetDirection:(36, 93, 0)
+2026-06-15 18:51:39,260 [ 1] INFO  Unity: SetDirection:(93, -36, 0)
+2026-06-15 18:51:39,326 [ 1] INFO  Unity: SetPosition:(4085, 3410, 804)
+2026-06-15 18:51:39,359 [ 1] INFO  Unity: SetDirection:(55, 84, 0)
+2026-06-15 18:51:39,359 [ 1] INFO  Unity: SetDirection:(84, -55, 0)
+2026-06-15 18:51:39,462 [ 1] INFO  Unity: SetDirection:(71, 71, 0)
+2026-06-15 18:51:39,463 [ 1] INFO  Unity: SetDirection:(71, -71, 0)
+2026-06-15 18:51:39,492 [ 1] INFO  Unity: SetPosition:(4113, 3453, 804)
+2026-06-15 18:51:39,541 [ 1] INFO  Unity: SetDirection:(82, 57, 0)
+2026-06-15 18:51:39,541 [ 1] INFO  Unity: SetDirection:(57, -82, 0)
+2026-06-15 18:51:39,640 [ 1] INFO  Unity: SetDirection:(92, 39, 0)
+2026-06-15 18:51:39,640 [ 1] INFO  Unity: SetDirection:(39, -92, 0)
+2026-06-15 18:51:39,664 [ 1] INFO  Unity: SetPosition:(4154, 3484, 804)
+2026-06-15 18:51:39,724 [ 1] INFO  Unity: SetDirection:(97, 22, 0)
+2026-06-15 18:51:39,724 [ 1] INFO  Unity: SetDirection:(22, -97, 0)
+2026-06-15 18:51:39,830 [ 1] INFO  Unity: SetDirection:(100, 2, 0)
+2026-06-15 18:51:39,830 [ 1] INFO  Unity: SetDirection:(2, -100, 0)
+2026-06-15 18:51:39,831 [ 1] INFO  Unity: SetPosition:(4204, 3499, 804)
+2026-06-15 18:51:39,910 [ 1] INFO  Unity: SetDirection:(99, -16, 0)
+2026-06-15 18:51:39,910 [ 1] INFO  Unity: SetDirection:(-16, -99, 0)
+2026-06-15 18:51:39,997 [ 1] INFO  Unity: SetPosition:(4255, 3495, 804)
+2026-06-15 18:51:40,009 [ 1] INFO  Unity: SetDirection:(93, -36, 0)
+2026-06-15 18:51:40,009 [ 1] INFO  Unity: SetDirection:(-36, -93, 0)
+2026-06-15 18:51:40,113 [ 1] INFO  Unity: SetDirection:(84, -55, 0)
+2026-06-15 18:51:40,113 [ 1] INFO  Unity: SetDirection:(-55, -84, 0)
+2026-06-15 18:51:40,163 [ 1] INFO  Unity: SetPosition:(4302, 3475, 804)
+2026-06-15 18:51:40,208 [ 1] INFO  Unity: SetDirection:(71, -71, 0)
+2026-06-15 18:51:40,208 [ 1] INFO  Unity: SetDirection:(-71, -71, 0)
+2026-06-15 18:51:40,297 [ 1] INFO  Unity: SetDirection:(57, -82, 0)
+2026-06-15 18:51:40,297 [ 1] INFO  Unity: SetDirection:(-82, -57, 0)
+2026-06-15 18:51:40,329 [ 1] INFO  Unity: SetPosition:(4339, 3440, 804)
+2026-06-15 18:51:40,393 [ 1] INFO  Unity: SetDirection:(39, -92, 0)
+2026-06-15 18:51:40,393 [ 1] INFO  Unity: SetDirection:(-92, -39, 0)
+2026-06-15 18:51:40,476 [ 1] INFO  Unity: SetDirection:(22, -97, 0)
+2026-06-15 18:51:40,476 [ 1] INFO  Unity: SetDirection:(-97, -22, 0)
+2026-06-15 18:51:40,495 [ 1] INFO  Unity: SetPosition:(4362, 3394, 804)
+2026-06-15 18:51:40,578 [ 1] INFO  Unity: SetDirection:(2, -100, 0)
+2026-06-15 18:51:40,578 [ 1] INFO  Unity: SetDirection:(-100, -2, 0)
+2026-06-15 18:51:40,661 [ 1] INFO  Unity: SetDirection:(-16, -99, 0)
+2026-06-15 18:51:40,661 [ 1] INFO  Unity: SetDirection:(-99, 16, 0)
+2026-06-15 18:51:40,664 [ 1] INFO  Unity: SetPosition:(4369, 3343, 804)
+2026-06-15 18:51:40,759 [ 1] INFO  Unity: SetDirection:(-35, -94, 0)
+2026-06-15 18:51:40,759 [ 1] INFO  Unity: SetDirection:(-94, 35, 0)
+2026-06-15 18:51:40,831 [ 1] INFO  Unity: SetPosition:(4356, 3293, 804)
+2026-06-15 18:51:40,998 [ 1] INFO  Unity: SetDirection:(-18, -98, 0)
+2026-06-15 18:51:40,999 [ 1] INFO  Unity: SetDirection:(-98, 18, 0)
+2026-06-15 18:51:41,000 [ 1] INFO  Unity: SetPosition:(4338, 3244, 804)
+2026-06-15 18:51:41,096 [ 1] INFO  Unity: SetDirection:(0, -100, 0)
+2026-06-15 18:51:41,097 [ 1] INFO  Unity: SetDirection:(-100, 0, 0)
+2026-06-15 18:51:41,161 [ 1] INFO  Unity: Stop
+2026-06-15 18:51:41,161 [ 1] INFO  Unity: Stop
+2026-06-15 18:51:41,645 [ 1] INFO  Unity: SetDirection:(18, -98, 0)
+2026-06-15 18:51:41,646 [ 1] INFO  Unity: SetDirection:(-98, -18, 0)
+2026-06-15 18:51:41,765 [ 1] INFO  Unity: SetDirection:(37, -93, 0)
+2026-06-15 18:51:41,765 [ 1] INFO  Unity: SetDirection:(-93, -37, 0)
+2026-06-15 18:51:41,861 [ 1] INFO  Unity: SetDirection:(55, -83, 0)
+2026-06-15 18:51:41,861 [ 1] INFO  Unity: SetDirection:(-83, -55, 0)
+2026-06-15 18:51:41,948 [ 1] INFO  Unity: SetDirection:(69, -72, 0)
+2026-06-15 18:51:41,948 [ 1] INFO  Unity: SetDirection:(-72, -69, 0)
+2026-06-15 18:51:42,046 [ 1] INFO  Unity: SetDirection:(82, -57, 0)
+2026-06-15 18:51:42,046 [ 1] INFO  Unity: SetDirection:(-57, -82, 0)
+2026-06-15 18:51:42,136 [ 1] INFO  Unity: SetDirection:(91, -41, 0)
+2026-06-15 18:51:42,136 [ 1] INFO  Unity: SetDirection:(-41, -91, 0)
+2026-06-15 18:51:43,811 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-15 18:51:43,812 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+UnityEngine.Debug:LogWarning(Object)
+Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
+Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:175)
+
+2026-06-15 18:51:43,812 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:0 POS:(4873, 3742, 820) DIR:(-41, -91, 0) SPD:0 
