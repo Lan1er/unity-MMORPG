@@ -1,16 +1,15 @@
-﻿using System;
+﻿using Common;
+using Common.Data;
+using GameServer.Entities;
+using GameServer.Managers;
+using GameServer.Services;
+using Network;
+using SkillBridge.Message;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using SkillBridge.Message;
-
-using Common;
-using Common.Data;
-
-using Network;
-using GameServer.Managers;
-using GameServer.Entities;
 
 namespace GameServer.Models
 {
@@ -81,11 +80,50 @@ namespace GameServer.Models
             message.Response = new NetMessageResponse();
 
             message.Response.mapCharacterEnter = new MapCharacterEnterResponse();
-            message.Response.mapCharacterEnter.mapId = this.Define.ID;
-            message.Response.mapCharacterEnter.Characters.Add(character);
+            message.Response.mapCharacterEnter.mapId = Define.ID;
+            message.Response.mapCharacterEnter.Characters.Add(character);   
 
             byte[] data = PackageHandler.PackMessage(message);
             conn.SendData(data, 0, data.Length);
+        }
+
+        internal void CharacterLeave(Character cha)
+        {
+            Log.InfoFormat("CharacterLeave: Map:{0} characterId:{1}", this.Define.ID, cha.Id);
+            foreach (var kv in this.MapCharacters)
+            {
+                this.SendCharacterLeaveMap(kv.Value.connection, cha);
+            }
+            this.MapCharacters.Remove(cha.Id);
+        }
+
+        private void SendCharacterLeaveMap(NetConnection<NetSession> conn, Character character)
+        {
+            NetMessage message = new NetMessage();
+            message.Response = new NetMessageResponse();
+
+            message.Response.mapCharacterLeave = new MapCharacterLeaveResponse();
+            message.Response.mapCharacterLeave.characterId = character.Id;
+
+            byte[] data = PackageHandler.PackMessage(message);
+            conn.SendData(data, 0, data.Length);
+        }
+
+        internal void UpdateEntity(NEntitySync entity)
+        {
+            foreach (var kv in this.MapCharacters)
+            {
+                if (kv.Value.character.entityId == entity.Id)
+                {
+                    kv.Value.character.Position = entity.Entity.Position;
+                    kv.Value.character.Direction = entity.Entity.Direction;
+                    kv.Value.character.Speed = entity.Entity.Speed;
+                }
+                else
+                {
+                    MapService.Instance.SendEntityUpdate(kv.Value.connection, entity);
+                }
+            }
         }
     }
 }

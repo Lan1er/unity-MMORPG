@@ -1,47 +1,131 @@
-2026-06-15 18:30:23,541 [ 1] INFO  Unity: LoadingManager start
-2026-06-15 18:30:26,560 [ 1] INFO  Unity: DataManager > DataManager()
-2026-06-15 18:30:34,228 [ 1] INFO  Unity: UserRegisterRequest::user :333 psw:333
-2026-06-15 18:30:34,228 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-06-15 18:30:34,231 [ 1] INFO  Unity: DoConnect
-2026-06-15 18:30:34,232 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-15 18:30:34,234 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-06-16 00:57:13,975 [ 1] INFO  Unity: LoadingManager start
+2026-06-16 00:57:17,008 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-16 00:57:19,464 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-06-16 00:57:19,464 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-16 00:57:19,468 [ 1] INFO  Unity: DoConnect
+2026-06-16 00:57:19,469 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-16 00:57:19,470 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-06-15 18:30:34,236 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-06-15 18:30:49,424 [ 1] INFO  Unity: ProcessReceive exception:System.Net.Sockets.SocketException: 远程主机强迫关闭了一个现有的连接。
-
-  at System.Net.Sockets.Socket.Receive (System.Byte[] buffer, Int32 offset, Int32 size, SocketFlags flags) [0x00000] in <filename unknown>:0 
-  at Network.NetClient.ProcessRecv () [0x00084] in F:\unity project\MMORPG\clone\mmorpg\Src\Client\Assets\Scripts\Network\NetClient.cs:340 
-
-2026-06-15 18:30:49,453 [ 1] WARN  Unity: CloseConnection(), errorCode: 1001
-UnityEngine.Debug:LogWarning(Object)
-Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
-Network.NetClient:ProcessRecv() (at Assets/Scripts/Network/NetClient.cs:354)
-Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:434)
-
-2026-06-15 18:30:49,456 [ 1] INFO  Unity: DoConnect
-2026-06-15 18:30:49,457 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-15 18:30:49,457 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
-
-2026-06-15 18:30:51,465 [ 1] WARN  Unity: CloseConnection(), errorCode: 1005
-UnityEngine.Debug:LogWarning(Object)
-Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
-Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:274)
-Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:169)
-Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:315)
-Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:432)
-
-2026-06-15 18:30:51,466 [ 1] ERROR Unity: DoConnect SocketException:[10061,ConnectionRefused,10061]System.Net.Sockets.SocketException: 由于目标计算机积极拒绝，无法连接。
-
-  at System.Net.Sockets.Socket.Connect (System.Net.EndPoint remoteEP, Boolean requireSocketPolicy) [0x00000] in <filename unknown>:0 
-  at System.Net.Sockets.Socket+Worker.Connect () [0x00000] in <filename unknown>:0  
-UnityEngine.Debug:LogErrorFormat(String, Object[])
-Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:276)
-Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:169)
-Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:315)
-Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:432)
-
-2026-06-15 18:30:51,559 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-06-15 18:30:51,559 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+2026-06-16 00:57:19,473 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-16 00:57:21,192 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-06-16 00:57:21,192 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-16 00:57:21,304 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 00:57:22,030 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
+2026-06-16 00:57:22,643 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-16 00:57:22,656 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-16 00:57:22,661 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-16 00:57:22,662 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:(1:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-16 00:57:22,664 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-16 00:57:22,865 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 00:57:24,902 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-16 00:57:24,902 [ 1] INFO  Unity: UserGameLeaveRequest
+2026-06-16 00:57:24,969 [ 1] INFO  Unity: OnGameLeave:Success [None]
+2026-06-16 00:57:24,991 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 00:57:25,257 [ 1] INFO  Unity: SetPosition:(5000, 4000, 769)
+2026-06-16 00:57:25,257 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,769) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,404 [ 1] INFO  Unity: SetPosition:(5000, 4000, 717)
+2026-06-16 00:57:25,404 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,717) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,522 [ 1] INFO  Unity: SetPosition:(5000, 4000, 661)
+2026-06-16 00:57:25,523 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,661) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,621 [ 1] INFO  Unity: SetPosition:(5000, 4000, 603)
+2026-06-16 00:57:25,622 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,603) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,701 [ 1] INFO  Unity: SetPosition:(5000, 4000, 547)
+2026-06-16 00:57:25,701 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,547) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,787 [ 1] INFO  Unity: SetPosition:(5000, 4000, 484)
+2026-06-16 00:57:25,788 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,484) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,856 [ 1] INFO  Unity: SetPosition:(5000, 4000, 429)
+2026-06-16 00:57:25,856 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,429) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,919 [ 1] INFO  Unity: SetPosition:(5000, 4000, 369)
+2026-06-16 00:57:25,919 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,369) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:25,987 [ 1] INFO  Unity: SetPosition:(5000, 4000, 305)
+2026-06-16 00:57:25,987 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,305) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,040 [ 1] INFO  Unity: SetPosition:(5000, 4000, 254)
+2026-06-16 00:57:26,040 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,254) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,090 [ 1] INFO  Unity: SetPosition:(5000, 4000, 201)
+2026-06-16 00:57:26,090 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,201) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,141 [ 1] INFO  Unity: SetPosition:(5000, 4000, 145)
+2026-06-16 00:57:26,142 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,145) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,192 [ 1] INFO  Unity: SetPosition:(5000, 4000, 87)
+2026-06-16 00:57:26,193 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,87) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,241 [ 1] INFO  Unity: SetPosition:(5000, 4000, 26)
+2026-06-16 00:57:26,242 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,26) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,291 [ 1] INFO  Unity: SetPosition:(5000, 4000, -37)
+2026-06-16 00:57:26,292 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-37) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,341 [ 1] INFO  Unity: SetPosition:(5000, 4000, -103)
+2026-06-16 00:57:26,341 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-103) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,391 [ 1] INFO  Unity: SetPosition:(5000, 4000, -171)
+2026-06-16 00:57:26,391 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-171) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,443 [ 1] INFO  Unity: SetPosition:(5000, 4000, -242)
+2026-06-16 00:57:26,444 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-242) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,487 [ 1] INFO  Unity: SetPosition:(5000, 4000, -315)
+2026-06-16 00:57:26,487 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-315) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,561 [ 1] INFO  Unity: SetPosition:(5000, 4000, -416)
+2026-06-16 00:57:26,561 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-416) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,589 [ 1] INFO  Unity: SetPosition:(5000, 4000, -468)
+2026-06-16 00:57:26,589 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-468) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,625 [ 1] INFO  Unity: SetPosition:(5000, 4000, -521)
+2026-06-16 00:57:26,626 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-521) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,653 [ 1] INFO  Unity: SetPosition:(5000, 4000, -576)
+2026-06-16 00:57:26,654 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-576) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,692 [ 1] INFO  Unity: SetPosition:(5000, 4000, -631)
+2026-06-16 00:57:26,692 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-631) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,720 [ 1] INFO  Unity: SetPosition:(5000, 4000, -688)
+2026-06-16 00:57:26,720 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-688) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,755 [ 1] INFO  Unity: SetPosition:(5000, 4000, -746)
+2026-06-16 00:57:26,756 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-746) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,793 [ 1] INFO  Unity: SetPosition:(5000, 4000, -805)
+2026-06-16 00:57:26,794 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-805) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,824 [ 1] INFO  Unity: SetPosition:(5000, 4000, -864)
+2026-06-16 00:57:26,825 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-864) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,859 [ 1] INFO  Unity: SetPosition:(5000, 4000, -925)
+2026-06-16 00:57:26,859 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-925) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,887 [ 1] INFO  Unity: SetPosition:(5000, 4000, -988)
+2026-06-16 00:57:26,887 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-988) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,928 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1051)
+2026-06-16 00:57:26,929 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1051) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,959 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1115)
+2026-06-16 00:57:26,960 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1115) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:26,991 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1180)
+2026-06-16 00:57:26,992 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1180) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,021 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1247)
+2026-06-16 00:57:27,021 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1247) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,057 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1315)
+2026-06-16 00:57:27,058 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1315) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,088 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1383)
+2026-06-16 00:57:27,088 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1383) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,121 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1453)
+2026-06-16 00:57:27,122 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1453) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,156 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1524)
+2026-06-16 00:57:27,156 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1524) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,194 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1596)
+2026-06-16 00:57:27,194 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1596) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,227 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1669)
+2026-06-16 00:57:27,227 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1669) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,257 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1743)
+2026-06-16 00:57:27,257 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1743) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,292 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1818)
+2026-06-16 00:57:27,292 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1818) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,322 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1895)
+2026-06-16 00:57:27,322 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1895) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,358 [ 1] INFO  Unity: SetPosition:(5000, 4000, -1972)
+2026-06-16 00:57:27,358 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-1972) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,390 [ 1] INFO  Unity: SetPosition:(5000, 4000, -2051)
+2026-06-16 00:57:27,391 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-2051) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,424 [ 1] INFO  Unity: SetPosition:(5000, 4000, -2130)
+2026-06-16 00:57:27,424 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-2130) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,456 [ 1] INFO  Unity: SetPosition:(5000, 4000, -2211)
+2026-06-16 00:57:27,457 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-2211) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,488 [ 1] INFO  Unity: SetPosition:(5000, 4000, -2293)
+2026-06-16 00:57:27,489 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-2293) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,527 [ 1] INFO  Unity: SetPosition:(5000, 4000, -2376)
+2026-06-16 00:57:27,528 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-2376) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,560 [ 1] INFO  Unity: SetPosition:(5000, 4000, -2460)
+2026-06-16 00:57:27,561 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-2460) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,590 [ 1] INFO  Unity: SetPosition:(5000, 4000, -2545)
+2026-06-16 00:57:27,591 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,-2545) DIR:(100,0,0) SPD:0
+2026-06-16 00:57:27,635 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(5000, 4000, -2545) DIR:(100, 0, 0) SPD:0 
+2026-06-16 00:57:27,635 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-16 00:57:27,635 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
 Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:175)

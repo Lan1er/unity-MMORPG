@@ -1,23 +1,57 @@
-2026-06-15 18:51:04,611 [ 1] INFO  Unity: LoadingManager start
-2026-06-15 18:51:07,615 [ 1] INFO  Unity: DataManager > DataManager()
-2026-06-15 18:51:11,385 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-06-15 18:51:11,385 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-06-15 18:51:11,388 [ 1] INFO  Unity: DoConnect
-2026-06-15 18:51:11,389 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-15 18:51:11,391 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-06-16 01:03:42,696 [ 1] INFO  Unity: LoadingManager start
+2026-06-16 01:03:45,715 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-16 01:03:48,856 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-06-16 01:03:48,857 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-16 01:03:48,860 [ 1] INFO  Unity: DoConnect
+2026-06-16 01:03:48,861 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-16 01:03:48,862 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-06-15 18:51:11,395 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-06-15 18:51:12,643 [ 1] INFO  Unity: OnLogin:Failed [用户不存在]
-2026-06-15 18:51:18,971 [ 1] INFO  Unity: UserRegisterRequest::user :111 psw:111
-2026-06-15 18:51:19,306 [ 1] INFO  Unity: OnUserRegister:Success [None]
-2026-06-15 18:51:21,306 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-06-15 18:51:21,348 [ 1] INFO  Unity: OnLogin:Success [None]
-2026-06-15 18:51:21,349 [ 1] INFO  Unity: LoadLevel: CharSelect
-2026-06-15 18:51:21,499 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-15 18:51:26,229 [ 1] INFO  Unity: UserCreateCharacterRequest::name :111 class:Warrior
-2026-06-15 18:51:26,269 [ 1] INFO  Unity: OnUserCreateCharacter:Success [None]
-2026-06-15 18:51:28,939 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-06-15 18:51:28,939 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+2026-06-16 01:03:48,865 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-16 01:03:50,500 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-06-16 01:03:50,501 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-16 01:03:50,614 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 01:03:51,729 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
+2026-06-16 01:03:52,264 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-16 01:03:52,289 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-16 01:03:52,289 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-16 01:03:52,290 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:(1:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-16 01:03:52,292 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-16 01:03:52,505 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 01:03:54,127 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-16 01:03:54,128 [ 1] INFO  Unity: UserGameLeaveRequest
+2026-06-16 01:03:54,200 [ 1] INFO  Unity: OnMapCharacterLeave: CharID: 1
+2026-06-16 01:03:54,201 [ 1] INFO  Unity: RemoveCharacter: 1
+2026-06-16 01:03:54,203 [ 1] INFO  Unity: OnGameLeave:Success [None]
+2026-06-16 01:03:54,203 [ 1] ERROR Unity: Can't destroy Transform component of 'Character_1_111'. If you want to destroy the game object, please call 'Destroy' on the game object instead. Destroying the transform component is not allowed.
+
+2026-06-16 01:03:54,203 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(5000, 4000, 820) DIR:(100, 0, 0) SPD:0 
+2026-06-16 01:03:54,224 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 01:04:13,360 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
+2026-06-16 01:04:14,045 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-16 01:04:14,053 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-16 01:04:14,054 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-16 01:04:14,054 [ 1] INFO  Unity: AddCharacter:2:111 Map:1 Entity:(2:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-16 01:04:14,055 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-16 01:04:14,262 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 01:04:16,229 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-16 01:04:16,230 [ 1] INFO  Unity: UserGameLeaveRequest
+2026-06-16 01:04:16,302 [ 1] INFO  Unity: OnMapCharacterLeave: CharID: 2
+2026-06-16 01:04:16,303 [ 1] INFO  Unity: RemoveCharacter: 2
+2026-06-16 01:04:16,303 [ 1] INFO  Unity: OnGameLeave:Success [None]
+2026-06-16 01:04:16,303 [ 1] ERROR Unity: Can't destroy Transform component of 'Character_2_111'. If you want to destroy the game object, please call 'Destroy' on the game object instead. Destroying the transform component is not allowed.
+
+2026-06-16 01:04:16,304 [ 1] INFO  Unity: Character_2_111 OnDestroy :ID:2 POS:(5000, 4000, 820) DIR:(100, 0, 0) SPD:0 
+2026-06-16 01:04:16,331 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 01:04:19,277 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
+2026-06-16 01:04:19,847 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-16 01:04:19,858 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-16 01:04:19,859 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-16 01:04:19,860 [ 1] INFO  Unity: AddCharacter:3:111 Map:1 Entity:(3:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-16 01:04:19,861 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-16 01:04:20,075 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-16 01:04:22,125 [ 1] INFO  Unity: Character_3_111 OnDestroy :ID:3 POS:(5000, 4000, 820) DIR:(100, 0, 0) SPD:0 
+2026-06-16 01:04:22,125 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-16 01:04:22,125 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
 Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:175)
