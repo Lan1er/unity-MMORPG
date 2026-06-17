@@ -4,15 +4,16 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class UIMainCity : MonoBehaviour {
+public class UIMain : MonoSingleton<UIMain>
+{
 
     public Text avatarName;
     public Text avatarLevel;
 
 	// Use this for initialization
-	void Start () {
+	protected override void OnStart () 
+    {
         this.UpdateAvatar();
-
 	}
 
     void UpdateAvatar()
