@@ -32,4 +32,15 @@ public class UIMain : MonoSingleton<UIMain>
         Services.UserService.Instance.SendGameLeave();
     }
 
+    public void OnClickTest()
+    {
+        UITest test = UIManager.Instance.Show<UITest>();
+        test.SetTitle("这是一个测试UI");
+        test.OnClose += Test_OnClose;
+    }
+
+    private void Test_OnClose(UIWindow sender, UIWindow.WindowResult result)
+    {
+        MessageBox.Show("点击了对话框的：" + result, "对话框结果");
+    }
 }

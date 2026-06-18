@@ -1,64 +1,63 @@
-2026-06-17 16:29:03,441 [ 1] INFO  Unity: LoadingManager start
-2026-06-17 16:29:06,875 [ 1] INFO  Unity: DataManager > DataManager()
-2026-06-17 16:29:10,464 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-06-17 16:29:10,470 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-06-17 16:29:10,480 [ 1] INFO  Unity: DoConnect
-2026-06-17 16:29:10,481 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-17 16:29:10,491 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-06-18 18:23:42,043 [ 1] INFO  Unity: LoadingManager start
+2026-06-18 18:23:45,046 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-18 18:23:47,557 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-06-18 18:23:47,558 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-18 18:23:47,560 [ 1] INFO  Unity: DoConnect
+2026-06-18 18:23:47,562 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-18 18:23:47,564 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-06-17 16:29:10,504 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-06-17 16:29:10,674 [ 1] INFO  Unity: OnLogin:Success [None]
-2026-06-17 16:29:10,679 [ 1] INFO  Unity: LoadLevel: CharSelect
-2026-06-17 16:29:10,829 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-17 16:29:11,841 [ 1] INFO  Unity: Select Char:[2]222[Archer]
-2026-06-17 16:29:12,596 [ 1] INFO  Unity: UserGameEnterRequest::characterId :1
-2026-06-17 16:29:12,615 [ 1] INFO  Unity: OnGameEnter:Success [None]
-2026-06-17 16:29:12,616 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
-2026-06-17 16:29:12,620 [ 1] INFO  Unity: AddCharacter:3:222 Map:1 Entity:(3:pos:(5000,4000,820),dir:(100,0,0),spd:0
-2026-06-17 16:29:12,627 [ 1] INFO  Unity: LoadLevel: MainCity
-2026-06-17 16:29:12,832 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+2026-06-18 18:23:47,565 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-18 18:23:49,497 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-06-18 18:23:49,497 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-18 18:23:49,623 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-18 18:23:50,439 [ 1] INFO  Unity: Select Char:[2]222[Archer]
+2026-06-18 18:23:50,841 [ 1] INFO  Unity: UserGameEnterRequest::characterId :1
+2026-06-18 18:23:50,860 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-18 18:23:50,860 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-18 18:23:50,861 [ 1] INFO  Unity: AddCharacter:1:222 Map:1 Entity:(1:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-18 18:23:50,862 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-18 18:23:51,091 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
 
-2026-06-17 16:29:12,914 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-17 16:32:52,935 [ 1] INFO  Unity: ProcessReceive exception:System.Net.Sockets.SocketException: 远程主机强迫关闭了一个现有的连接。
-
-  at System.Net.Sockets.Socket.Receive (System.Byte[] buffer, Int32 offset, Int32 size, SocketFlags flags) [0x00000] in <filename unknown>:0 
-  at Network.NetClient.ProcessRecv () [0x00084] in F:\unity project\MMORPG\mymmorpg\Src\Client\Assets\Scripts\Network\NetClient.cs:340 
-
-2026-06-17 16:32:52,935 [ 1] WARN  Unity: CloseConnection(), errorCode: 1001
+2026-06-18 18:23:51,162 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-18 18:23:51,473 [ 1] INFO  Unity: MoveForward
+2026-06-18 18:23:51,475 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(100,0,0) SPD:300
+2026-06-18 18:23:51,655 [ 1] INFO  Unity: SetDirection:(98, -18, 0)
+2026-06-18 18:23:51,656 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5055,4000,820) DIR:(98,-18,0) SPD:300
+2026-06-18 18:23:51,760 [ 1] INFO  Unity: SetDirection:(94, -35, 0)
+2026-06-18 18:23:51,760 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5085,3994,820) DIR:(94,-35,0) SPD:300
+2026-06-18 18:23:51,840 [ 1] INFO  Unity: SetDirection:(86, -51, 0)
+2026-06-18 18:23:51,840 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5110,3984,820) DIR:(86,-51,0) SPD:300
+2026-06-18 18:23:51,922 [ 1] INFO  Unity: SetDirection:(76, -65, 0)
+2026-06-18 18:23:51,922 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5130,3969,820) DIR:(76,-65,0) SPD:300
+2026-06-18 18:23:52,004 [ 1] INFO  Unity: SetDirection:(63, -77, 0)
+2026-06-18 18:23:52,004 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5150,3954,820) DIR:(63,-77,0) SPD:300
+2026-06-18 18:23:52,089 [ 1] INFO  Unity: SetDirection:(49, -87, 0)
+2026-06-18 18:23:52,089 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5165,3934,820) DIR:(49,-87,0) SPD:300
+2026-06-18 18:23:52,174 [ 1] INFO  Unity: SetDirection:(33, -94, 0)
+2026-06-18 18:23:52,174 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5175,3914,820) DIR:(33,-94,0) SPD:300
+2026-06-18 18:23:52,256 [ 1] INFO  Unity: SetDirection:(16, -99, 0)
+2026-06-18 18:23:52,256 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5185,3889,820) DIR:(16,-99,0) SPD:300
+2026-06-18 18:23:52,355 [ 1] INFO  Unity: SetDirection:(-5, -100, 0)
+2026-06-18 18:23:52,355 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5191,3859,820) DIR:(-5,-100,0) SPD:300
+2026-06-18 18:23:52,460 [ 1] INFO  Unity: SetDirection:(-25, -97, 0)
+2026-06-18 18:23:52,460 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5191,3829,820) DIR:(-25,-97,0) SPD:300
+2026-06-18 18:23:52,574 [ 1] INFO  Unity: SetDirection:(-42, -91, 0)
+2026-06-18 18:23:52,575 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5184,3794,820) DIR:(-42,-91,0) SPD:300
+2026-06-18 18:23:53,079 [ 1] INFO  Unity: SetDirection:(-57, -82, 0)
+2026-06-18 18:23:53,079 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5124,3644,820) DIR:(-57,-82,0) SPD:300
+2026-06-18 18:23:53,229 [ 1] INFO  Unity: SetDirection:(-72, -69, 0)
+2026-06-18 18:23:53,229 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5097,3608,820) DIR:(-72,-69,0) SPD:300
+2026-06-18 18:23:53,927 [ 1] INFO  Unity: SetDirection:(-83, -55, 0)
+2026-06-18 18:23:53,927 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4929,3482,820) DIR:(-83,-55,0) SPD:300
+2026-06-18 18:23:54,980 [ 1] FATAL Unity: <log4net.Error>Exception during StringFormat: Input string was not in a correct format. <format>{0
+{1}</format><args>{NullReferenceException: Object reference not set to an instance of an object, Managers.NPCManager.Interactive (Common.Data.NpcDefine npc) (at Assets/Scripts/Managers/NPCManager.cs:43)
+NpcController+<DoInteractive>c__Iterator1.MoveNext () (at Assets/Scripts/GameObject/NpcController.cs:65)
+UnityEngine.SetupCoroutine.InvokeMoveNext (IEnumerator enumerator, IntPtr returnValueAddress) (at C:/buildslave/unity/build/Runtime/Export/Coroutines.cs:17)
+}</args></log4net.Error>
+2026-06-18 18:25:44,204 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-18 18:25:44,204 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
-Network.NetClient:ProcessRecv() (at Assets/Scripts/Network/NetClient.cs:354)
-Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:434)
+Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:175)
 
-2026-06-17 16:32:52,941 [ 1] INFO  Unity: DoConnect
-2026-06-17 16:32:52,941 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-17 16:32:52,943 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
-
-2026-06-17 16:32:54,980 [ 1] WARN  Unity: CloseConnection(), errorCode: 1005
-UnityEngine.Debug:LogWarning(Object)
-Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
-Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:274)
-Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:169)
-Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:315)
-Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:432)
-
-2026-06-17 16:32:54,980 [ 1] ERROR Unity: DoConnect SocketException:[10061,ConnectionRefused,10061]System.Net.Sockets.SocketException: 由于目标计算机积极拒绝，无法连接。
-
-  at System.Net.Sockets.Socket.Connect (System.Net.EndPoint remoteEP, Boolean requireSocketPolicy) [0x00000] in <filename unknown>:0 
-  at System.Net.Sockets.Socket+Worker.Connect () [0x00000] in <filename unknown>:0  
-UnityEngine.Debug:LogErrorFormat(String, Object[])
-Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:276)
-Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:169)
-Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:315)
-Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:432)
-
-2026-06-17 16:41:48,592 [ 1] WARN  Unity: Assets/Scripts/GameObject/MainPlayerCamera.cs(8,19): warning CS0108: `MainPlayerCamera.camera' hides inherited member `UnityEngine.Component.camera'. Use the new keyword if hiding was intended
-
-2026-06-17 16:41:48,593 [ 1] WARN  Unity: Assets/Scripts/GameObject/EntityController.cs(20,16): warning CS0649: Field `EntityController.rotation' is never assigned to, and will always have its default value
-
-2026-06-17 16:41:48,593 [ 1] WARN  Unity: Assets/Scripts/GameObject/EntityController.cs(23,16): warning CS0414: The private field `EntityController.lastRotation' is assigned but its value is never used
-
-2026-06-17 16:41:48,593 [ 1] WARN  Unity: Assets/Scripts/GameObject/PlayerInputController.cs(111,11): warning CS0414: The private field `PlayerInputController.lastSync' is assigned but its value is never used
-
-2026-06-17 16:41:48,593 [ 1] WARN  Unity: Assets/Editor/MapTools.cs(23,32): warning CS0219: The variable `allTeleporters' is assigned but its value is never used
-
+2026-06-18 18:25:44,207 [ 1] INFO  Unity: Character_1_222 OnDestroy :ID:1 POS:(4677, 3293, 820) DIR:(-83, -55, 0) SPD:300 
