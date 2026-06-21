@@ -43,4 +43,9 @@ public class UIMain : MonoSingleton<UIMain>
     {
         MessageBox.Show("点击了对话框的：" + result, "对话框结果");
     }
+
+    public void OnClickBag()
+    {
+        UIManager.Instance.Show<UIBag>();
+    }
 }

@@ -1,7 +1,30 @@
-2026-06-18 18:43:19,966 [ 1] INFO  Unity: LoadingManager start
-2026-06-18 18:43:23,616 [ 1] INFO  Unity: DataManager > DataManager()
-2026-06-18 18:43:32,489 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-06-18 18:43:32,492 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+2026-06-21 19:48:21,917 [ 1] INFO  Unity: LoadingManager start
+2026-06-21 19:48:24,921 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-21 19:48:27,238 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-06-21 19:48:27,239 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-21 19:48:27,241 [ 1] INFO  Unity: DoConnect
+2026-06-21 19:48:27,242 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-21 19:48:27,244 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+
+2026-06-21 19:48:27,247 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-21 19:48:27,302 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-06-21 19:48:27,302 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-21 19:48:27,420 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-21 19:48:28,013 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
+2026-06-21 19:48:28,512 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-21 19:48:28,526 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-21 19:48:28,527 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 200]
+2026-06-21 19:48:28,527 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 100]
+2026-06-21 19:48:28,528 [ 1] INFO  Unity: ItemManager:Init[Id:3,Count: 150]
+2026-06-21 19:48:28,529 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-21 19:48:28,530 [ 1] INFO  Unity: AddCharacter:2:111 Map:1 Entity:(2:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-21 19:48:28,531 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-21 19:48:28,776 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+
+2026-06-21 19:48:28,839 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-21 19:48:37,023 [ 1] INFO  Unity: Character_2_111 OnDestroy :ID:2 POS:(5000, 4000, 820) DIR:(100, 0, 0) SPD:0 
+2026-06-21 19:48:37,025 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-21 19:48:37,025 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
 Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:175)
