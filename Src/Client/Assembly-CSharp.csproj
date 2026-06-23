@@ -73,13 +73,16 @@
      <Compile Include="Assets\Scripts\Managers\ItemManager.cs" />
      <Compile Include="Assets\Scripts\Managers\MinimapManager.cs" />
      <Compile Include="Assets\Scripts\Managers\NPCManager.cs" />
+     <Compile Include="Assets\Scripts\Managers\ShopManager.cs" />
      <Compile Include="Assets\Scripts\Managers\TestManager.cs" />
      <Compile Include="Assets\Scripts\Models\BagItem.cs" />
      <Compile Include="Assets\Scripts\Models\Item.cs" />
      <Compile Include="Assets\Scripts\Models\User.cs" />
      <Compile Include="Assets\Scripts\Network\NetClient.cs" />
+     <Compile Include="Assets\Scripts\Scene\SceneManager.cs" />
+     <Compile Include="Assets\Scripts\Services\ItemService.cs" />
      <Compile Include="Assets\Scripts\Services\MapService.cs" />
-     <Compile Include="Assets\Scripts\Services\Scene\SceneManager.cs" />
+     <Compile Include="Assets\Scripts\Services\StatusService.cs" />
      <Compile Include="Assets\Scripts\Services\UserService.cs" />
      <Compile Include="Assets\Scripts\UI\Bag\UIBag.cs" />
      <Compile Include="Assets\Scripts\UI\MessageBox.cs" />
@@ -96,6 +99,8 @@
      <Compile Include="Assets\Scripts\UI\UIMessageBox.cs" />
      <Compile Include="Assets\Scripts\UI\UINameBar.cs" />
      <Compile Include="Assets\Scripts\UI\UIRegister.cs" />
+     <Compile Include="Assets\Scripts\UI\UIShop.cs" />
+     <Compile Include="Assets\Scripts\UI\UIShopItem.cs" />
      <Compile Include="Assets\Scripts\UI\UITest.cs" />
      <Compile Include="Assets\Scripts\UI\UIWindow.cs" />
      <Compile Include="Assets\Scripts\UI\UIWorldElement.cs" />

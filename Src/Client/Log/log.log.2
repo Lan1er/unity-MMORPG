@@ -1,31 +1,93 @@
-2026-06-21 19:55:44,884 [ 1] INFO  Unity: LoadingManager start
-2026-06-21 19:55:47,888 [ 1] INFO  Unity: DataManager > DataManager()
-2026-06-21 19:55:50,419 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-06-21 19:55:50,420 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-06-21 19:55:50,423 [ 1] INFO  Unity: DoConnect
-2026-06-21 19:55:50,424 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-21 19:55:50,426 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-06-23 11:49:37,814 [ 1] INFO  Unity: LoadingManager start
+2026-06-23 11:49:40,819 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-23 11:49:43,687 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-06-23 11:49:43,688 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-23 11:49:43,692 [ 1] INFO  Unity: DoConnect
+2026-06-23 11:49:43,693 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-23 11:49:43,696 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-06-21 19:55:50,429 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-06-21 19:55:52,015 [ 1] INFO  Unity: OnLogin:Success [None]
-2026-06-21 19:55:52,016 [ 1] INFO  Unity: LoadLevel: CharSelect
-2026-06-21 19:55:52,130 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-21 19:55:53,860 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
-2026-06-21 19:55:54,391 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
-2026-06-21 19:55:54,505 [ 1] INFO  Unity: OnGameEnter:Success [None]
-2026-06-21 19:55:54,506 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 200]
-2026-06-21 19:55:54,506 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 100]
-2026-06-21 19:55:54,507 [ 1] INFO  Unity: ItemManager:Init[Id:3,Count: 150]
-2026-06-21 19:55:54,513 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
-2026-06-21 19:55:54,514 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:(1:pos:(5000,4000,820),dir:(100,0,0),spd:0
-2026-06-21 19:55:54,515 [ 1] INFO  Unity: LoadLevel: MainCity
-2026-06-21 19:55:54,733 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+2026-06-23 11:49:43,699 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-23 11:49:55,911 [ 1] INFO  Unity: ProcessReceive exception:System.Net.Sockets.SocketException: 远程主机强迫关闭了一个现有的连接。
 
-2026-06-21 19:55:54,812 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-21 19:56:16,645 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(5000, 4000, 820) DIR:(100, 0, 0) SPD:0 
-2026-06-21 19:56:16,645 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-06-21 19:56:16,646 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+  at System.Net.Sockets.Socket.Receive (System.Byte[] buffer, Int32 offset, Int32 size, SocketFlags flags) [0x00000] in <filename unknown>:0 
+  at Network.NetClient.ProcessRecv () [0x00084] in F:\unity project\MMORPG\mymmorpg\Src\Client\Assets\Scripts\Network\NetClient.cs:337 
+
+2026-06-23 11:49:55,939 [ 1] WARN  Unity: CloseConnection(), errorCode: 1001
 UnityEngine.Debug:LogWarning(Object)
-Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:180)
-Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:175)
+Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
+Network.NetClient:ProcessRecv() (at Assets/Scripts/Network/NetClient.cs:351)
+Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:431)
+
+2026-06-23 11:49:55,942 [ 1] INFO  Unity: DoConnect
+2026-06-23 11:49:55,942 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-23 11:49:55,942 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+
+2026-06-23 11:49:57,979 [ 1] WARN  Unity: CloseConnection(), errorCode: 1005
+UnityEngine.Debug:LogWarning(Object)
+Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
+Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:271)
+Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:166)
+Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:312)
+Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:429)
+
+2026-06-23 11:49:57,983 [ 1] ERROR Unity: DoConnect SocketException:[10061,ConnectionRefused,10061]System.Net.Sockets.SocketException: 由于目标计算机积极拒绝，无法连接。
+
+  at System.Net.Sockets.Socket.Connect (System.Net.EndPoint remoteEP, Boolean requireSocketPolicy) [0x00000] in <filename unknown>:0 
+  at System.Net.Sockets.Socket+Worker.Connect () [0x00000] in <filename unknown>:0  
+UnityEngine.Debug:LogErrorFormat(String, Object[])
+Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:273)
+Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:166)
+Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:312)
+Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:429)
+
+2026-06-23 11:49:57,989 [ 1] INFO  Unity: DoConnect
+2026-06-23 11:49:57,989 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-23 11:49:57,990 [ 1] INFO  Unity: Connect[1] to server 127.0.0.1:8000
+
+2026-06-23 11:50:00,014 [ 1] WARN  Unity: CloseConnection(), errorCode: 1005
+UnityEngine.Debug:LogWarning(Object)
+Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
+Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:271)
+Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:166)
+Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:312)
+Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:429)
+
+2026-06-23 11:50:00,015 [ 1] ERROR Unity: DoConnect SocketException:[10061,ConnectionRefused,10061]System.Net.Sockets.SocketException: 由于目标计算机积极拒绝，无法连接。
+
+  at System.Net.Sockets.Socket.Connect (System.Net.EndPoint remoteEP, Boolean requireSocketPolicy) [0x00000] in <filename unknown>:0 
+  at System.Net.Sockets.Socket+Worker.Connect () [0x00000] in <filename unknown>:0  
+UnityEngine.Debug:LogErrorFormat(String, Object[])
+Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:273)
+Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:166)
+Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:312)
+Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:429)
+
+2026-06-23 11:50:00,020 [ 1] INFO  Unity: DoConnect
+2026-06-23 11:50:00,021 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-23 11:50:00,021 [ 1] INFO  Unity: Connect[2] to server 127.0.0.1:8000
+
+2026-06-23 11:50:02,051 [ 1] WARN  Unity: CloseConnection(), errorCode: 1005
+UnityEngine.Debug:LogWarning(Object)
+Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
+Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:271)
+Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:166)
+Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:312)
+Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:429)
+
+2026-06-23 11:50:02,052 [ 1] ERROR Unity: DoConnect SocketException:[10061,ConnectionRefused,10061]System.Net.Sockets.SocketException: 由于目标计算机积极拒绝，无法连接。
+
+  at System.Net.Sockets.Socket.Connect (System.Net.EndPoint remoteEP, Boolean requireSocketPolicy) [0x00000] in <filename unknown>:0 
+  at System.Net.Sockets.Socket+Worker.Connect () [0x00000] in <filename unknown>:0  
+UnityEngine.Debug:LogErrorFormat(String, Object[])
+Network.NetClient:DoConnect() (at Assets/Scripts/Network/NetClient.cs:273)
+Network.NetClient:Connect(Int32) (at Assets/Scripts/Network/NetClient.cs:166)
+Network.NetClient:KeepConnect() (at Assets/Scripts/Network/NetClient.cs:312)
+Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:429)
+
+2026-06-23 11:50:02,052 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :1 reason:Cannot connect to server
+2026-06-23 11:50:09,897 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-23 11:50:09,897 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+UnityEngine.Debug:LogWarning(Object)
+Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
+Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:172)
 
