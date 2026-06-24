@@ -11,18 +11,21 @@ namespace Models
         public int Id; 
         public int Count;
         public ItemDefine Define;
+        public EquipDefine EquipInfo;   
 
         public Item(NItemInfo item):
             this(item.Id,item.Count)
         {
+
         }
 
 
-        public Item(int Id,int Count)
+        public Item(int id,int count)
         {
-            this.Id = Id;
-            this.Count = Count;
-            this.Define = DataManager.Instance.Items[this.Id];    
+            this.Id = id;
+            this.Count = count;
+            DataManager.Instance.Items.TryGetValue(this.Id ,out this.Define);
+            DataManager.Instance.Equips.TryGetValue(this.Id ,out this.EquipInfo);
         }
 
         public override string ToString()

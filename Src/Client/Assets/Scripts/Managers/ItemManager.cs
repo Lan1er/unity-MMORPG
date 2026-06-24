@@ -15,7 +15,7 @@ namespace Managers
 		internal void Init(List<NItemInfo> items)
 		{
 			this.Items.Clear();
-			foreach(var info  in items)
+			foreach(var info in items)
 			{
 				Item item = new Item(info);
 				this.Items.Add(item.Id, item);
