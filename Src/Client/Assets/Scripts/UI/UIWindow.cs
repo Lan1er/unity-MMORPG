@@ -34,8 +34,12 @@ public abstract class UIWindow : MonoBehaviour
     {
         this.Close(WindowResult.Yes);
     }
+    public virtual void OnNoClick()
+    {
+        this.Close();
+    }
 
-	void OnMouseDown()
+    void OnMouseDown()
 	{
 		Debug.LogFormat(this.name + "Clicked");
 	}

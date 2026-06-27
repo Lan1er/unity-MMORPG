@@ -1,84 +1,36 @@
-2026-06-24 16:14:05,313 [ 1] INFO  Unity: LoadingManager start
-2026-06-24 16:14:08,617 [ 1] INFO  Unity: DataManager > DataManager()
-2026-06-24 16:14:20,008 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-06-24 16:14:20,016 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-06-24 16:14:20,028 [ 1] INFO  Unity: DoConnect
-2026-06-24 16:14:20,029 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-24 16:14:20,039 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-06-27 21:32:54,755 [ 1] INFO  Unity: LoadingManager start
+2026-06-27 21:32:57,765 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-27 21:33:00,085 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-06-27 21:33:00,086 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-27 21:33:00,089 [ 1] INFO  Unity: DoConnect
+2026-06-27 21:33:00,090 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-27 21:33:00,092 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-06-24 16:14:20,053 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-06-24 16:14:22,565 [ 1] INFO  Unity: OnLogin:Success [None]
-2026-06-24 16:14:22,570 [ 1] INFO  Unity: LoadLevel: CharSelect
-2026-06-24 16:14:22,742 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-24 16:14:23,958 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
-2026-06-24 16:14:24,303 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
-2026-06-24 16:14:25,248 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
-2026-06-24 16:14:28,097 [ 1] INFO  Unity: OnGameEnter:Success [None]
-2026-06-24 16:14:33,146 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
-2026-06-24 16:14:33,147 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
-2026-06-24 16:14:33,167 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
-2026-06-24 16:14:33,172 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:(1:pos:(5000,4000,820),dir:(100,0,0),spd:0
-2026-06-24 16:14:33,180 [ 1] INFO  Unity: LoadLevel: MainCity
-2026-06-24 16:14:33,412 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+2026-06-27 21:33:00,094 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-27 21:33:00,158 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-06-27 21:33:00,159 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-27 21:33:00,281 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-27 21:33:01,187 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
+2026-06-27 21:33:01,640 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-27 21:33:01,658 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-27 21:33:01,659 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
+2026-06-27 21:33:01,659 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
+2026-06-27 21:33:01,660 [ 1] INFO  Unity: ItemManager:Init[Id:1001,Count: 2]
+2026-06-27 21:33:01,660 [ 1] INFO  Unity: ItemManager:Init[Id:1002,Count: 1]
+2026-06-27 21:33:01,660 [ 1] INFO  Unity: ItemManager:Init[Id:1003,Count: 1]
+2026-06-27 21:33:01,661 [ 1] INFO  Unity: ItemManager:Init[Id:1004,Count: 1]
+2026-06-27 21:33:01,661 [ 1] INFO  Unity: ItemManager:Init[Id:1005,Count: 1]
+2026-06-27 21:33:01,661 [ 1] INFO  Unity: ItemManager:Init[Id:1006,Count: 1]
+2026-06-27 21:33:01,666 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-27 21:33:01,667 [ 1] INFO  Unity: AddCharacter:5:111 Map:1 Entity:(5:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-27 21:33:01,668 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-27 21:33:01,900 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
 
-2026-06-24 16:14:33,518 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-24 16:14:36,572 [ 1] INFO  Unity: SetDirection:(98, 17, 0)
-2026-06-24 16:14:36,572 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(98,17,0) SPD:0
-2026-06-24 16:14:36,671 [ 1] INFO  Unity: SetDirection:(94, 35, 0)
-2026-06-24 16:14:36,671 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(94,35,0) SPD:0
-2026-06-24 16:14:36,754 [ 1] INFO  Unity: SetDirection:(86, 51, 0)
-2026-06-24 16:14:36,754 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(86,51,0) SPD:0
-2026-06-24 16:14:36,857 [ 1] INFO  Unity: SetDirection:(74, 68, 0)
-2026-06-24 16:14:36,857 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(74,68,0) SPD:0
-2026-06-24 16:14:36,953 [ 1] INFO  Unity: SetDirection:(58, 81, 0)
-2026-06-24 16:14:36,954 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(58,81,0) SPD:0
-2026-06-24 16:14:37,035 [ 1] INFO  Unity: SetDirection:(43, 90, 0)
-2026-06-24 16:14:37,035 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(43,90,0) SPD:0
-2026-06-24 16:14:37,125 [ 1] INFO  Unity: SetDirection:(27, 96, 0)
-2026-06-24 16:14:37,125 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(27,96,0) SPD:0
-2026-06-24 16:14:37,205 [ 1] INFO  Unity: SetDirection:(10, 100, 0)
-2026-06-24 16:14:37,205 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(10,100,0) SPD:0
-2026-06-24 16:14:37,319 [ 1] INFO  Unity: SetDirection:(-9, 100, 0)
-2026-06-24 16:14:37,319 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(-9,100,0) SPD:0
-2026-06-24 16:14:37,339 [ 1] INFO  Unity: MoveForward
-2026-06-24 16:14:37,341 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(-9,100,0) SPD:300
-2026-06-24 16:14:38,092 [ 1] INFO  Unity: SetDirection:(-27, 96, 0)
-2026-06-24 16:14:38,092 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4225,820) DIR:(-27,96,0) SPD:300
-2026-06-24 16:14:38,243 [ 1] INFO  Unity: SetDirection:(-45, 89, 0)
-2026-06-24 16:14:38,243 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4991,4270,820) DIR:(-45,89,0) SPD:300
-2026-06-24 16:14:38,355 [ 1] INFO  Unity: SetDirection:(-61, 79, 0)
-2026-06-24 16:14:38,356 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4977,4298,820) DIR:(-61,79,0) SPD:300
-2026-06-24 16:14:39,257 [ 1] INFO  Unity: SetDirection:(-44, 90, 0)
-2026-06-24 16:14:39,257 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4815,4514,820) DIR:(-44,90,0) SPD:300
-2026-06-24 16:14:39,357 [ 1] INFO  Unity: SetDirection:(-26, 96, 0)
-2026-06-24 16:14:39,358 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4803,4544,820) DIR:(-26,96,0) SPD:300
-2026-06-24 16:14:39,546 [ 1] INFO  Unity: SetDirection:(-9, 100, 0)
-2026-06-24 16:14:39,547 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4792,4599,820) DIR:(-9,100,0) SPD:300
-2026-06-24 16:14:39,763 [ 1] INFO  Unity: Stop
-2026-06-24 16:14:39,763 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4792,4664,820) DIR:(-9,100,0) SPD:0
-2026-06-24 16:14:41,781 [ 1] INFO  Unity: MoveForward
-2026-06-24 16:14:41,781 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4792,4664,820) DIR:(-9,100,0) SPD:300
-2026-06-24 16:14:42,129 [ 1] INFO  Unity: SetDirection:(-27, 96, 0)
-2026-06-24 16:14:42,129 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4792,4769,820) DIR:(-27,96,0) SPD:300
-2026-06-24 16:14:42,130 [ 1] INFO  Unity: SetPosition:(4743, 4769, 806)
-2026-06-24 16:14:42,131 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4743,4769,806) DIR:(-27,96,0) SPD:300
-2026-06-24 16:14:42,245 [ 1] INFO  Unity: SetDirection:(-44, 90, 0)
-2026-06-24 16:14:42,246 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4736,4804,806) DIR:(-44,90,0) SPD:300
-2026-06-24 16:14:42,498 [ 1] INFO  Unity: Stop
-2026-06-24 16:14:42,498 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4706,4879,806) DIR:(-44,90,0) SPD:0
-2026-06-24 16:14:42,929 [ 1] FATAL Unity: <log4net.Error>Exception during StringFormat: Input string was not in a correct format. <format>{0
-{1}</format><args>{IndexOutOfRangeException: Array index is out of range., UIShop+<InitItems>c__Iterator0.MoveNext () (at Assets/Scripts/UI/UIShop.cs:39)
-UnityEngine.SetupCoroutine.InvokeMoveNext (IEnumerator enumerator, IntPtr returnValueAddress) (at C:/buildslave/unity/build/Runtime/Export/Coroutines.cs:17)
-UnityEngine.MonoBehaviour:StartCoroutine(IEnumerator)
-UIShop:Start() (at Assets/Scripts/UI/UIShop.cs:20)
-}</args></log4net.Error>
-2026-06-24 16:14:47,213 [ 1] INFO  Unity: SendBuyItem
-2026-06-24 16:15:53,947 [ 1] INFO  Unity: StatusNotify:[Item][Add]1001:1
-2026-06-24 16:15:56,073 [ 1] INFO  Unity: StatusNotify:[Money][Delete]0:300
-2026-06-24 16:16:05,528 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-06-24 16:16:05,529 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+2026-06-27 21:33:01,971 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-27 21:33:12,289 [ 1] INFO  Unity: Character_5_111 OnDestroy :ID:5 POS:(5000, 4000, 820) DIR:(100, 0, 0) SPD:0 
+2026-06-27 21:33:12,289 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-27 21:33:12,289 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
 Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:172)
 
-2026-06-24 16:16:05,533 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(4706, 4879, 806) DIR:(-44, 90, 0) SPD:0 

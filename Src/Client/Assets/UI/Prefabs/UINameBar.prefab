@@ -38,8 +38,7 @@ GameObject:
   - component: {fileID: 224224716323763754}
   - component: {fileID: 222962346766579790}
   - component: {fileID: 114015209310802614}
-  - component: {fileID: 114153194678931804}
-  - component: {fileID: 114599364909525136}
+  - component: {fileID: 114552114032857618}
   m_Layer: 5
   m_Name: UINameBar
   m_TagString: Untagged
@@ -91,18 +90,6 @@ MonoBehaviour:
   m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0
---- !u!114 &114153194678931804
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1472249310378762}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4a3241ea3d915534eb1adb317a929361, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  owner: {fileID: 0}
 --- !u!114 &114195258620899406
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -163,7 +150,7 @@ MonoBehaviour:
   m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0
---- !u!114 &114599364909525136
+--- !u!114 &114552114032857618
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
@@ -171,11 +158,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1472249310378762}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4f1127e0e4b87e341bff984bf5811839, type: 3}
+  m_Script: {fileID: 11500000, guid: 386ee8138bba4e940943849d48b061bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  avatar: {fileID: 114445980869710662}
-  characterName: {fileID: 114195258620899406}
+  avaverName: {fileID: 114195258620899406}
 --- !u!222 &222086528890621338
 CanvasRenderer:
   m_ObjectHideFlags: 1
