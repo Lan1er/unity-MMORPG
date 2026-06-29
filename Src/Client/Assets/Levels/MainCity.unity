@@ -25712,61 +25712,6 @@ Prefab:
       propertyPath: m_Pivot.y
       value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 114837138238518488, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: owner
-      value: 
-      objectReference: {fileID: 119620055}
-    - target: {fileID: 224920313167878250, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_SizeDelta.x
-      value: 21
-      objectReference: {fileID: 0}
-    - target: {fileID: 224920313167878250, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_SizeDelta.y
-      value: 67
-      objectReference: {fileID: 0}
-    - target: {fileID: 224365040700845004, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_SizeDelta.x
-      value: 48
-      objectReference: {fileID: 0}
-    - target: {fileID: 224365040700845004, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_SizeDelta.y
-      value: 67
-      objectReference: {fileID: 0}
-    - target: {fileID: 114972255832157274, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_PreserveAspect
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 224480644628771870, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_SizeDelta.x
-      value: 21
-      objectReference: {fileID: 0}
-    - target: {fileID: 224480644628771870, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_SizeDelta.y
-      value: 67
-      objectReference: {fileID: 0}
-    - target: {fileID: 224498881568859716, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_LocalScale.x
-      value: 1.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 224498881568859716, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_LocalScale.y
-      value: 1.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 224498881568859716, guid: 4087deec7aa67ca46a596093a30fbbf3,
-        type: 2}
-      propertyPath: m_LocalScale.z
-      value: 1.6
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4087deec7aa67ca46a596093a30fbbf3, type: 2}
   m_IsPrefabAsset: 0

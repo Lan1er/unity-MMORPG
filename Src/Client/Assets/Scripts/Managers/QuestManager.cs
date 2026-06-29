@@ -1,9 +1,11 @@
 ﻿using Models;
+using Services;
 using SkillBridge.Message;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using UnityEngine.Events;
 
 namespace Managers
 {
@@ -23,6 +25,8 @@ namespace Managers
         public Dictionary<int,Quest> allQuests = new Dictionary<int,Quest>();
 
         public Dictionary<int, Dictionary<NpcQuestStatus, List<Quest>>> npcQuests = new Dictionary<int, Dictionary<NpcQuestStatus, List<Quest>>>();
+        public UnityAction<Quest> onQuestStatusChanged;
+
 
         public void Init(List<NQuestInfo> quests)
         {
@@ -37,39 +41,45 @@ namespace Managers
             foreach(var info in this.questInfos)
             {
                 Quest quest = new Quest(info);
-                this.AddNpcQuest(quest.Define.AcceptNPC,quest);
-                this.AddNpcQuest(quest.Define.SubmitNPC,quest);
                 this.allQuests[quest.Info.QuestId] = quest;
             }
-            foreach(var kv in DataManager.Instance.Quests)
+
+            this.CheckAvailableQuests();
+            foreach(var kv in this.allQuests)
             {
-                if(kv.Value.LimitClass != CharacterClass.None && kv.Value.LimitClass != User.Instance.CurrentCharacter.Class)   
+                this.AddNpcQuest(kv.Value.Define.AcceptNPC, kv.Value);
+                this.AddNpcQuest(kv.Value.Define.SubmitNPC, kv.Value);
+            }
+        }
+
+        void CheckAvailableQuests()
+        {
+            foreach (var kv in DataManager.Instance.Quests)
+            {
+                if (kv.Value.LimitClass != CharacterClass.None && kv.Value.LimitClass != User.Instance.CurrentCharacter.Class)
                     continue;
-                if(kv.Value.LimitLevel > User.Instance.CurrentCharacter.Level)
+                if (kv.Value.LimitLevel > User.Instance.CurrentCharacter.Level)
                     continue;
-                if(this.allQuests.ContainsKey(kv.Key))
+                if (this.allQuests.ContainsKey(kv.Key))
                     continue;
 
-                if(kv.Value.PreQuest > 0)
+                if (kv.Value.PreQuest > 0)
                 {
                     Quest preQuest;
-                    if(this.allQuests.TryGetValue(kv.Value.PreQuest, out preQuest))
+                    if (this.allQuests.TryGetValue(kv.Value.PreQuest, out preQuest))
                     {
-                        if (preQuest.Info == null) 
+                        if (preQuest.Info == null)
                             continue;
-                        if(preQuest.Info.Status != QuestStatus.Finished)
+                        if (preQuest.Info.Status != QuestStatus.Finished)
                             continue;
                     }
                     else
                         continue;
                 }
                 Quest quest = new Quest(kv.Value);
-                this.AddNpcQuest(quest.Define.AcceptNPC, quest);
-                this.AddNpcQuest(quest.Define.SubmitNPC, quest);
                 this.allQuests[quest.Define.ID] = quest;
-            }
+            }   
         }
-
         void AddNpcQuest(int npcId, Quest quest)
         {
             if (!this.npcQuests.ContainsKey(npcId))
@@ -138,8 +148,8 @@ namespace Managers
         public bool OpenNpcQuest(int npcId)
         {
             Dictionary<NpcQuestStatus, List<Quest>> status = new Dictionary<NpcQuestStatus, List<Quest>>();
-            if(this.npcQuests.TryGetValue((int)npcId, out status))
-            {
+            if(this.npcQuests.TryGetValue(npcId, out status))
+            { 
                 if (status[NpcQuestStatus.Complete].Count > 0)
                     return ShowQuestDialog(status[NpcQuestStatus.Complete].First());
                 if (status[NpcQuestStatus.Available].Count > 0)
@@ -172,17 +182,52 @@ namespace Managers
             UIQuestDialog dlg = (UIQuestDialog)sender;
             if(result == UIWindow.WindowResult.Yes)
             {
-                MessageBox.Show(dlg.quest.Define.DialogAccept);
+                if(dlg.quest.Info == null)
+                    QuestService.Instance.SendQuestAccept(dlg.quest);
+                else if(dlg.quest.Info.Status == QuestStatus.Complated)
+                    QuestService.Instance.SendQuestSubmit(dlg.quest);
             }
             else if (result == UIWindow.WindowResult.No)
             {
                 MessageBox.Show(dlg.quest.Define.DialogDeny);
             }
         }
-
-        public void OnQuestAccepted(Quest quest)
+        Quest RefreshQuestStatus(NQuestInfo quest)//存疑
         {
+            this.npcQuests.Clear();
+            Quest result;
+            if(this.allQuests.ContainsKey(quest.QuestId))
+            {
+                this.allQuests[quest.QuestId].Info = quest;
+                result = this.allQuests[quest.QuestId];
+            }
+            else
+            {
+                result = new Quest(quest);
+                this.allQuests[quest.QuestId] = result;
+            }
+            CheckAvailableQuests();
 
+            foreach(var kv in this.allQuests)
+            {
+                this.AddNpcQuest(kv.Value.Define.AcceptNPC, kv.Value);
+                this.AddNpcQuest(kv.Value.Define.SubmitNPC, kv.Value);  
+            }
+
+            if(onQuestStatusChanged != null)
+                onQuestStatusChanged(result);
+            return result;
+        }
+        public void OnQuestAccepted(NQuestInfo info)
+        {
+            var quest = this.RefreshQuestStatus(info);
+            MessageBox.Show(quest.Define.DialogAccept);
+        }
+
+        public void OnQuestSubmited(NQuestInfo info)
+        {
+            var quest = this.RefreshQuestStatus(info);
+            MessageBox.Show(quest.Define.DialogFinish);
         }
     }
 }

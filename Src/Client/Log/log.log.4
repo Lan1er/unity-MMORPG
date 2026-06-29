@@ -1,84 +1,126 @@
-2026-06-27 21:50:54,153 [ 1] INFO  Unity: LoadingManager start
-2026-06-27 21:50:57,178 [ 1] INFO  Unity: DataManager > DataManager()
-2026-06-27 21:50:59,343 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-06-27 21:50:59,344 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-06-27 21:50:59,347 [ 1] INFO  Unity: DoConnect
-2026-06-27 21:50:59,348 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-06-27 21:50:59,349 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-06-29 14:32:21,405 [ 1] INFO  Unity: LoadingManager start
+2026-06-29 14:32:24,800 [ 1] INFO  Unity: DataManager > DataManager()
+2026-06-29 14:32:27,753 [ 1] INFO  Unity: UserLoginRequest::user :333 psw:333
+2026-06-29 14:32:27,759 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-06-29 14:32:27,768 [ 1] INFO  Unity: DoConnect
+2026-06-29 14:32:27,769 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-06-29 14:32:27,783 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-06-27 21:50:59,352 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-06-27 21:50:59,411 [ 1] INFO  Unity: OnLogin:Success [None]
-2026-06-27 21:50:59,412 [ 1] INFO  Unity: LoadLevel: CharSelect
-2026-06-27 21:50:59,537 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-27 21:51:00,272 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
-2026-06-27 21:51:00,919 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
-2026-06-27 21:51:00,936 [ 1] INFO  Unity: OnGameEnter:Success [None]
-2026-06-27 21:51:00,937 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
-2026-06-27 21:51:00,937 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
-2026-06-27 21:51:00,938 [ 1] INFO  Unity: ItemManager:Init[Id:1001,Count: 2]
-2026-06-27 21:51:00,938 [ 1] INFO  Unity: ItemManager:Init[Id:1002,Count: 1]
-2026-06-27 21:51:00,938 [ 1] INFO  Unity: ItemManager:Init[Id:1003,Count: 1]
-2026-06-27 21:51:00,939 [ 1] INFO  Unity: ItemManager:Init[Id:1004,Count: 1]
-2026-06-27 21:51:00,939 [ 1] INFO  Unity: ItemManager:Init[Id:1005,Count: 1]
-2026-06-27 21:51:00,939 [ 1] INFO  Unity: ItemManager:Init[Id:1006,Count: 1]
-2026-06-27 21:51:00,944 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
-2026-06-27 21:51:00,945 [ 1] INFO  Unity: AddCharacter:5:111 Map:1 Entity:(5:pos:(5000,4000,820),dir:(100,0,0),spd:0
-2026-06-27 21:51:00,946 [ 1] INFO  Unity: LoadLevel: MainCity
-2026-06-27 21:51:01,177 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+2026-06-29 14:32:27,798 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-06-29 14:32:30,002 [ 1] INFO  Unity: OnLogin:Failed [用户不存在]
+2026-06-29 14:32:36,033 [ 1] INFO  Unity: UserRegisterRequest::user :333 psw:333
+2026-06-29 14:32:36,408 [ 1] INFO  Unity: OnUserRegister:Success [None]
+2026-06-29 14:32:37,789 [ 1] INFO  Unity: UserLoginRequest::user :333 psw:333
+2026-06-29 14:32:37,843 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-06-29 14:32:37,852 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-06-29 14:32:38,043 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-29 14:32:43,474 [ 1] INFO  Unity: UserCreateCharacterRequest::name :111 class:Warrior
+2026-06-29 14:32:43,585 [ 1] INFO  Unity: OnUserCreateCharacter:Success [None]
+2026-06-29 14:32:44,597 [ 1] INFO  Unity: Select Char:[0]111[Warrior]
+2026-06-29 14:32:45,033 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-06-29 14:32:45,066 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-06-29 14:32:45,075 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
+2026-06-29 14:32:45,075 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
+2026-06-29 14:32:45,115 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-06-29 14:32:45,122 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:(1:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-06-29 14:32:45,129 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-06-29 14:32:45,379 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
 
-2026-06-27 21:51:01,252 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-06-27 21:51:01,554 [ 1] INFO  Unity: SetDirection:(98, 18, 0)
-2026-06-27 21:51:01,554 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(98,18,0) SPD:0
-2026-06-27 21:51:01,649 [ 1] INFO  Unity: SetDirection:(93, 36, 0)
-2026-06-27 21:51:01,650 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(93,36,0) SPD:0
-2026-06-27 21:51:01,731 [ 1] INFO  Unity: SetDirection:(86, 52, 0)
-2026-06-27 21:51:01,731 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(86,52,0) SPD:0
-2026-06-27 21:51:01,818 [ 1] INFO  Unity: SetDirection:(75, 66, 0)
-2026-06-27 21:51:01,818 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(75,66,0) SPD:0
-2026-06-27 21:51:01,915 [ 1] INFO  Unity: SetDirection:(60, 80, 0)
-2026-06-27 21:51:01,916 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(60,80,0) SPD:0
-2026-06-27 21:51:02,001 [ 1] INFO  Unity: SetDirection:(45, 89, 0)
-2026-06-27 21:51:02,001 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(45,89,0) SPD:0
-2026-06-27 21:51:02,083 [ 1] INFO  Unity: SetDirection:(29, 96, 0)
-2026-06-27 21:51:02,083 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(29,96,0) SPD:0
-2026-06-27 21:51:02,170 [ 1] INFO  Unity: MoveForward
-2026-06-27 21:51:02,170 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(29,96,0) SPD:300
-2026-06-27 21:51:02,171 [ 1] INFO  Unity: SetDirection:(12, 99, 0)
-2026-06-27 21:51:02,171 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4000,820) DIR:(12,99,0) SPD:300
-2026-06-27 21:51:02,252 [ 1] INFO  Unity: SetDirection:(-6, 100, 0)
-2026-06-27 21:51:02,252 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5005,4025,820) DIR:(-6,100,0) SPD:300
-2026-06-27 21:51:02,351 [ 1] INFO  Unity: SetDirection:(-26, 96, 0)
-2026-06-27 21:51:02,351 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5005,4055,820) DIR:(-26,96,0) SPD:300
-2026-06-27 21:51:02,437 [ 1] INFO  Unity: SetDirection:(-43, 90, 0)
-2026-06-27 21:51:02,438 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(5000,4080,820) DIR:(-43,90,0) SPD:300
-2026-06-27 21:51:02,532 [ 1] INFO  Unity: SetDirection:(-61, 80, 0)
-2026-06-27 21:51:02,532 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4988,4110,820) DIR:(-61,80,0) SPD:300
-2026-06-27 21:51:02,655 [ 1] INFO  Unity: SetDirection:(-75, 66, 0)
-2026-06-27 21:51:02,656 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4967,4138,820) DIR:(-75,66,0) SPD:300
-2026-06-27 21:51:02,917 [ 1] INFO  Unity: Stop
-2026-06-27 21:51:02,917 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4903,4186,820) DIR:(-75,66,0) SPD:0
-2026-06-27 21:51:03,555 [ 1] INFO  Unity: SetDirection:(-62, 79, 0)
-2026-06-27 21:51:03,555 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4903,4186,820) DIR:(-62,79,0) SPD:0
-2026-06-27 21:51:03,571 [ 1] INFO  Unity: MoveForward
-2026-06-27 21:51:03,571 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4903,4186,820) DIR:(-62,79,0) SPD:300
-2026-06-27 21:51:03,636 [ 1] INFO  Unity: SetDirection:(-47, 88, 0)
-2026-06-27 21:51:03,637 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4891,4202,820) DIR:(-47,88,0) SPD:300
-2026-06-27 21:51:03,737 [ 1] INFO  Unity: SetDirection:(-31, 95, 0)
-2026-06-27 21:51:03,737 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4879,4226,820) DIR:(-31,95,0) SPD:300
-2026-06-27 21:51:05,021 [ 1] INFO  Unity: SetDirection:(-48, 88, 0)
-2026-06-27 21:51:05,021 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4725,4611,820) DIR:(-48,88,0) SPD:300
-2026-06-27 21:51:05,207 [ 1] INFO  Unity: SetDirection:(-64, 77, 0)
-2026-06-27 21:51:05,207 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4703,4655,820) DIR:(-64,77,0) SPD:300
-2026-06-27 21:51:05,306 [ 1] INFO  Unity: SetDirection:(-76, 65, 0)
-2026-06-27 21:51:05,306 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4685,4679,820) DIR:(-76,65,0) SPD:300
-2026-06-27 21:51:06,340 [ 1] INFO  Unity: SetDirection:(-86, 51, 0)
-2026-06-27 21:51:06,340 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4437,4865,820) DIR:(-86,51,0) SPD:300
-2026-06-27 21:51:07,129 [ 1] INFO  Unity: Stop
-2026-06-27 21:51:07,129 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:5 POS:(4249,5006,820) DIR:(-86,51,0) SPD:0
-2026-06-27 21:51:08,542 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-06-27 21:51:08,543 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+2026-06-29 14:32:45,473 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-06-29 14:32:46,136 [ 1] INFO  Unity: SetDirection:(98, 19, 0)
+2026-06-29 14:32:46,136 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(98,19,0) SPD:0
+2026-06-29 14:32:46,230 [ 1] INFO  Unity: SetDirection:(93, 37, 0)
+2026-06-29 14:32:46,231 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(93,37,0) SPD:0
+2026-06-29 14:32:46,331 [ 1] INFO  Unity: SetDirection:(83, 55, 0)
+2026-06-29 14:32:46,332 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(83,55,0) SPD:0
+2026-06-29 14:32:46,434 [ 1] INFO  Unity: SetDirection:(70, 71, 0)
+2026-06-29 14:32:46,434 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(70,71,0) SPD:0
+2026-06-29 14:32:46,521 [ 1] INFO  Unity: SetDirection:(57, 82, 0)
+2026-06-29 14:32:46,521 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(57,82,0) SPD:0
+2026-06-29 14:32:46,600 [ 1] INFO  Unity: SetDirection:(41, 91, 0)
+2026-06-29 14:32:46,601 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(41,91,0) SPD:0
+2026-06-29 14:32:46,702 [ 1] INFO  Unity: SetDirection:(22, 98, 0)
+2026-06-29 14:32:46,702 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(22,98,0) SPD:0
+2026-06-29 14:32:46,782 [ 1] INFO  Unity: MoveForward
+2026-06-29 14:32:46,785 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(22,98,0) SPD:300
+2026-06-29 14:32:46,785 [ 1] INFO  Unity: SetDirection:(4, 100, 0)
+2026-06-29 14:32:46,786 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(4,100,0) SPD:300
+2026-06-29 14:32:46,883 [ 1] INFO  Unity: SetDirection:(-16, 99, 0)
+2026-06-29 14:32:46,884 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4030,820) DIR:(-16,99,0) SPD:300
+2026-06-29 14:32:46,968 [ 1] INFO  Unity: SetDirection:(-33, 94, 0)
+2026-06-29 14:32:46,968 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4995,4055,820) DIR:(-33,94,0) SPD:300
+2026-06-29 14:32:47,068 [ 1] INFO  Unity: SetDirection:(-49, 87, 0)
+2026-06-29 14:32:47,069 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4983,4085,820) DIR:(-49,87,0) SPD:300
+2026-06-29 14:32:47,568 [ 1] INFO  Unity: Stop
+2026-06-29 14:32:47,569 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-49,87,0) SPD:0
+2026-06-29 14:32:59,692 [ 1] INFO  Unity: SendQuestAccept
+2026-06-29 14:33:05,633 [ 1] INFO  Unity: SendQuestAccept
+2026-06-29 14:33:10,220 [ 1] INFO  Unity: OnQuestAccept:Success,ERR:
+2026-06-29 14:33:11,215 [ 1] INFO  Unity: OnQuestAccept:Success,ERR:
+2026-06-29 14:33:27,608 [ 1] INFO  Unity: SetDirection:(-64, 77, 0)
+2026-06-29 14:33:27,608 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-64,77,0) SPD:0
+2026-06-29 14:33:27,776 [ 1] INFO  Unity: SetDirection:(-77, 64, 0)
+2026-06-29 14:33:27,776 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-77,64,0) SPD:0
+2026-06-29 14:33:27,875 [ 1] INFO  Unity: SetDirection:(-87, 49, 0)
+2026-06-29 14:33:27,876 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-87,49,0) SPD:0
+2026-06-29 14:33:27,957 [ 1] INFO  Unity: SetDirection:(-94, 33, 0)
+2026-06-29 14:33:27,958 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-94,33,0) SPD:0
+2026-06-29 14:33:28,039 [ 1] INFO  Unity: SetDirection:(-99, 16, 0)
+2026-06-29 14:33:28,040 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-99,16,0) SPD:0
+2026-06-29 14:33:28,143 [ 1] INFO  Unity: SetDirection:(-100, -5, 0)
+2026-06-29 14:33:28,144 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-100,-5,0) SPD:0
+2026-06-29 14:33:28,240 [ 1] INFO  Unity: SetDirection:(-97, -26, 0)
+2026-06-29 14:33:28,240 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-97,-26,0) SPD:0
+2026-06-29 14:33:28,341 [ 1] INFO  Unity: SetDirection:(-89, -45, 0)
+2026-06-29 14:33:28,342 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-89,-45,0) SPD:0
+2026-06-29 14:33:28,442 [ 1] INFO  Unity: SetDirection:(-78, -62, 0)
+2026-06-29 14:33:28,443 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-78,-62,0) SPD:0
+2026-06-29 14:33:28,558 [ 1] INFO  Unity: SetDirection:(-66, -75, 0)
+2026-06-29 14:33:28,558 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-66,-75,0) SPD:0
+2026-06-29 14:33:29,763 [ 1] INFO  Unity: SetDirection:(-78, -62, 0)
+2026-06-29 14:33:29,763 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-78,-62,0) SPD:0
+2026-06-29 14:33:29,926 [ 1] INFO  Unity: SetDirection:(-88, -47, 0)
+2026-06-29 14:33:29,927 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-88,-47,0) SPD:0
+2026-06-29 14:33:30,247 [ 1] INFO  Unity: MoveForward
+2026-06-29 14:33:30,247 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4923,4205,820) DIR:(-88,-47,0) SPD:300
+2026-06-29 14:33:30,278 [ 1] INFO  Unity: SetDirection:(-77, -64, 0)
+2026-06-29 14:33:30,278 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4915,4201,820) DIR:(-77,-64,0) SPD:300
+2026-06-29 14:33:30,379 [ 1] INFO  Unity: SetDirection:(-63, -77, 0)
+2026-06-29 14:33:30,380 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4891,4183,820) DIR:(-63,-77,0) SPD:300
+2026-06-29 14:33:30,480 [ 1] INFO  Unity: SetDirection:(-46, -89, 0)
+2026-06-29 14:33:30,480 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4873,4159,820) DIR:(-46,-89,0) SPD:300
+2026-06-29 14:33:30,578 [ 1] INFO  Unity: SetDirection:(-27, -96, 0)
+2026-06-29 14:33:30,579 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4861,4135,820) DIR:(-27,-96,0) SPD:300
+2026-06-29 14:33:30,661 [ 1] INFO  Unity: SetDirection:(-10, -100, 0)
+2026-06-29 14:33:30,662 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4856,4110,820) DIR:(-10,-100,0) SPD:300
+2026-06-29 14:33:30,778 [ 1] INFO  Unity: SetDirection:(8, -100, 0)
+2026-06-29 14:33:30,779 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4849,4075,820) DIR:(8,-100,0) SPD:300
+2026-06-29 14:33:31,880 [ 1] INFO  Unity: SetDirection:(-11, -99, 0)
+2026-06-29 14:33:31,880 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4849,3745,820) DIR:(-11,-99,0) SPD:300
+2026-06-29 14:33:32,019 [ 1] INFO  Unity: SetDirection:(-30, -95, 0)
+2026-06-29 14:33:32,019 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4841,3705,820) DIR:(-30,-95,0) SPD:300
+2026-06-29 14:33:32,114 [ 1] INFO  Unity: SetDirection:(-49, -87, 0)
+2026-06-29 14:33:32,115 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4829,3675,820) DIR:(-49,-87,0) SPD:300
+2026-06-29 14:33:32,214 [ 1] INFO  Unity: SetDirection:(-65, -76, 0)
+2026-06-29 14:33:32,215 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4817,3651,820) DIR:(-65,-76,0) SPD:300
+2026-06-29 14:33:32,368 [ 1] INFO  Unity: SetDirection:(-78, -63, 0)
+2026-06-29 14:33:32,368 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4790,3615,820) DIR:(-78,-63,0) SPD:300
+2026-06-29 14:33:32,917 [ 1] INFO  Unity: SetPosition:(4706, 3538, 806)
+2026-06-29 14:33:32,917 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4706,3538,806) DIR:(-78,-63,0) SPD:300
+2026-06-29 14:33:33,100 [ 1] INFO  Unity: SetPosition:(4706, 3538, 806)
+2026-06-29 14:33:33,101 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4706,3538,806) DIR:(-78,-63,0) SPD:300
+2026-06-29 14:33:33,283 [ 1] INFO  Unity: SetPosition:(4706, 3538, 806)
+2026-06-29 14:33:33,284 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4706,3538,806) DIR:(-78,-63,0) SPD:300
+2026-06-29 14:33:33,339 [ 1] INFO  Unity: Stop
+2026-06-29 14:33:33,339 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4694,3529,806) DIR:(-78,-63,0) SPD:0
+2026-06-29 14:33:34,289 [ 1] INFO  Unity: SendQuestSubmit
+2026-06-29 14:33:34,290 [ 1] INFO  Unity: SendQuestSubmit
+2026-06-29 14:33:38,506 [ 1] INFO  Unity: OnQuestSubmit:Success,ERR:
+2026-06-29 14:33:38,507 [ 1] INFO  Unity: OnQuestSubmit:Failed,ERR:任务未完成
+2026-06-29 14:33:42,586 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(4694, 3529, 806) DIR:(-78, -63, 0) SPD:0 
+2026-06-29 14:33:42,587 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-06-29 14:33:42,587 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
 Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:172)
 
-2026-06-27 21:51:08,545 [ 1] INFO  Unity: Character_5_111 OnDestroy :ID:5 POS:(4249, 5006, 820) DIR:(-86, 51, 0) SPD:0 

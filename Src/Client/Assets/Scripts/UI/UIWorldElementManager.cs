@@ -51,12 +51,12 @@ public class UIWorldElementManager : MonoSingleton<UIWorldElementManager>
         }
         else
         {
-            GameObject go = Instantiate(nameBarPrefab, this.transform);
+            GameObject go = Instantiate(npcStatusPrefab, this.transform);
             go.name = "NpcQuestStatus" + owner.name;
             go.GetComponent<UIWorldElement>().owner = owner;
             go.GetComponent<UIQuestStatus>().SetQuestStatus(status);
             go.SetActive(true);
-            this.elementNames[owner] = go;
+            this.elementStatus[owner] = go;
         }
     }
     public void RemoveNpcQuestStatus(Transform owner)

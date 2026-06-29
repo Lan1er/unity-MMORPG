@@ -20,6 +20,7 @@ public class NpcController : MonoBehaviour {
 	Color originColor;
 	private bool inInteractive = false;
 
+	NpcQuestStatus questStatus;
     // Use this for initialization
     void Start () {
 		anim = this.gameObject.GetComponent<Animator>();
@@ -27,8 +28,29 @@ public class NpcController : MonoBehaviour {
 		originColor = renderer.sharedMaterial.color;
         npc = NPCManager.Instance.GetNpcDefine(this.npcId);
 		this.StartCoroutine(Actions());
+		RefreshNpcStatus();
+		QuestManager.Instance.onQuestStatusChanged += OnQuestStatusChanged;
+
+    }
+
+	void OnQuestStatusChanged(Quest quest)
+	{
+		this.RefreshNpcStatus();
 	}
 
+	void RefreshNpcStatus()
+	{
+		questStatus = QuestManager.Instance.GetQuestStatusByNpc(this.npcId);
+		UIWorldElementManager.Instance.AddNpcQuestStatus(this.transform, questStatus);
+	}
+
+	void OnDestory()
+	{
+		QuestManager.Instance.onQuestStatusChanged -= OnQuestStatusChanged;
+		if(UIWorldElementManager.Instance != null)
+			UIWorldElementManager.Instance.RemoveNpcQuestStatus(this.transform);
+
+    }
     IEnumerator Actions()
 	{
 		while(true)

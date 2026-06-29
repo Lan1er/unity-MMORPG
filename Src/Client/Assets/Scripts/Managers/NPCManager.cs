@@ -1,4 +1,4 @@
-﻿using Common.Data;
+﻿    using Common.Data;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -42,7 +42,7 @@ namespace Managers
         {
             if (DoTaskInteractive(npc))
             {
-                return DoTaskInteractive(npc);
+                return true;
             }
             else if(npc.Type == NpcType.Functional)
             {

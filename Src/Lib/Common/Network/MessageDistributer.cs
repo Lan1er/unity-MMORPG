@@ -206,10 +206,13 @@ namespace Network
                         continue;
                     }
                     MessageArgs package = this.messageQueue.Dequeue();
-                    if (package.message.Request != null)
-                        MessageDispatch<T>.Instance.Dispatch(package.sender, package.message.Request);
-                    if (package.message.Response != null)
-                        MessageDispatch<T>.Instance.Dispatch(package.sender, package.message.Response);
+                    lock (package.sender)//自己加的锁
+                    {
+                        if (package.message.Request != null)
+                            MessageDispatch<T>.Instance.Dispatch(package.sender, package.message.Request);
+                        if (package.message.Response != null)
+                            MessageDispatch<T>.Instance.Dispatch(package.sender, package.message.Response);
+                    }
                 }
             }
             catch
