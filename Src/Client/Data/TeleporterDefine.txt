@@ -6,9 +6,9 @@
     "LinkTo": 6,
     "Descript": null,
     "Position": {
-      "X": 772,
-      "Y": 2601,
-      "Z": 1081
+      "X": 543,
+      "Y": 2574,
+      "Z": 989
     },
     "Direction": {
       "X": 0,
@@ -23,9 +23,9 @@
     "LinkTo": 8,
     "Descript": null,
     "Position": {
-      "X": 7349,
-      "Y": 2601,
-      "Z": 1032
+      "X": 7594,
+      "Y": 2574,
+      "Z": 1003
     },
     "Direction": {
       "X": 0,
@@ -40,9 +40,9 @@
     "LinkTo": 0,
     "Descript": null,
     "Position": {
-      "X": 1545,
-      "Y": 2564,
-      "Z": 832
+      "X": 1583,
+      "Y": 2550,
+      "Z": 820
     },
     "Direction": {
       "X": 100,
@@ -57,9 +57,9 @@
     "LinkTo": 0,
     "Descript": null,
     "Position": {
-      "X": 6649,
-      "Y": 2591,
-      "Z": 832
+      "X": 6570,
+      "Y": 2625,
+      "Z": 834
     },
     "Direction": {
       "X": -100,
@@ -74,9 +74,9 @@
     "LinkTo": 3,
     "Descript": null,
     "Position": {
-      "X": 2207,
-      "Y": 3973,
-      "Z": 336
+      "X": 2106,
+      "Y": 4003,
+      "Z": 295
     },
     "Direction": {
       "X": 0,
@@ -91,48 +91,32 @@
     "LinkTo": 0,
     "Descript": null,
     "Position": {
-      "X": 3090,
-      "Y": 3968,
-      "Z": 82
+      "X": 2850,
+      "Y": 3971,
+      "Z": 58
     },
     "Direction": {
-      "X": 0,
-      "Y": 100,
+      "X": 100,
+      "Y": 0,
       "Z": 0
     }
   },
   "7": {
     "ID": 7,
     "Name": "副本->主城",
-    "MapID": 3,
+    "MapID": 4,
     "LinkTo": 4,
     "Descript": null,
-    "Position": {
-      "X": 2109,
-      "Y": 3989,
-      "Z": 9
-    },
-    "Direction": {
-      "X": 100,
-      "Y": 0,
-      "Z": 0
-    }
+    "Position": null,
+    "Direction": null
   },
   "8": {
     "ID": 8,
     "Name": "副本传入点",
-    "MapID": 3,
+    "MapID": 4,
     "LinkTo": 0,
     "Descript": null,
-    "Position": {
-      "X": 2784,
-      "Y": 3931,
-      "Z": 7
-    },
-    "Direction": {
-      "X": 100,
-      "Y": 0,
-      "Z": 0
-    }
+    "Position": null,
+    "Direction": null
   }
 }
