@@ -14,12 +14,6 @@ namespace GameServer
     
     public partial class TCharacterFriend
     {
-        [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
-        public TCharacterFriend()
-        {
-            this.CharacterID = 0;
-        }
-    
         public int Id { get; set; }
         public int FriendID { get; set; }
         public string FriendName { get; set; }
