@@ -55,16 +55,16 @@
   <ItemGroup>
      <Compile Include="Assets\Editor\MapTools.cs" />
  <Reference Include="UnityEditor.StandardEvents">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/UnityEditor.StandardEvents.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/UnityEditor.StandardEvents.dll</HintPath>
  </Reference>
  <Reference Include="Unity.TextMeshPro.Editor">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll</HintPath>
  </Reference>
  <Reference Include="Unity.PackageManagerUI.Editor">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/Unity.PackageManagerUI.Editor.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/Unity.PackageManagerUI.Editor.dll</HintPath>
  </Reference>
  <Reference Include="Unity.TextMeshPro">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/Unity.TextMeshPro.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Library/ScriptAssemblies/Unity.TextMeshPro.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.AIModule">
  <HintPath>E:/software/unity/2018.2.3f1/Editor/Data/Managed/UnityEngine/UnityEngine.AIModule.dll</HintPath>
@@ -307,19 +307,19 @@
  <HintPath>E:/software/unity/2018.2.3f1/Editor/Data/PlaybackEngines/windowsstandalonesupport/UnityEditor.WindowsStandalone.Extensions.dll</HintPath>
  </Reference>
  <Reference Include="Newtonsoft.Json">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Assets/JsonDotNet/Assemblies/Standalone/Newtonsoft.Json.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Assets/JsonDotNet/Assemblies/Standalone/Newtonsoft.Json.dll</HintPath>
  </Reference>
  <Reference Include="Common">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Assets/References/Common.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Assets/References/Common.dll</HintPath>
  </Reference>
  <Reference Include="log4net">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Assets/References/log4net.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Assets/References/log4net.dll</HintPath>
  </Reference>
  <Reference Include="protobuf-net">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Assets/References/protobuf-net.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Assets/References/protobuf-net.dll</HintPath>
  </Reference>
  <Reference Include="Protocol">
- <HintPath>F:/unity project/MMORPG/mymmorpg/Src/Client/Assets/References/Protocol.dll</HintPath>
+ <HintPath>F:/unity_project/MMORPG/mymmorpg/Src/Client/Assets/References/Protocol.dll</HintPath>
  </Reference>
  <Reference Include="UnityEditor.Advertisements">
  <HintPath>C:/Users/lanqingzhuo/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.ads@2.0.8/Editor/UnityEditor.Advertisements.dll</HintPath>

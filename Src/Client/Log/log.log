@@ -1,53 +1,201 @@
-2026-07-02 23:52:27,382 [ 1] INFO  Unity: LoadingManager start
-2026-07-02 23:52:30,386 [ 1] INFO  Unity: DataManager > DataManager()
-2026-07-02 23:52:32,668 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-07-02 23:52:32,669 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-07-02 23:52:32,671 [ 1] INFO  Unity: DoConnect
-2026-07-02 23:52:32,672 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-07-02 23:52:32,674 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-07-10 00:09:31,527 [ 1] INFO  Unity: LoadingManager start
+2026-07-10 00:09:34,525 [ 1] INFO  Unity: DataManager > DataManager()
+2026-07-10 00:09:36,759 [ 1] INFO  Unity: UserLoginRequest::user :1 psw:1
+2026-07-10 00:09:36,760 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-07-10 00:09:36,762 [ 1] INFO  Unity: DoConnect
+2026-07-10 00:09:36,763 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-07-10 00:09:36,765 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-07-02 23:52:32,676 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-07-02 23:52:35,695 [ 1] INFO  Unity: OnLogin:Success [None]
-2026-07-02 23:52:35,697 [ 1] INFO  Unity: LoadLevel: CharSelect
-2026-07-02 23:52:35,867 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-07-02 23:52:36,676 [ 1] INFO  Unity: Select Char:[1]111[Warrior]
-2026-07-02 23:52:37,646 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
-2026-07-02 23:52:37,778 [ 1] INFO  Unity: OnGameEnter:Success [None]
-2026-07-02 23:52:37,779 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
-2026-07-02 23:52:37,779 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
-2026-07-02 23:52:37,783 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
-2026-07-02 23:52:37,784 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:(1:pos:(5000,4000,820),dir:(100,0,0),spd:0
-2026-07-02 23:52:37,786 [ 1] INFO  Unity: LoadLevel: MainCity
-2026-07-02 23:52:38,031 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+2026-07-10 00:09:36,768 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-07-10 00:09:39,647 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-07-10 00:09:39,648 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-07-10 00:09:39,776 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-07-10 00:09:42,844 [ 1] INFO  Unity: Select Char:[2]2[Wizard]
+2026-07-10 00:09:43,301 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-07-10 00:09:43,315 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-07-10 00:09:43,316 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
+2026-07-10 00:09:43,316 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
+2026-07-10 00:09:43,325 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:2
+2026-07-10 00:09:43,327 [ 1] INFO  Unity: AddCharacter:1:1 Map:1 Entity:(1:pos:(5170,4000,820),dir:(100,0,0),spd:0
+2026-07-10 00:09:43,328 [ 1] INFO  Unity: AddCharacter:2:2 Map:1 Entity:(2:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-07-10 00:09:43,329 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-07-10 00:09:43,330 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:09:43,589 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
 
-2026-07-02 23:52:38,100 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-07-02 23:52:38,737 [ 1] INFO  Unity: MoveForward
-2026-07-02 23:52:38,739 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(100,0,0) SPD:300
-2026-07-02 23:52:39,555 [ 1] INFO  Unity: Stop
-2026-07-02 23:52:39,555 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5245,4000,820) DIR:(100,0,0) SPD:0
-2026-07-02 23:52:44,326 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
-2026-07-02 23:52:44,327 [ 1] INFO  Unity: AddCharacter:2:222 Map:1 Entity:(2:pos:(5000,4000,820),dir:(100,0,0),spd:0
-2026-07-02 23:52:45,401 [ 1] INFO  Unity: OnEntityChanged:ID:2 POS:(5000, 4000, 820) DIR:(98, -19, 0) SPD:0
-2026-07-02 23:52:45,402 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
-    [2]evt:None entity:(2:pos:(5000,4000,820),dir:(98,-19,0),spd:0
+2026-07-10 00:09:43,662 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-07-10 00:09:44,233 [ 1] INFO  Unity: SetDirection:(98, -19, 0)
+2026-07-10 00:09:44,234 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5000,4000,820) DIR:(98,-19,0) SPD:0
+2026-07-10 00:09:44,335 [ 1] INFO  Unity: SetDirection:(93, -37, 0)
+2026-07-10 00:09:44,337 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5000,4000,820) DIR:(93,-37,0) SPD:0
+2026-07-10 00:09:44,433 [ 1] INFO  Unity: SetDirection:(83, -55, 0)
+2026-07-10 00:09:44,434 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5000,4000,820) DIR:(83,-55,0) SPD:0
+2026-07-10 00:09:44,551 [ 1] INFO  Unity: SetDirection:(71, -70, 0)
+2026-07-10 00:09:44,551 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5000,4000,820) DIR:(71,-70,0) SPD:0
+2026-07-10 00:09:46,765 [ 1] INFO  Unity: SendTeamInviteResquest
+2026-07-10 00:09:48,140 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:09:48,141 [ 1] INFO  Unity: OnTeamInfo
+2026-07-10 00:09:49,676 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5170, 4000, 820) DIR:(100, 0, 0) SPD:300
+2026-07-10 00:09:49,676 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:MoveFwd entity:(1:pos:(5170,4000,820),dir:(100,0,0),spd:300
 
-2026-07-02 23:52:45,496 [ 1] INFO  Unity: OnEntityChanged:ID:2 POS:(5000, 4000, 820) DIR:(93, -37, 0) SPD:0
-2026-07-02 23:52:45,497 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
-    [2]evt:None entity:(2:pos:(5000,4000,820),dir:(93,-37,0),spd:0
+2026-07-10 00:09:49,773 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5200, 4000, 820) DIR:(98, -17, 0) SPD:300
+2026-07-10 00:09:49,773 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:None entity:(1:pos:(5200,4000,820),dir:(98,-17,0),spd:300
 
-2026-07-02 23:52:45,584 [ 1] INFO  Unity: OnEntityChanged:ID:2 POS:(5000, 4000, 820) DIR:(85, -53, 0) SPD:0
-2026-07-02 23:52:45,584 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
-    [2]evt:None entity:(2:pos:(5000,4000,820),dir:(85,-53,0),spd:0
+2026-07-10 00:09:49,877 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5230, 3994, 820) DIR:(94, -35, 0) SPD:300
+2026-07-10 00:09:49,877 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:None entity:(1:pos:(5230,3994,820),dir:(94,-35,0),spd:300
 
-2026-07-02 23:52:52,644 [ 1] INFO  Unity: SendFriendAdd
-2026-07-02 23:52:52,967 [ 1] INFO  Unity: OnFriendList
-2026-07-02 23:53:11,357 [ 1] INFO  Unity: SendFriendRemoveRequest
-2026-07-02 23:53:11,408 [ 1] INFO  Unity: OnFriendList
-2026-07-02 23:53:13,287 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(5245, 4000, 820) DIR:(100, 0, 0) SPD:0 
-2026-07-02 23:53:13,287 [ 1] INFO  Unity: Character_2_222 OnDestroy :ID:2 POS:(5000, 4000, 820) DIR:(85, -53, 0) SPD:0 
-2026-07-02 23:53:13,289 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-07-02 23:53:13,289 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+2026-07-10 00:09:49,992 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5265, 3980, 820) DIR:(85, -52, 0) SPD:300
+2026-07-10 00:09:49,992 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:None entity:(1:pos:(5265,3980,820),dir:(85,-52,0),spd:300
+
+2026-07-10 00:09:50,127 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5297, 3956, 820) DIR:(85, -52, 0) SPD:0
+2026-07-10 00:09:50,128 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:Idle entity:(1:pos:(5297,3956,820),dir:(85,-52,0),spd:0
+
+2026-07-10 00:09:50,896 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:09:50,896 [ 1] INFO  Unity: OnTeamInfo
+2026-07-10 00:09:55,039 [ 1] INFO  Unity: MoveForward
+2026-07-10 00:09:55,039 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5000,4000,820) DIR:(71,-70,0) SPD:300
+2026-07-10 00:09:55,273 [ 1] INFO  Unity: SetDirection:(57, -82, 0)
+2026-07-10 00:09:55,273 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5056,3944,820) DIR:(57,-82,0) SPD:300
+2026-07-10 00:09:55,390 [ 1] INFO  Unity: Stop
+2026-07-10 00:09:55,391 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5077,3916,820) DIR:(57,-82,0) SPD:0
+2026-07-10 00:09:55,419 [ 1] INFO  Unity: SetDirection:(40, -91, 0)
+2026-07-10 00:09:55,420 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5077,3916,820) DIR:(40,-91,0) SPD:0
+2026-07-10 00:09:55,523 [ 1] INFO  Unity: SetDirection:(23, -97, 0)
+2026-07-10 00:09:55,523 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5077,3916,820) DIR:(23,-97,0) SPD:0
+2026-07-10 00:09:55,653 [ 1] INFO  Unity: SetDirection:(6, -100, 0)
+2026-07-10 00:09:55,654 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5077,3916,820) DIR:(6,-100,0) SPD:0
+2026-07-10 00:09:57,657 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5297, 3956, 820) DIR:(85, -52, 0) SPD:300
+2026-07-10 00:09:57,658 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:MoveFwd entity:(1:pos:(5297,3956,820),dir:(85,-52,0),spd:300
+
+2026-07-10 00:09:57,842 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5341, 3923, 820) DIR:(75, -66, 0) SPD:300
+2026-07-10 00:09:57,842 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:None entity:(1:pos:(5341,3923,820),dir:(75,-66,0),spd:300
+
+2026-07-10 00:09:57,978 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5373, 3899, 820) DIR:(62, -78, 0) SPD:300
+2026-07-10 00:09:57,978 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:None entity:(1:pos:(5373,3899,820),dir:(62,-78,0),spd:300
+
+2026-07-10 00:09:58,077 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5391, 3875, 820) DIR:(46, -89, 0) SPD:300
+2026-07-10 00:09:58,078 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:None entity:(1:pos:(5391,3875,820),dir:(46,-89,0),spd:300
+
+2026-07-10 00:09:58,159 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5401, 3855, 820) DIR:(30, -95, 0) SPD:300
+2026-07-10 00:09:58,159 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:None entity:(1:pos:(5401,3855,820),dir:(30,-95,0),spd:300
+
+2026-07-10 00:09:58,278 [ 1] INFO  Unity: OnEntityChanged:ID:1 POS:(5415, 3820, 820) DIR:(30, -95, 0) SPD:0
+2026-07-10 00:09:58,278 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [1]evt:Idle entity:(1:pos:(5415,3820,820),dir:(30,-95,0),spd:0
+
+2026-07-10 00:10:00,431 [ 1] INFO  Unity: SendTeamLeaveRequest
+2026-07-10 00:10:01,917 [ 1] INFO  Unity: SetDirection:(24, -97, 0)
+2026-07-10 00:10:01,917 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5077,3916,820) DIR:(24,-97,0) SPD:0
+2026-07-10 00:10:06,169 [ 1] INFO  Unity: OnMapCharacterLeave: CharID: 1
+2026-07-10 00:10:06,170 [ 1] INFO  Unity: RemoveCharacter: 1
+2026-07-10 00:10:06,172 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:10:06,173 [ 1] INFO  Unity: Character_1_1 OnDestroy :ID:1 POS:(5415, 3820, 820) DIR:(30, -95, 0) SPD:0 
+2026-07-10 00:10:10,697 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-07-10 00:10:10,698 [ 1] INFO  Unity: AddCharacter:1:1 Map:1 Entity:(3:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2026-07-10 00:10:10,703 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:10:11,425 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5000, 4000, 820) DIR:(98, -19, 0) SPD:0
+2026-07-10 00:10:11,426 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5000,4000,820),dir:(98,-19,0),spd:0
+
+2026-07-10 00:10:11,627 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5000, 4000, 820) DIR:(93, -36, 0) SPD:0
+2026-07-10 00:10:11,628 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5000,4000,820),dir:(93,-36,0),spd:0
+
+2026-07-10 00:10:15,385 [ 1] INFO  Unity: SendTeamInviteResquest
+2026-07-10 00:10:23,380 [ 1] INFO  Unity: SendTeamInviteResquest
+2026-07-10 00:10:24,990 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:10:24,991 [ 1] INFO  Unity: OnTeamInfo
+2026-07-10 00:10:27,342 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5000, 4000, 820) DIR:(93, -36, 0) SPD:300
+2026-07-10 00:10:27,343 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:MoveFwd entity:(3:pos:(5000,4000,820),dir:(93,-36,0),spd:300
+
+2026-07-10 00:10:27,412 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5020, 3992, 820) DIR:(85, -52, 0) SPD:300
+2026-07-10 00:10:27,413 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5020,3992,820),dir:(85,-52,0),spd:300
+
+2026-07-10 00:10:27,543 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5052, 3968, 820) DIR:(85, -52, 0) SPD:0
+2026-07-10 00:10:27,543 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:Idle entity:(3:pos:(5052,3968,820),dir:(85,-52,0),spd:0
+
+2026-07-10 00:10:27,761 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5052, 3968, 820) DIR:(74, -67, 0) SPD:0
+2026-07-10 00:10:27,762 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5052,3968,820),dir:(74,-67,0),spd:0
+
+2026-07-10 00:10:28,195 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5052, 3968, 820) DIR:(60, -80, 0) SPD:0
+2026-07-10 00:10:28,195 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5052,3968,820),dir:(60,-80,0),spd:0
+
+2026-07-10 00:10:28,313 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5052, 3968, 820) DIR:(43, -90, 0) SPD:0
+2026-07-10 00:10:28,314 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5052,3968,820),dir:(43,-90,0),spd:0
+
+2026-07-10 00:10:28,399 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5052, 3968, 820) DIR:(26, -96, 0) SPD:0
+2026-07-10 00:10:28,399 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5052,3968,820),dir:(26,-96,0),spd:0
+
+2026-07-10 00:10:28,477 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5052, 3968, 820) DIR:(26, -96, 0) SPD:300
+2026-07-10 00:10:28,477 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:MoveFwd entity:(3:pos:(5052,3968,820),dir:(26,-96,0),spd:300
+
+2026-07-10 00:10:28,491 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5053, 3963, 820) DIR:(6, -100, 0) SPD:300
+2026-07-10 00:10:28,492 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5053,3963,820),dir:(6,-100,0),spd:300
+
+2026-07-10 00:10:28,523 [ 1] INFO  Unity: SetPosition:(5100, 3871, 805)
+2026-07-10 00:10:28,523 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:2 POS:(5100,3871,805) DIR:(24,-97,0) SPD:0
+2026-07-10 00:10:28,545 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5040, 3997, 806) DIR:(6, -100, 0) SPD:300
+2026-07-10 00:10:28,545 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5040,3997,806),dir:(6,-100,0),spd:300
+
+2026-07-10 00:10:28,581 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5040, 3987, 806) DIR:(-12, -99, 0) SPD:300
+2026-07-10 00:10:28,582 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5040,3987,806),dir:(-12,-99,0),spd:300
+
+2026-07-10 00:10:28,676 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5034, 3957, 806) DIR:(-32, -95, 0) SPD:300
+2026-07-10 00:10:28,677 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5034,3957,806),dir:(-32,-95,0),spd:300
+
+2026-07-10 00:10:28,759 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5024, 3932, 806) DIR:(-48, -88, 0) SPD:300
+2026-07-10 00:10:28,759 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5024,3932,806),dir:(-48,-88,0),spd:300
+
+2026-07-10 00:10:28,845 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(5014, 3912, 806) DIR:(-63, -78, 0) SPD:300
+2026-07-10 00:10:28,845 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(5014,3912,806),dir:(-63,-78,0),spd:300
+
+2026-07-10 00:10:28,949 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(4996, 3888, 806) DIR:(-76, -65, 0) SPD:300
+2026-07-10 00:10:28,949 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(4996,3888,806),dir:(-76,-65,0),spd:300
+
+2026-07-10 00:10:29,077 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(4964, 3864, 806) DIR:(-76, -65, 0) SPD:0
+2026-07-10 00:10:29,078 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:Idle entity:(3:pos:(4964,3864,806),dir:(-76,-65,0),spd:0
+
+2026-07-10 00:10:29,126 [ 1] INFO  Unity: OnEntityChanged:ID:3 POS:(4964, 3864, 806) DIR:(-86, -51, 0) SPD:0
+2026-07-10 00:10:29,126 [ 1] INFO  Unity: MapEntityUpdateResponse: Entitys:1
+    [3]evt:None entity:(3:pos:(4964,3864,806),dir:(-86,-51,0),spd:0
+
+2026-07-10 00:10:31,227 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:10:31,228 [ 1] INFO  Unity: OnTeamInfo
+2026-07-10 00:10:41,563 [ 1] INFO  Unity: SendTeamInviteResquest
+2026-07-10 00:10:43,005 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:10:43,007 [ 1] INFO  Unity: OnTeamInfo
+2026-07-10 00:10:47,167 [ 1] INFO  Unity: OnFriendList
+2026-07-10 00:10:47,168 [ 1] INFO  Unity: OnTeamInfo
+2026-07-10 00:10:56,861 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-07-10 00:10:56,861 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
 Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:172)
 
+2026-07-10 00:10:56,862 [ 1] INFO  Unity: Character_2_2 OnDestroy :ID:2 POS:(5100, 3871, 805) DIR:(24, -97, 0) SPD:0 
+2026-07-10 00:10:56,862 [ 1] INFO  Unity: Character_1_1 OnDestroy :ID:3 POS:(4964, 3864, 806) DIR:(-86, -51, 0) SPD:0 
