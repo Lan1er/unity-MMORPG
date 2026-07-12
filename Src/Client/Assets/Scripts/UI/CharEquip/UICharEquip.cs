@@ -26,7 +26,7 @@ public class UICharEquip : UIWindow
         EquipManager.Instance.OnEquipChanged += RefreshUI;
     }
 
-    private void OnDestory()
+    private void OnDestroy()
     {
         EquipManager.Instance.OnEquipChanged -= RefreshUI;
     }

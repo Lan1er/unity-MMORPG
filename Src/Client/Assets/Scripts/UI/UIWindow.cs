@@ -36,7 +36,7 @@ public abstract class UIWindow : MonoBehaviour
     }
     public virtual void OnNoClick()
     {
-        this.Close();
+        this.Close(WindowResult.No);
     }
 
     void OnMouseDown()

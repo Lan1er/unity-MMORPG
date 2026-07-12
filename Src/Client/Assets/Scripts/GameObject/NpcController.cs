@@ -44,7 +44,7 @@ public class NpcController : MonoBehaviour {
 		UIWorldElementManager.Instance.AddNpcQuestStatus(this.transform, questStatus);
 	}
 
-	void OnDestory()
+	void OnDestroy()
 	{
 		QuestManager.Instance.onQuestStatusChanged -= OnQuestStatusChanged;
 		if(UIWorldElementManager.Instance != null)

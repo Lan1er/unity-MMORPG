@@ -32,7 +32,7 @@ public class UIQuestSystem : UIWindow {
         RefreshUI();
     }
 	
-	private void OnDestory()
+	private void OnDestroy()
 	{
 		//QuestManager.Instance.OnQuestChanged -= RefreshUI;
     }
