@@ -28,7 +28,7 @@ public class UIGuildInfo : MonoBehaviour
             this.guildID.text = "ID: 0";
             this.leader.text = "会长: 无";
             this.notice.text = "";
-            //this.memberNumber.text = string.Format("成员数量0/{0}", GameDefine.GuildMaxMemberCount);
+            this.memberNumber.text = string.Format("成员数量0/{0}", GameDefine.GuildMaxMemberCount);
         }
         else
         {
@@ -36,7 +36,7 @@ public class UIGuildInfo : MonoBehaviour
             this.guildID.text = "ID: " + this.info.Id;
             this.leader.text = "会长: " + this.info.leaderName;
             this.notice.text = this.info.Notice;
-            //this.memberNumber.text = string.Format("成员数量{0}/{1}", this.info.memberCount ,GameDefine.GuildMaxMemberCount);
+            this.memberNumber.text = string.Format("成员数量{0}/{1}", this.info.memberCount ,GameDefine.GuildMaxMemberCount);
         }
     }
 }

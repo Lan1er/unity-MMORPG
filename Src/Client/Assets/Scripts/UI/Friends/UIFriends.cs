@@ -16,11 +16,17 @@ public class UIFriends : UIWindow
 
     void Start()
     {
-        FriendService.Instance.OnFriendUpdate = RefreshUI;
         this.listMain.onItemSelected += this.OnFriendSelected;
         RefreshUI();
     }
-
+    private void OnEnable()
+    {
+        FriendService.Instance.OnFriendUpdate += RefreshUI;
+    }
+    private void OnDisable()
+    {
+        FriendService.Instance.OnFriendUpdate -= RefreshUI;
+    }
     public void OnFriendSelected(ListView.ListViewItem item)
     {
         this.selectedItem = item as UIFriendItem;
