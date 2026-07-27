@@ -2501,6 +2501,9 @@ MonoBehaviour:
   animSpeed: 1.5
   jumpPower: 3
   isPlayer: 0
+  rideController: {fileID: 0}
+  currentRide: 0
+  rideBone: {fileID: 4095463409478612}
 --- !u!136 &136158063157274762
 CapsuleCollider:
   m_ObjectHideFlags: 1
