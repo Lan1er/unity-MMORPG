@@ -27,6 +27,7 @@ public class NpcController : MonoBehaviour {
 		renderer = this.gameObject.GetComponentInChildren<SkinnedMeshRenderer>();
 		originColor = renderer.sharedMaterial.color;
         npc = NPCManager.Instance.GetNpcDefine(this.npcId);
+		NPCManager.Instance.UpdateNpcPosition(this.npcId,this.transform.position);
 		this.StartCoroutine(Actions());
 		RefreshNpcStatus();
 		QuestManager.Instance.onQuestStatusChanged += OnQuestStatusChanged;
@@ -105,6 +106,10 @@ public class NpcController : MonoBehaviour {
 
     void OnMouseDown()
     {
+		if(Vector3.Distance(this.transform.position,User.Instance.CurrentCharacterObject.transform.position) > 2f)
+		{
+			User.Instance.CurrentCharacterObject.StartNav(this.transform.position);
+		}
         Interactive();
     }
 

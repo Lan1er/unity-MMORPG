@@ -99,7 +99,7 @@ NavMeshSettings:
   m_BuildSettings:
     serializedVersion: 2
     agentTypeID: 0
-    agentRadius: 0.5
+    agentRadius: 0.3
     agentHeight: 2
     agentSlope: 45
     agentClimb: 0.4
@@ -107,13 +107,13 @@ NavMeshSettings:
     maxJumpAcrossDistance: 0
     minRegionArea: 2
     manualCellSize: 0
-    cellSize: 0.16666666
+    cellSize: 0.1
     manualTileSize: 0
     tileSize: 256
     accuratePlacement: 0
     debug:
       m_Flags: 0
-  m_NavMeshData: {fileID: 0}
+  m_NavMeshData: {fileID: 23800000, guid: 100ee67dab9fc724f9c017820f6dc861, type: 2}
 --- !u!1001 &262985
 Prefab:
   m_ObjectHideFlags: 0
@@ -14168,6 +14168,10 @@ Prefab:
       propertyPath: m_RootOrder
       value: 62
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 28ac9cc3b8b98ad4eb246c47000bd571, type: 2}
+      propertyPath: m_StaticEditorFlags
+      value: 73
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 28ac9cc3b8b98ad4eb246c47000bd571, type: 2}
   m_IsPrefabAsset: 0
@@ -19662,8 +19666,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -0.00003145806, y: -0.000045110413}
-  m_SizeDelta: {x: -11.26, y: 25.402426}
+  m_AnchoredPosition: {x: 0.00007604044, y: -0.000015376916}
+  m_SizeDelta: {x: -11.26, y: 27.854921}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &528241657
 MonoBehaviour:
@@ -26292,7 +26296,7 @@ RectTransform:
   m_Father: {fileID: 2036190801}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 0.00000011920929}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 20}
@@ -58487,7 +58491,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0025234222, y: -0.00004196167}
+  m_AnchoredPosition: {x: -0.0025234222, y: -0.0000038146973}
   m_SizeDelta: {x: 0, y: 100.54}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!1 &1764802960
@@ -68535,7 +68539,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 742532520}
   m_HandleRect: {fileID: 742532519}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 0.9999999
   m_NumberOfSteps: 0
   m_OnValueChanged:
