@@ -45,10 +45,17 @@ namespace GameServer.Managers
                 this.AddStatus(StatusType.Money, 0, -goldDelta, StatusAction.Delete);
             }
         }
-
-        public void AddItemChange(int id,int count,StatusAction action)
+        public void AddItemChange(int id, int count, StatusAction action)
         {
-            this.AddStatus(StatusType.Item,id,count,action);
+            this.AddStatus(StatusType.Item, id, count, action);
+        }
+        public void AddExpChange(int expDelta)
+        {
+            this.AddStatus(StatusType.Exp, 0, expDelta, StatusAction.Add);
+        }
+        public void AddLevelUp(int levelDelta)
+        {
+            this.AddStatus(StatusType.Exp, 0, levelDelta, StatusAction.Add);
         }
 
         public void PostProcess(NetMessageResponse message)

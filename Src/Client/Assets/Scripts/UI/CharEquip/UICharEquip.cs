@@ -1,4 +1,5 @@
-﻿using Managers;
+﻿using Common.Battle;
+using Managers;
 using Models;
 using SkillBridge.Message;
 using System;
@@ -20,6 +21,13 @@ public class UICharEquip : UIWindow
 
     public List<Transform> slots;
 
+    public Text hp;
+    public Slider hpBar;
+
+    public Text mp;
+    public Slider mpBar;
+
+    public Text[] attrs;
     void Start()
     {
         RefreshUI();
@@ -36,7 +44,9 @@ public class UICharEquip : UIWindow
         InitAllEquipItems();
         ClearEquipList();
         InitEquipItems();
-        this.money.text = User.Instance.CurrentCharacter.Gold.ToString();
+        this.money.text = User.Instance.CurrentCharacterInfo.Gold.ToString();
+
+        InitAttributes();
     }
 
     void InitEquipItems()
@@ -70,7 +80,7 @@ public class UICharEquip : UIWindow
     {
         foreach (var kv in ItemManager.Instance.Items)
         {
-            if (kv.Value.Define.Type == ItemType.Equip)
+            if (kv.Value.Define.Type == ItemType.Equip && kv.Value.Define.LimitClass == User.Instance.CurrentCharacterInfo.Class)
             {
                 if (EquipManager.Instance.Contains(kv.Key))
                     continue;
@@ -97,4 +107,21 @@ public class UICharEquip : UIWindow
     {
         EquipManager.Instance.UnEquipItem(item);
     }   
+    void InitAttributes()
+    {
+        var character = User.Instance.CurrentCharacter.Attributes;
+        this.hp.text = string.Format("{0}/{1}", character.HP, character.MaxHP);
+        this.mp.text = string.Format("{0}/{1}", character.MP, character.MaxMP);
+        this.hpBar.maxValue = character.MaxHP;
+        this.hpBar.value = character.HP;
+        this.mpBar.maxValue = character.MaxMP;
+        this.mpBar.value = character.MP;
+        for (int i = (int)AttributeType.STR;i < (int)AttributeType.MAX;i++)
+        {
+            if(i == (int)AttributeType.CRI)
+                this.attrs[i - 2].text = string.Format("{0:f2}%", character.Final.Data[i] * 100);
+            else
+                this.attrs[i - 2].text = ((int)character.Final.Data[i]).ToString();
+        }
+    }
 }

@@ -29,8 +29,8 @@ namespace Services
             message.Request.Chat = new ChatRequest();
             message.Request.Chat.Message = new ChatMessage();
             message.Request.Chat.Message.Channel = sendChannel;
-            message.Request.Chat.Message.FromId = User.Instance.CurrentCharacter.Id;
-            message.Request.Chat.Message.FromName = User.Instance.CurrentCharacter.Name;
+            message.Request.Chat.Message.FromId = User.Instance.CurrentCharacterInfo.Id;
+            message.Request.Chat.Message.FromName = User.Instance.CurrentCharacterInfo.Name;
             message.Request.Chat.Message.ToId = toId;
             message.Request.Chat.Message.ToName = toName;
             message.Request.Chat.Message.Message = content;

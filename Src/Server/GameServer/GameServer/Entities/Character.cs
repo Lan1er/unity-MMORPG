@@ -3,14 +3,11 @@ using Common.Data;
 using GameServer.Core;
 using GameServer.Managers;
 using GameServer.Models;
+using Microsoft.VisualBasic;
 using Network;
 using SkillBridge.Message;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Runtime.Remoting;
-using System.Text;
-using System.Threading.Tasks;
+
 
 namespace GameServer.Entities
 {
@@ -44,6 +41,7 @@ namespace GameServer.Entities
             this.Info.EntityId = this.entityId;
             this.Info.Name = cha.Name;
             this.Info.Level = 10;//cha.Level;
+            this.Info.Exp = cha.Exp;
             this.Info.ConfigId = cha.TID;
             this.Info.Class = (CharacterClass)cha.Class;
             this.Info.mapId = cha.MapID;
@@ -65,8 +63,29 @@ namespace GameServer.Entities
             this.FriendManager.GetFriendInfos(this.Info.Friends);
             this.Guild = GuildManager.Instance.GetGuild(this.Data.GuildId);
             this.Chat = new Chat(this);
+            this.Info.attrDynamic = new NAttributeDynamic();
+            this.Info.attrDynamic.Hp = cha.HP;
+            this.Info.attrDynamic.Mp = cha.MP;
         }
-
+        internal void AddExp(int exp)
+        {
+            this.Exp += exp;
+            this.CheckLevelUp();
+        }
+        void CheckLevelUp()
+        {
+            long needExp = (long)Math.Pow(this.Level, 3) * 10 + this.Level * 40 + 50;
+            if(this.Exp > needExp)
+            {
+                this.LevelUp();
+            }
+        }
+        void LevelUp()
+        {
+            this.Level += 1;
+            Log.InfoFormat("Character[{0}:{1}]LevelUp:{2}", this.Id, this.Info.Name, this.Level);
+            CheckLevelUp();
+        }
         public long Gold
         {
             get { return this.Data.Gold; }
@@ -76,6 +95,28 @@ namespace GameServer.Entities
                     return;
                 this.StatusManager.AddGoldChange((int)(value - this.Data.Gold));
                 this.Data.Gold = value;
+            }
+        }
+        public long Exp
+        {
+            get { return this.Data.Exp; }
+            private set
+            {
+                if(this.Data.Exp == value)
+                    return;
+                this.StatusManager.AddExpChange((int)(value - this.Data.Exp));
+                this.Data.Exp = value;
+            }
+        }
+        public int Level
+        {
+            get { return this.Data.Level; }
+            private set
+            {
+                if (this.Data.Level == value)
+                    return;
+                this.StatusManager.AddLevelUp((int)(value - this.Data.Level));
+                this.Data.Level = value;
             }
         }
         public int Ride
