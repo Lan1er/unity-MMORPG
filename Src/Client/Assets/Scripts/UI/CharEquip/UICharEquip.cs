@@ -45,7 +45,6 @@ public class UICharEquip : UIWindow
         ClearEquipList();
         InitEquipItems();
         this.money.text = User.Instance.CurrentCharacterInfo.Gold.ToString();
-
         InitAttributes();
     }
 
@@ -84,7 +83,7 @@ public class UICharEquip : UIWindow
             {
                 if (EquipManager.Instance.Contains(kv.Key))
                     continue;
-                GameObject go = Instantiate(itemPrefab, itemListRoot);
+                GameObject go = Instantiate(itemPrefab, itemListRoot); 
                 UIEquipItem ui = go.GetComponent<UIEquipItem>();
                 ui.SetEquipItem(kv.Key, kv.Value, this, false);
             }

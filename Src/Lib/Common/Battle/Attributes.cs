@@ -50,6 +50,7 @@ namespace Common.Battle
             this.Level = level;
             this.InitBasicAttributes();
             this.InitSecondaryAttributes();
+
             this.InitFinalAttributes();
             if (this.dynamic == null)
                 this.dynamic = new NAttributeDynamic();

@@ -22,4 +22,22 @@ namespace Common.Battle
 
         MAX
     }
+    public enum SkillType
+    {
+        NONE = -1,
+        Normal = 0,
+        Skill = 1
+    }
+    public enum BuffEffect
+    {
+        None = 0,
+        Stun = 1
+    }
+    public enum TargetType
+    {
+        None = 0,
+        Self = 1,
+        Target = 2,
+        Position = 3
+    }
 }
