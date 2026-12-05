@@ -24,7 +24,6 @@ namespace Common.Battle
     }
     public enum SkillType
     {
-        NONE = -1,
         Normal = 0,
         Skill = 1
     }
@@ -36,8 +35,15 @@ namespace Common.Battle
     public enum TargetType
     {
         None = 0,
-        Self = 1,
-        Target = 2,
-        Position = 3
+        Target = 1,
+        Self = 2,
+        Position
+    }
+    public enum SkillResult
+    {
+        OK = 0,
+        InvalidTarget,
+        OutOfMP,
+        CoolDown
     }
 }

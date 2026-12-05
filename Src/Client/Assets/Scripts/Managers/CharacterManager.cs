@@ -15,11 +15,11 @@ namespace Managers
 {
     class CharacterManager : Singleton<CharacterManager>, IDisposable
     {
-        public Dictionary<int, Character> Characters = new Dictionary<int, Character>();
+        public Dictionary<int, Creature> Characters = new Dictionary<int, Creature>();
 
 
-        public UnityAction<Character> OnCharacterEnter;
-        public UnityAction<Character> OnCharacterLeave;
+        public UnityAction<Creature> OnCharacterEnter;
+        public UnityAction<Creature> OnCharacterLeave;
 
         public CharacterManager()
         {
@@ -48,7 +48,7 @@ namespace Managers
         public void AddCharacter(NCharacterInfo cha)
         {
             Debug.LogFormat("AddCharacter:{0}:{1} Map:{2} Entity:{3}", cha.Id, cha.Name, cha.mapId, cha.Entity.String());
-            Character character = new Character(cha);
+            Creature character = new Creature(cha);
             this.Characters[cha.EntityId] = character;
             EntityManager.Instance.AddEntity(character);
             if (OnCharacterEnter!=null)
@@ -74,9 +74,9 @@ namespace Managers
             }
 
         }
-        public Character GetCharacter(int id)
+        public Creature GetCharacter(int id)
         {
-            Character character;
+            Creature character;
             this.Characters.TryGetValue(id, out character);
             return character;
         }
