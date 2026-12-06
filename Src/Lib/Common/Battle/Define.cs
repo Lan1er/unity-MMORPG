@@ -39,11 +39,4 @@ namespace Common.Battle
         Self = 2,
         Position
     }
-    public enum SkillResult
-    {
-        OK = 0,
-        InvalidTarget,
-        OutOfMP,
-        CoolDown
-    }
 }

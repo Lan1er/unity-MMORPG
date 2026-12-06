@@ -16,7 +16,7 @@ namespace Entities
         public Vector3Int direction;
         public int speed;
 
-
+        public IEntityController Controller;
         private NEntity entityData;
         public NEntity EntityData
         {
@@ -61,6 +61,11 @@ namespace Entities
             entityData.Position.FromVector3Int(this.position);
             entityData.Direction.FromVector3Int(this.direction);
             entityData.Speed = this.speed;
+        }
+
+        public void CastSkill()
+        {
+
         }
     }
 }
