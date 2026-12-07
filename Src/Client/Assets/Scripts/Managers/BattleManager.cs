@@ -12,6 +12,9 @@ namespace Managers
 {
     class BattleManager : Singleton<BattleManager>
     {
+
+        public delegate void TargetChangedHandler(Creature target);
+        public event TargetChangedHandler OnTargetChanged;
         private Creature currentTarget;
         public Creature CurrentTarget
         {
@@ -33,6 +36,9 @@ namespace Managers
 
         public void SetTatget(Creature target)
         {
+            if(this.currentTarget != target && this.OnTargetChanged != null)
+                this.OnTargetChanged(target);
+
             this.currentTarget = target;
             Debug.LogFormat("BattleManager.SetTarget:[{0}:{1}]", target.entityId, target.Name);
         }

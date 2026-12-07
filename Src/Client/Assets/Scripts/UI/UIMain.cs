@@ -1,4 +1,5 @@
-﻿using Managers;
+﻿using Entities;
+using Managers;
 using Models;
 using System.Collections;
 using System.Collections.Generic;
@@ -12,11 +13,13 @@ public class UIMain : MonoSingleton<UIMain>
     public Text avatarLevel;
 
     public UITeam TeamWindow;
-
+    public UICreatureInfo targetUI;
 	// Use this for initialization
 	protected override void OnStart () 
     {
         this.UpdateAvatar();
+        this.targetUI.gameObject.SetActive(false);
+        BattleManager.Instance.OnTargetChanged += OnTargetChanged;
 	}
 
     void UpdateAvatar()
@@ -82,5 +85,18 @@ public class UIMain : MonoSingleton<UIMain>
     public void OnClickSkill()
     {
         UIManager.Instance.Show<UISkill>();
+    }
+
+    private void OnTargetChanged(Creature target)
+    {
+        if (target != null)
+        {
+            if(!targetUI.isActiveAndEnabled) targetUI.gameObject.SetActive(true);
+            targetUI.Target = target;
+        }
+        else
+        {
+            targetUI.gameObject.SetActive(false);
+        }
     }
 }

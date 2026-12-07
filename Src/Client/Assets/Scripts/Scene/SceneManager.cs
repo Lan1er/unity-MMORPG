@@ -1,4 +1,6 @@
-﻿using System.Collections;
+﻿using Models;
+using SkillBridge.Message;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;

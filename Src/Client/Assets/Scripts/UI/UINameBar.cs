@@ -10,7 +10,7 @@ public class UINameBar : MonoBehaviour {
 
 
 
-    public Creature character;
+    public Character character;
 
 
     // Use this for initialization

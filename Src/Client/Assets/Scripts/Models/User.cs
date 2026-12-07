@@ -27,7 +27,7 @@ namespace Models
 
 
         public MapDefine CurrentMapData { get; set; }
-        public Creature CurrentCharacter { get; set; }
+        public Character CurrentCharacter { get; set; }
         public SkillBridge.Message.NCharacterInfo CurrentCharacterInfo { get; set; }
 
         public PlayerInputController CurrentCharacterObject { get; set; }

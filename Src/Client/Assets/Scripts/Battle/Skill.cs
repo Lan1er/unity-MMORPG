@@ -32,15 +32,19 @@ namespace Battle
 
         public SkillResult CanCast(Creature target)
         {
-            //if(this.Define.CastTarget == Common.Battle.TargetType.Target)
-            //{
-            //    if(target == null || target == this.Owner)
-            //        return SkillResult.InvalidTarget;
-            //}
-            //if(this.Define.CastTarget == Common.Battle.TargetType.Target && BattleManager.Instance.CurrentPosition == null)
-            //{
-            //    return SkillResult.InvalidTarget;
-            //}
+            if(this.Define.CastTarget == Common.Battle.TargetType.Target)
+            {
+                if(target == null || target == this.Owner)
+                    return SkillResult.InvalidTarget;
+
+                int distance = (int)Vector3Int.Distance(this.Owner.position, target.position);
+                if(distance > this.Define.CastRange)
+                    return SkillResult.OutOfRange;
+            }
+            if(this.Define.CastTarget == Common.Battle.TargetType.Position && BattleManager.Instance.CurrentPosition == null)
+            {
+                return SkillResult.InvalidTarget;
+            }
             if(this.Owner.Attributes.MP < this.Define.MPCost)
             {
                 return SkillResult.OutOfMp;

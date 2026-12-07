@@ -20,6 +20,9 @@ GameObject:
   m_Component:
   - component: {fileID: 4504493377519452}
   - component: {fileID: 95170791749793246}
+  - component: {fileID: 54958124655517566}
+  - component: {fileID: 136002358395712268}
+  - component: {fileID: 114184811151640268}
   m_Layer: 0
   m_Name: M1004
   m_TagString: Untagged
@@ -1496,6 +1499,21 @@ Transform:
   m_Father: {fileID: 4558287458022860}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &54958124655517566
+Rigidbody:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1036403142511100}
+  serializedVersion: 2
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!95 &95170791749793246
 Animator:
   serializedVersion: 3
@@ -1514,6 +1532,42 @@ Animator:
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &114184811151640268
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1036403142511100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 422006e2d7ced2f4b9b2415cf83e4629, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  anim: {fileID: 95170791749793246}
+  rb: {fileID: 54958124655517566}
+  position: {x: 0, y: 0, z: 0}
+  direction: {x: 0, y: 0, z: 0}
+  lastPosition: {x: 0, y: 0, z: 0}
+  speed: 0
+  animSpeed: 1.5
+  jumpPower: 3
+  isPlayer: 0
+  rideController: {fileID: 0}
+  currentRide: 0
+  rideBone: {fileID: 0}
+--- !u!136 &136002358395712268
+CapsuleCollider:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1036403142511100}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  m_Radius: 0.44212696
+  m_Height: 2.1728005
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.9754584, z: -0.05787304}
 --- !u!137 &137788176611290316
 SkinnedMeshRenderer:
   m_ObjectHideFlags: 1
@@ -1529,7 +1583,7 @@ SkinnedMeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RenderingLayerMask: 4294967295
   m_Materials:
-  - {fileID: 2100002, guid: 7f3a6cb57b16c464c999c570035b8ebf, type: 3}
+  - {fileID: 2100000, guid: f7011b47559928d4a839c4031bf0f5b3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

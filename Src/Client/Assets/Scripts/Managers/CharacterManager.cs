@@ -15,11 +15,11 @@ namespace Managers
 {
     class CharacterManager : Singleton<CharacterManager>, IDisposable
     {
-        public Dictionary<int, Creature> Characters = new Dictionary<int, Creature>();
+        public Dictionary<int, Character> Characters = new Dictionary<int, Character>();
 
 
-        public UnityAction<Creature> OnCharacterEnter;
-        public UnityAction<Creature> OnCharacterLeave;
+        public UnityAction<Character> OnCharacterEnter;
+        public UnityAction<Character> OnCharacterLeave;
 
         public CharacterManager()
         {
@@ -45,18 +45,16 @@ namespace Managers
             this.Characters.Clear();
         }
 
-        public void AddCharacter(NCharacterInfo cha)
+        public void AddCharacter(Character character)
         {
-            Debug.LogFormat("AddCharacter:{0}:{1} Map:{2} Entity:{3}", cha.Id, cha.Name, cha.mapId, cha.Entity.String());
-            Creature character = new Creature(cha);
-            this.Characters[cha.EntityId] = character;
+            Debug.LogFormat("AddCharacter:{0}:{1} Map:{2} Entity:{3}", character.Id, character.Name, character.Info.mapId, character.entityId.ToString());
+
+            this.Characters[character.entityId] = character;
             EntityManager.Instance.AddEntity(character);
             if (OnCharacterEnter!=null)
             {
                 OnCharacterEnter(character);
             }
-            if(cha.EntityId == User.Instance.CurrentCharacterInfo.EntityId) 
-                User.Instance.CurrentCharacter = character;
         }
 
 
@@ -74,9 +72,9 @@ namespace Managers
             }
 
         }
-        public Creature GetCharacter(int id)
+        public Character GetCharacter(int id)
         {
-            Creature character;
+            Character character;
             this.Characters.TryGetValue(id, out character);
             return character;
         }

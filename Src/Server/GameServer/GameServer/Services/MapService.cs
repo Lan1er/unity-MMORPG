@@ -59,6 +59,7 @@ namespace GameServer.Services
             if (source.LinkTo == 0 || !DataManager.Instance.Teleporters.ContainsKey(source.LinkTo))
             {
                 Log.WarningFormat("Source TeleporterID [{0}] LinkTo ID [{1}] not existed", request.teleporterId,source.LinkTo);
+                return;
             }
 
             TeleporterDefine target = DataManager.Instance.Teleporters[source.LinkTo];

@@ -34,12 +34,12 @@ public class GameObjectManager : MonoSingleton<GameObjectManager>
 
     }
 
-    void OnCharacterEnter(Creature cha)
+    void OnCharacterEnter(Character cha)
     {
         CreateCharacterObject(cha);
     }
 
-    void OnCharacterLeave(Creature character)
+    void OnCharacterLeave(Character character)
     {
         if (!Characters.ContainsKey(character.entityId))
             return;
@@ -60,7 +60,7 @@ public class GameObjectManager : MonoSingleton<GameObjectManager>
         }
     }
 
-    private void CreateCharacterObject(Creature character)
+    private void CreateCharacterObject(Character character)
     {
         if (!Characters.ContainsKey(character.entityId) || Characters[character.entityId] == null)
         {
@@ -79,7 +79,7 @@ public class GameObjectManager : MonoSingleton<GameObjectManager>
             InitGameObject(Characters[character.entityId], character);
         }
     }
-    private void InitGameObject(GameObject go, Creature character)
+    private void InitGameObject(GameObject go, Character character)
     {
         go.transform.position = GameObjectTool.LogicToWorld(character.position);
         go.transform.forward = GameObjectTool.LogicToWorld(character.direction);

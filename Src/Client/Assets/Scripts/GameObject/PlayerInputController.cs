@@ -11,7 +11,7 @@ public class PlayerInputController : MonoBehaviour {
     public Rigidbody rb;
     SkillBridge.Message.CharacterState state;
 
-    public Creature character;
+    public Character character;
 
     public float rotateSpeed = 2.0f;
 
@@ -42,7 +42,7 @@ public class PlayerInputController : MonoBehaviour {
             cinfo.Entity.Direction.Y = 100;
             cinfo.Entity.Direction.Z = 0;
             cinfo.attrDynamic = new NAttributeDynamic();
-            this.character = new Creature(cinfo);
+            this.character = new Character(cinfo);
 
             if (entityController != null) entityController.entity = this.character;
         }
@@ -50,6 +50,7 @@ public class PlayerInputController : MonoBehaviour {
         {
             agent = this.gameObject.AddComponent<NavMeshAgent>();
             agent.stoppingDistance = 0.3f;
+            agent.updatePosition = false;
         }
     }
     public void StartNav(Vector3 target)
@@ -58,11 +59,17 @@ public class PlayerInputController : MonoBehaviour {
     }
     IEnumerator BeginNav(Vector3 target)
     {
+        agent.updatePosition = false;
+        agent.enabled = true;
+        agent.Warp(transform.position);
+        agent.updatePosition = true;
+        agent.ResetPath();
         agent.SetDestination(target);
         yield return null;
         autoNav = true;
         if(state != CharacterState.Move)
         {
+            agent.updatePosition = true;
             state = CharacterState.Move;
             this.character.MoveForward();
             this.SendEntityEvent(EntityEvent.MoveFwd);
@@ -80,7 +87,8 @@ public class PlayerInputController : MonoBehaviour {
             this.character.Stop();
             this.SendEntityEvent(EntityEvent.Idle);
         }
-        NavPathRender.Instance.SetPath(null,Vector3.zero);
+        agent.updatePosition = false;
+        NavPathRender.Instance.SetPath(null, Vector3.zero);
     }
     public void NavMove()
     {
@@ -158,6 +166,8 @@ public class PlayerInputController : MonoBehaviour {
             Quaternion rot = new Quaternion();
             rot.SetFromToRotation(dir, this.transform.forward);
             
+            agent.nextPosition = this.transform.position;
+
             if(rot.eulerAngles.y > this.turnAngle && rot.eulerAngles.y < (360 - this.turnAngle))
             {
                 character.SetDirection(GameObjectTool.WorldToLogic(this.transform.forward));
@@ -178,7 +188,7 @@ public class PlayerInputController : MonoBehaviour {
         this.speed = (int)(offset.magnitude * 100f / Time.deltaTime);
         //Debug.LogFormat("LateUpdate velocity {0} : {1}", this.rb.velocity.magnitude, this.speed);
         this.lastPos = this.rb.transform.position;
-        
+
         if ((GameObjectTool.WorldToLogic(this.rb.transform.position) - this.character.position).magnitude > 50)
         {
             this.character.SetPosition(GameObjectTool.WorldToLogic(this.rb.transform.position));

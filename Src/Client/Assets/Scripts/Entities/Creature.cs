@@ -74,6 +74,12 @@ namespace Entities
             this.SkillMgr = new SkillManager(this);
         }
 
+        public void UpdateInfo(NCharacterInfo info)
+        {
+            this.SetEntityData(info.Entity);
+            this.Info = info;
+            this.Attributes.Init(this.Define,this.Info.Level,this.GetEquips(),this.Info.attrDynamic);
+        }
         public virtual List<EquipDefine> GetEquips()
         {
             return null;

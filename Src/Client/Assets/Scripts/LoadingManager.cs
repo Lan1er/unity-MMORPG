@@ -49,6 +49,7 @@ public class LoadingManager : MonoBehaviour {
         ShopManager.Instance.Init();
         ChatService.Instance.Init();
         SoundManager.Instance.PlayMusic(SoundDefine.Music_Login);
+        BattleManager.Instance.Init();
         // Fake Loading Simulate
         for (float i = 50; i < 100;)
         {

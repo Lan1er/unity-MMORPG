@@ -19816,8 +19816,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: -0.00006452278}
-  m_SizeDelta: {x: -11.26, y: 27.739939}
+  m_AnchoredPosition: {x: 0, y: -0.000030517578}
+  m_SizeDelta: {x: -11.26, y: 22.7758}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &528241657
 MonoBehaviour:
@@ -26655,7 +26655,7 @@ RectTransform:
   m_Father: {fileID: 2036190801}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.000000059604645}
+  m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 20}
@@ -48392,6 +48392,7 @@ MonoBehaviour:
   avatarName: {fileID: 282546785}
   avatarLevel: {fileID: 667941274}
   TeamWindow: {fileID: 1306232472}
+  targetUI: {fileID: 2008010485}
 --- !u!114 &1415483397
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48465,6 +48466,7 @@ RectTransform:
   - {fileID: 2062180318}
   - {fileID: 1352549784}
   - {fileID: 732595160}
+  - {fileID: 2008010484}
   m_Father: {fileID: 0}
   m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -59272,7 +59274,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0025234222, y: -0.00006484985}
+  m_AnchoredPosition: {x: -0.0025234222, y: -0.000049591064}
   m_SizeDelta: {x: 0, y: 100.54}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!1 &1764802960
@@ -67789,6 +67791,59 @@ CanvasRenderer:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 2004793254}
   m_CullTransparentMesh: 0
+--- !u!1001 &2008010483
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1415483400}
+    m_Modifications:
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_LocalPosition.x
+      value: -471
+      objectReference: {fileID: 0}
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_LocalPosition.y
+      value: 408
+      objectReference: {fileID: 0}
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_LocalPosition.z
+      value: -3.7469702
+      objectReference: {fileID: 0}
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+      propertyPath: m_RootOrder
+      value: 6
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 31bba62c7f5aa0b428a27505030b431b, type: 2}
+  m_IsPrefabAsset: 0
+--- !u!4 &2008010484 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4362896516491274, guid: 31bba62c7f5aa0b428a27505030b431b,
+    type: 2}
+  m_PrefabInternal: {fileID: 2008010483}
+--- !u!114 &2008010485 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 114769711080112668, guid: 31bba62c7f5aa0b428a27505030b431b,
+    type: 2}
+  m_PrefabInternal: {fileID: 2008010483}
+  m_Script: {fileID: 11500000, guid: b0eb437c7563dd044a3a00b6fbf9dc35, type: 3}
 --- !u!1 &2010902775
 GameObject:
   m_ObjectHideFlags: 0
@@ -69406,8 +69461,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 742532520}
   m_HandleRect: {fileID: 742532519}
   m_Direction: 2
-  m_Value: 1
-  m_Size: 0.99999994
+  m_Value: 0
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
