@@ -1,5 +1,6 @@
 ﻿using Common;
 using Common.Data;
+using GameServer.Battle;
 using GameServer.Entities;
 using GameServer.Managers;
 using GameServer.Services;
@@ -36,6 +37,8 @@ namespace GameServer.Models
         Dictionary<int, MapCharacter> MapCharacters = new Dictionary<int, MapCharacter>();
 
         SpawnManager SpawnManager = new SpawnManager();
+
+        public Battle.Battle Battle;
         public MonsterManager MonsterManager = new MonsterManager();
 
         internal Map(MapDefine define)
@@ -43,11 +46,13 @@ namespace GameServer.Models
             this.Define = define;
             this.SpawnManager.Init(this);
             this.MonsterManager.Init(this);
+            this.Battle = new Battle.Battle(this);
         }
 
         internal void Update()
         {
             SpawnManager.Update();
+            this.Battle.Update();
         }
 
         /// <summary>

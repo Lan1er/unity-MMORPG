@@ -16,8 +16,16 @@ namespace Battle
         public Creature Owner;
         public SkillDefine Define;
         public float cd;
+
+        public NDamageInfo Damage { get; private set; }
+
         private float castTime = 0;
+
+        private float SkillTime;
+
         public bool IsCasting = false;
+        private int hit;
+
         public float CD
         {
             get { return cd; }
@@ -56,11 +64,13 @@ namespace Battle
             
             return SkillResult.Ok;
         }
-        public void BeginCast()
+        public void BeginCast(NDamageInfo damage)
         {
             this.IsCasting = true;
             this.castTime = 0;
+            this.SkillTime = 0;
             this.cd = this.Define.CD;
+            this.Damage = damage;
             this.Owner.PlayAnim(this.Define.SkillAnim);
         }
 
@@ -68,9 +78,29 @@ namespace Battle
         {
             if(this.IsCasting)
             {
+                this.SkillTime += delta;
+                if(this.SkillTime > 0.5f && this.hit == 0)
+                {
+                    this.DoHit();
+                }
+                if(this.SkillTime >= this.Define.CD)
+                {
+                    this.SkillTime = 0;
+                }
             }
             UpdateCD(delta);
         }
+
+        private void DoHit()
+        {
+            if(this.Damage != null)
+            {
+                var cha = CharacterManager.Instance.GetCharacter(this.Damage.entityId);
+                cha.DoDamage(this.Damage);
+            }
+            this.hit++;
+        }
+
         private void UpdateCD(float delta)
         {
             if(this.cd > 0)
