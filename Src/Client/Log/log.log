@@ -1,706 +1,467 @@
-2026-12-08 14:27:22,798 [ 1] INFO  Unity: LoadingManager start
-2026-12-08 14:27:25,803 [ 1] INFO  Unity: DataManager > DataManager()
-2026-12-08 14:27:28,692 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
-2026-12-08 14:27:28,693 [ 1] INFO  Unity: ConnectToServer() Start 
-2026-12-08 14:27:28,695 [ 1] INFO  Unity: DoConnect
-2026-12-08 14:27:28,696 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
-2026-12-08 14:27:28,698 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
+2026-12-14 15:54:40,603 [ 1] INFO  Unity: LoadingManager start
+2026-12-14 15:54:43,607 [ 1] INFO  Unity: DataManager > DataManager()
+2026-12-14 15:54:46,375 [ 1] INFO  Unity: UserLoginRequest::user :111 psw:111
+2026-12-14 15:54:46,376 [ 1] INFO  Unity: ConnectToServer() Start 
+2026-12-14 15:54:46,379 [ 1] INFO  Unity: DoConnect
+2026-12-14 15:54:46,380 [ 1] INFO  Unity: NetClient.DoConnect on 127.0.0.1:8000
+2026-12-14 15:54:46,382 [ 1] INFO  Unity: Connect[0] to server 127.0.0.1:8000
 
-2026-12-08 14:27:28,701 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
-2026-12-08 14:27:28,783 [ 1] INFO  Unity: OnLogin:Success [None]
-2026-12-08 14:27:28,784 [ 1] INFO  Unity: LoadLevel: CharSelect
-2026-12-08 14:27:29,044 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-12-08 14:27:29,081 [ 1] WARN  Unity: Failed to create agent because there is no valid NavMesh
+2026-12-14 15:54:46,383 [ 1] INFO  Unity: LoadingMesager::OnGameServerConnect :0 reason:Success
+2026-12-14 15:54:47,396 [ 1] INFO  Unity: OnLogin:Success [None]
+2026-12-14 15:54:47,397 [ 1] INFO  Unity: LoadLevel: CharSelect
+2026-12-14 15:54:47,629 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-12-14 15:54:47,644 [ 1] WARN  Unity: Failed to create agent because there is no valid NavMesh
 UnityEngine.GameObject:AddComponent()
 PlayerInputController:Start() (at Assets/Scripts/GameObject/PlayerInputController.cs:51)
 
-2026-12-08 14:27:29,098 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,133 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,137 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,139 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,141 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,142 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,148 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,154 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,161 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,162 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,168 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,172 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,179 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,180 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,186 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,192 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,193 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,199 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,205 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,213 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,214 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,220 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,226 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,227 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,234 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,240 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,240 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,246 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,253 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,259 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,260 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,267 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,273 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,274 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,281 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,288 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,294 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,294 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,303 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,309 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,310 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,316 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,323 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,324 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,330 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,338 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,347 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,347 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,354 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,360 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,361 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,369 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,373 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,380 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,380 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,387 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,394 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,395 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,398 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,406 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,406 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,410 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,419 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,425 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,426 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,433 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,440 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,441 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,449 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,456 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,462 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,463 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,470 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,477 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,478 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,486 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,492 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,493 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,500 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,506 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,507 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,515 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,522 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,528 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,529 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,538 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,545 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,546 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,552 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,558 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,559 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,565 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,572 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,580 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,580 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,588 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,594 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,595 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,600 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,606 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,612 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,612 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,619 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,625 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,626 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,632 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,639 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,646 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,648 [ 1] INFO  Unity: Select Char:[3]222[Warrior]
-2026-12-08 14:27:29,659 [ 1] WARN  Unity: Failed to create agent because there is no valid NavMesh
-UnityEngine.GameObject:AddComponent()
-PlayerInputController:Start() (at Assets/Scripts/GameObject/PlayerInputController.cs:51)
+2026-12-14 15:54:47,662 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,696 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,701 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,702 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,705 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,713 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,714 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,718 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,724 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,731 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,731 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,739 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,748 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,748 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,752 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,758 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,759 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,763 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,767 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,775 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,782 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,782 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,790 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,796 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,797 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,805 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,812 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,812 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,816 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,823 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,830 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,830 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,834 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,838 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,846 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,846 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,854 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,861 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,862 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,870 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,876 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,877 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,881 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,889 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,895 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,896 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,904 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,912 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,912 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,920 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,926 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,927 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,935 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,943 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,943 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,947 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,954 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,960 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,961 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,969 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,975 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,976 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,984 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,988 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:47,992 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,000 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,000 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,008 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,012 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,013 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,016 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,024 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,030 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,031 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,035 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,042 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,043 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,047 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,054 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,062 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,062 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,070 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,076 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,077 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,085 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,092 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,098 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,099 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,104 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,110 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,111 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,117 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,123 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,129 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,130 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,136 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,143 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,143 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,149 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,157 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,163 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,164 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,171 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,176 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,177 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,183 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,190 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,196 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,197 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,204 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,211 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,212 [ 1] INFO  Unity: Select Char:[1]111[Archer]
+2026-12-14 15:54:48,215 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,218 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,225 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,233 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,233 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,237 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,243 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,243 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,249 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,257 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,264 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,265 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,269 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,276 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,282 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,283 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,291 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,298 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,299 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,306 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,312 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,313 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,320 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,327 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,327 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,335 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,343 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,349 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,350 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,358 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,365 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,366 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,374 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,381 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,381 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,385 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,389 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,397 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,398 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,401 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,408 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,414 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,415 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,422 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,428 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,429 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,436 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,442 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,448 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,449 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,455 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,463 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,463 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,471 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,476 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,477 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,484 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,491 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,497 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,498 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,504 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,511 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,512 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,517 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,523 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,529 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,529 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,537 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,543 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,549 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,550 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,557 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,563 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,564 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,571 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,577 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,578 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,585 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,592 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,599 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,600 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,606 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,615 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,615 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,622 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,628 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,629 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,635 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,643 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,647 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,648 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,651 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,659 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,665 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,666 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,672 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,679 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,679 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,685 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,691 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,698 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,699 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,705 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,711 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,712 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,718 [ 1] INFO  Unity: UserGameEnterRequest::characterId :0
+2026-12-14 15:54:48,720 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,723 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,729 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,729 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,736 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,742 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,749 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,750 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,756 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,762 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,763 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,771 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,777 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,781 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,782 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,786 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,792 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,799 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,800 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,808 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,816 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,816 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,825 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,829 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,830 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,836 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,840 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,847 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,848 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,856 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,863 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,864 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,877 [ 1] INFO  Unity: OnGameEnter:Success [None]
+2026-12-14 15:54:48,878 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
+2026-12-14 15:54:48,878 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
+2026-12-14 15:54:48,884 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,887 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:48,889 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
+2026-12-14 15:54:48,890 [ 1] INFO  Unity: AddCharacter:1:111 Map:1 Entity:1
+2026-12-14 15:54:48,892 [ 1] INFO  Unity: LoadLevel: MainCity
+2026-12-14 15:54:49,242 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,251 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,251 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,251 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,252 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,252 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,252 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,252 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,467 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,468 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,468 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,468 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,468 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,469 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,469 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,478 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,478 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,486 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,490 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
 
-2026-12-08 14:27:29,659 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,662 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,663 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,666 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,674 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,674 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,679 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,687 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,691 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,699 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,699 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,703 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,707 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,715 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,716 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,720 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,726 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,727 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,734 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,743 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,744 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,749 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,754 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,762 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,763 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,766 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,774 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,778 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,779 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,786 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,791 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,798 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,798 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,803 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,807 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,810 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,811 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,815 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,820 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,824 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,828 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,829 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,832 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,840 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,844 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,844 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,848 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,855 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,862 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,863 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,870 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,875 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,876 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,882 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,890 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,898 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,898 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,902 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,908 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,909 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,917 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,924 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,931 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,931 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,938 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,945 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,946 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,954 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,962 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,962 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,967 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,974 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,975 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,979 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,987 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,993 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,994 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:29,998 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,006 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,010 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,011 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,018 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,024 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,026 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,030 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,035 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,042 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,043 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,051 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,058 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,064 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,064 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,072 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,077 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,078 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,085 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,091 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,092 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,098 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,106 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,112 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,113 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,118 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,125 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,127 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,133 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,139 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,145 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,146 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,151 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,156 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,162 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,163 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,170 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,176 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,177 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,181 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,189 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,194 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,195 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,202 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,208 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,209 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,217 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,223 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,230 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,231 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,237 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,244 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,245 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,252 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,258 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,259 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,265 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,272 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,279 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,280 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,286 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,292 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,293 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,300 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,306 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,312 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,313 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,318 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,325 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,332 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,333 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,340 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,346 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,347 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,354 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,359 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,360 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,367 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,373 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,380 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,380 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,387 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,393 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,394 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,400 [ 1] INFO  Unity: UserGameEnterRequest::characterId :1
-2026-12-08 14:27:30,402 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,405 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,410 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:30,418 [ 1] INFO  Unity: OnGameEnter:Success [None]
-2026-12-08 14:27:30,419 [ 1] INFO  Unity: ItemManager:Init[Id:1,Count: 20]
-2026-12-08 14:27:30,419 [ 1] INFO  Unity: ItemManager:Init[Id:2,Count: 20]
-2026-12-08 14:27:30,424 [ 1] INFO  Unity: OnMapCharacterEnter:Map:1 Count:1
-2026-12-08 14:27:30,425 [ 1] INFO  Unity: AddCharacter:3:222 Map:1 Entity:10
-2026-12-08 14:27:30,426 [ 1] INFO  Unity: LoadLevel: MainCity
-2026-12-08 14:27:30,994 [ 1] WARN  Unity: No mesh data available for mesh Sphere001 on particle system fx_portal. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
-UnityEngine.Resources:Load(String)
-Resloader:Load(String) (at Assets/Scripts/Assets/Resloader.cs:11)
-SoundManager:PlayMusic(String) (at Assets/Scripts/Sound/SoundManager.cs:82)
-Services.MapService:EnterMap(Int32) (at Assets/Scripts/Services/MapService.cs:78)
-Services.MapService:OnMapCharacterEnter(Object, MapCharacterEnterResponse) (at Assets/Scripts/Services/MapService.cs:57)
-Network.MessageDistributer`1:RaiseEvent(Object, MapCharacterEnterResponse)
-Network.MessageDispatch`1:Dispatch(Object, NetMessageResponse)
-Network.MessageDistributer`1:Distribute()
-Network.NetClient:ProceeMessage() (at Assets/Scripts/Network/NetClient.cs:418)
-Network.NetClient:Update() (at Assets/Scripts/Network/NetClient.cs:436)
-
-2026-12-08 14:27:30,994 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,012 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,013 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,013 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,013 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,013 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,014 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,014 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
-2026-12-08 14:27:31,096 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-12-08 14:27:31,134 [ 1] INFO  Unity: SetChannel:Local
-2026-12-08 14:27:32,113 [ 1] INFO  Unity: SetDirection:(98, -19, 0)
-2026-12-08 14:27:32,113 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5000,4000,820) DIR:(98,-19,0) SPD:0
-2026-12-08 14:27:32,157 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:27:32,158 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5000,4000,820) DIR:(98,-19,0) SPD:300
-2026-12-08 14:27:32,208 [ 1] INFO  Unity: SetDirection:(93, -37, 0)
-2026-12-08 14:27:32,208 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5015,3997,820) DIR:(93,-37,0) SPD:300
-2026-12-08 14:27:32,294 [ 1] INFO  Unity: SetDirection:(85, -53, 0)
-2026-12-08 14:27:32,294 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5040,3987,820) DIR:(85,-53,0) SPD:300
-2026-12-08 14:27:32,391 [ 1] INFO  Unity: SetDirection:(72, -69, 0)
-2026-12-08 14:27:32,392 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5064,3969,820) DIR:(72,-69,0) SPD:300
-2026-12-08 14:27:32,476 [ 1] INFO  Unity: SetDirection:(59, -81, 0)
-2026-12-08 14:27:32,477 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5084,3954,820) DIR:(59,-81,0) SPD:300
-2026-12-08 14:27:32,560 [ 1] INFO  Unity: SetDirection:(44, -90, 0)
-2026-12-08 14:27:32,561 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5099,3934,820) DIR:(44,-90,0) SPD:300
-2026-12-08 14:27:32,659 [ 1] INFO  Unity: SetDirection:(24, -97, 0)
-2026-12-08 14:27:32,659 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5111,3904,820) DIR:(24,-97,0) SPD:300
-2026-12-08 14:27:32,760 [ 1] INFO  Unity: SetDirection:(4, -100, 0)
-2026-12-08 14:27:32,760 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5117,3874,820) DIR:(4,-100,0) SPD:300
-2026-12-08 14:27:32,847 [ 1] INFO  Unity: SetDirection:(-14, -99, 0)
-2026-12-08 14:27:32,848 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5117,3849,820) DIR:(-14,-99,0) SPD:300
-2026-12-08 14:27:32,943 [ 1] INFO  Unity: SetDirection:(-34, -94, 0)
-2026-12-08 14:27:32,943 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5111,3819,820) DIR:(-34,-94,0) SPD:300
-2026-12-08 14:27:33,042 [ 1] INFO  Unity: SetDirection:(-51, -86, 0)
-2026-12-08 14:27:33,042 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5099,3789,820) DIR:(-51,-86,0) SPD:300
-2026-12-08 14:27:33,460 [ 1] INFO  Unity: SetDirection:(-65, -76, 0)
-2026-12-08 14:27:33,460 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5024,3689,820) DIR:(-65,-76,0) SPD:300
-2026-12-08 14:27:34,195 [ 1] INFO  Unity: SetDirection:(-78, -63, 0)
-2026-12-08 14:27:34,196 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4892,3513,820) DIR:(-78,-63,0) SPD:300
-2026-12-08 14:27:35,182 [ 1] INFO  Unity: Stop
-2026-12-08 14:27:35,182 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4656,3336,820) DIR:(-78,-63,0) SPD:0
-2026-12-08 14:27:35,198 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:27:35,199 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4656,3336,820) DIR:(-78,-63,0) SPD:300
-2026-12-08 14:27:36,534 [ 1] INFO  Unity: SetDirection:(-88, -48, 0)
-2026-12-08 14:27:36,534 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4336,3096,820) DIR:(-88,-48,0) SPD:300
-2026-12-08 14:27:36,985 [ 1] INFO  Unity: SetDirection:(-95, -31, 0)
-2026-12-08 14:27:36,985 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4228,3042,820) DIR:(-95,-31,0) SPD:300
-2026-12-08 14:27:37,721 [ 1] INFO  Unity: SetDirection:(-99, -14, 0)
-2026-12-08 14:27:37,722 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4008,2954,820) DIR:(-99,-14,0) SPD:300
-2026-12-08 14:27:40,242 [ 1] INFO  Unity: SetPosition:(3281, 2842, 806)
-2026-12-08 14:27:40,243 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(3281,2842,806) DIR:(-99,-14,0) SPD:300
-2026-12-08 14:27:43,049 [ 1] INFO  Unity: SetPosition:(2448, 2724, 806)
-2026-12-08 14:27:43,049 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2448,2724,806) DIR:(-99,-14,0) SPD:300
-2026-12-08 14:27:45,186 [ 1] INFO  Unity: TeleproterObject: Character [222] Enter Teleporter [3:主城传入点1]
-2026-12-08 14:27:45,756 [ 1] INFO  Unity: SetDirection:(-100, 4, 0)
-2026-12-08 14:27:45,756 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(1638,2562,806) DIR:(-100,4,0) SPD:300
-2026-12-08 14:27:45,872 [ 1] INFO  Unity: SetPosition:(1610, 2612, 806)
-2026-12-08 14:27:45,872 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(1610,2612,806) DIR:(-100,4,0) SPD:300
-2026-12-08 14:27:47,706 [ 1] INFO  Unity: SetDirection:(-99, -14, 0)
-2026-12-08 14:27:47,706 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(1060,2612,806) DIR:(-99,-14,0) SPD:300
-2026-12-08 14:27:49,128 [ 1] INFO  Unity: TeleproterObject: Character [222] Enter Teleporter [1:主城->野外]
-2026-12-08 14:27:49,128 [ 1] INFO  Unity: MapTeleportRequest :teleporterID:1
-2026-12-08 14:27:49,140 [ 1] INFO  Unity: OnMapCharacterLeave: CharID: 10
-2026-12-08 14:27:49,141 [ 1] INFO  Unity: RemoveCharacter: 10
-2026-12-08 14:27:49,142 [ 1] INFO  Unity: OnMapCharacterEnter:Map:2 Count:5
-2026-12-08 14:27:49,143 [ 1] INFO  Unity: AddCharacter:3:222 Map:2 Entity:10
-2026-12-08 14:27:49,147 [ 1] INFO  Unity: AddCharacter:0:恶鬼 Map:2 Entity:2
-2026-12-08 14:27:49,159 [ 1] INFO  Unity: AddCharacter:0:山丘巨人 Map:2 Entity:3
-2026-12-08 14:27:49,172 [ 1] INFO  Unity: AddCharacter:0:小恶魔 Map:2 Entity:4
-2026-12-08 14:27:49,182 [ 1] INFO  Unity: AddCharacter:0:死神 Map:2 Entity:5
-2026-12-08 14:27:49,197 [ 1] INFO  Unity: LoadLevel: Map01
-2026-12-08 14:27:49,345 [ 1] INFO  Unity: Character_3_222 OnDestroy :ID:10 POS:(2850, 3971, 65) DIR:(100, 0, 0) SPD:300 
-2026-12-08 14:27:49,347 [ 1] INFO  Unity: SetPosition:(2850, 3971, 802)
-2026-12-08 14:27:49,348 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2850,3971,802) DIR:(100,0,0) SPD:300
-2026-12-08 14:27:49,466 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:27:49,467 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2855,3971,802) DIR:(100,0,0) SPD:300
-2026-12-08 14:27:49,570 [ 1] INFO  Unity: LevelLoadCompleted:1
-2026-12-08 14:27:49,572 [ 1] INFO  Unity: Stop
-2026-12-08 14:27:49,572 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2885,3971,802) DIR:(100,0,0) SPD:0
-2026-12-08 14:27:49,908 [ 1] INFO  Unity: SetPosition:(2878, 3971, 748)
-2026-12-08 14:27:49,908 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,748) DIR:(100,0,0) SPD:0
-2026-12-08 14:27:50,010 [ 1] INFO  Unity: SetDirection:(98, -17, 0)
-2026-12-08 14:27:50,010 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,748) DIR:(98,-17,0) SPD:0
-2026-12-08 14:27:50,049 [ 1] INFO  Unity: SetPosition:(2878, 3971, 695)
-2026-12-08 14:27:50,049 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,695) DIR:(98,-17,0) SPD:0
-2026-12-08 14:27:50,108 [ 1] INFO  Unity: SetDirection:(94, -35, 0)
-2026-12-08 14:27:50,108 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,695) DIR:(94,-35,0) SPD:0
-2026-12-08 14:27:50,144 [ 1] INFO  Unity: SetPosition:(2878, 3971, 643)
-2026-12-08 14:27:50,144 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,643) DIR:(94,-35,0) SPD:0
-2026-12-08 14:27:50,208 [ 1] INFO  Unity: SetDirection:(86, -52, 0)
-2026-12-08 14:27:50,209 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,643) DIR:(86,-52,0) SPD:0
-2026-12-08 14:27:50,229 [ 1] INFO  Unity: SetPosition:(2878, 3971, 592)
-2026-12-08 14:27:50,230 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,592) DIR:(86,-52,0) SPD:0
-2026-12-08 14:27:50,312 [ 1] INFO  Unity: SetPosition:(2878, 3971, 535)
-2026-12-08 14:27:50,312 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,535) DIR:(86,-52,0) SPD:0
-2026-12-08 14:27:50,380 [ 1] INFO  Unity: SetPosition:(2878, 3971, 484)
-2026-12-08 14:27:50,381 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,484) DIR:(86,-52,0) SPD:0
-2026-12-08 14:27:50,392 [ 1] INFO  Unity: SetDirection:(75, -66, 0)
-2026-12-08 14:27:50,392 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,484) DIR:(75,-66,0) SPD:0
-2026-12-08 14:27:50,443 [ 1] INFO  Unity: SetPosition:(2878, 3971, 429)
-2026-12-08 14:27:50,444 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,429) DIR:(75,-66,0) SPD:0
-2026-12-08 14:27:50,514 [ 1] INFO  Unity: SetPosition:(2878, 3971, 369)
-2026-12-08 14:27:50,514 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,369) DIR:(75,-66,0) SPD:0
-2026-12-08 14:27:50,580 [ 1] INFO  Unity: SetPosition:(2878, 3971, 305)
-2026-12-08 14:27:50,581 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,305) DIR:(75,-66,0) SPD:0
-2026-12-08 14:27:50,626 [ 1] INFO  Unity: SetPosition:(2878, 3971, 254)
-2026-12-08 14:27:50,626 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,254) DIR:(75,-66,0) SPD:0
-2026-12-08 14:27:50,677 [ 1] INFO  Unity: SetPosition:(2878, 3971, 201)
-2026-12-08 14:27:50,677 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,201) DIR:(75,-66,0) SPD:0
-2026-12-08 14:27:50,713 [ 1] INFO  Unity: SetDirection:(86, -51, 0)
-2026-12-08 14:27:50,714 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,201) DIR:(86,-51,0) SPD:0
-2026-12-08 14:27:50,728 [ 1] INFO  Unity: SetPosition:(2878, 3971, 145)
-2026-12-08 14:27:50,729 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,145) DIR:(86,-51,0) SPD:0
-2026-12-08 14:27:50,778 [ 1] INFO  Unity: TeleproterObject: Character [222] Enter Teleporter [6:野外传入点]
-2026-12-08 14:27:50,779 [ 1] INFO  Unity: SetPosition:(2878, 3971, 87)
-2026-12-08 14:27:50,779 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,87) DIR:(86,-51,0) SPD:0
-2026-12-08 14:27:50,826 [ 1] INFO  Unity: SetDirection:(94, -33, 0)
-2026-12-08 14:27:50,826 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,87) DIR:(94,-33,0) SPD:0
-2026-12-08 14:27:50,828 [ 1] INFO  Unity: SetPosition:(2878, 3971, 26)
-2026-12-08 14:27:50,828 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,26) DIR:(94,-33,0) SPD:0
-2026-12-08 14:27:51,013 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:27:51,013 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(2878,3971,26) DIR:(94,-33,0) SPD:300
-2026-12-08 14:27:52,847 [ 1] INFO  Unity: SetPosition:(3400, 3788, 6)
-2026-12-08 14:27:52,848 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(3400,3788,6) DIR:(94,-33,0) SPD:300
-2026-12-08 14:27:52,900 [ 1] INFO  Unity: SetDirection:(87, -49, 0)
-2026-12-08 14:27:52,901 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(3415,3782,6) DIR:(87,-49,0) SPD:300
-2026-12-08 14:27:54,387 [ 1] INFO  Unity: SetPosition:(3802, 3564, 6)
-2026-12-08 14:27:54,388 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(3802,3564,6) DIR:(87,-49,0) SPD:300
-2026-12-08 14:27:55,090 [ 1] INFO  Unity: SetDirection:(94, -33, 0)
-2026-12-08 14:27:55,091 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(3970,3480,6) DIR:(94,-33,0) SPD:300
-2026-12-08 14:27:57,436 [ 1] INFO  Unity: BattleManager.SetTarget:[4:小恶魔]
-2026-12-08 14:27:57,762 [ 1] INFO  Unity: SetDirection:(87, -50, 0)
-2026-12-08 14:27:57,763 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4770,3160,6) DIR:(87,-50,0) SPD:300
-2026-12-08 14:27:57,873 [ 1] INFO  Unity: SetDirection:(77, -64, 0)
-2026-12-08 14:27:57,874 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4798,3139,6) DIR:(77,-64,0) SPD:300
-2026-12-08 14:27:58,129 [ 1] INFO  Unity: SetDirection:(64, -77, 0)
-2026-12-08 14:27:58,129 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4858,3094,6) DIR:(64,-77,0) SPD:300
-2026-12-08 14:27:58,460 [ 1] INFO  Unity: Stop
-2026-12-08 14:27:58,460 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4918,3014,6) DIR:(64,-77,0) SPD:0
-2026-12-08 14:27:58,462 [ 1] INFO  Unity: SetPosition:(4888, 3058, 6)
-2026-12-08 14:27:58,462 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4888,3058,6) DIR:(64,-77,0) SPD:0
-2026-12-08 14:27:59,660 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:27:59,660 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4888,3058,6) DIR:(64,-77,0) SPD:300
-2026-12-08 14:27:59,746 [ 1] INFO  Unity: SetDirection:(49, -87, 0)
-2026-12-08 14:27:59,746 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4903,3038,6) DIR:(49,-87,0) SPD:300
-2026-12-08 14:27:59,899 [ 1] INFO  Unity: SetDirection:(30, -95, 0)
-2026-12-08 14:27:59,903 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4921,3002,6) DIR:(30,-95,0) SPD:300
-2026-12-08 14:27:59,996 [ 1] INFO  Unity: SetDirection:(11, -99, 0)
-2026-12-08 14:27:59,997 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4933,2972,6) DIR:(11,-99,0) SPD:300
-2026-12-08 14:28:00,062 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:00,063 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(11,-99,0) SPD:0
-2026-12-08 14:28:00,080 [ 1] INFO  Unity: SetDirection:(-7, -100, 0)
-2026-12-08 14:28:00,081 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(-7,-100,0) SPD:0
-2026-12-08 14:28:00,180 [ 1] INFO  Unity: SetDirection:(-27, -96, 0)
-2026-12-08 14:28:00,181 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(-27,-96,0) SPD:0
-2026-12-08 14:28:00,280 [ 1] INFO  Unity: SetDirection:(-45, -89, 0)
-2026-12-08 14:28:00,281 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(-45,-89,0) SPD:0
-2026-12-08 14:28:00,428 [ 1] INFO  Unity: SetDirection:(-60, -80, 0)
-2026-12-08 14:28:00,429 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(-60,-80,0) SPD:0
-2026-12-08 14:28:00,503 [ 1] INFO  Unity: SendSkillCast: skill:101 caster:10 target:4 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:00,561 [ 1] INFO  Unity: OnSkillCast: skill:101 caster:10 target:4 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:01,052 [ 1] INFO  Unity: DoDamage:SkillBridge.Message.NDamageInfo
-2026-12-08 14:28:02,181 [ 1] INFO  Unity: SetDirection:(-44, -90, 0)
-2026-12-08 14:28:02,182 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(-44,-90,0) SPD:0
-2026-12-08 14:28:02,286 [ 1] INFO  Unity: SetDirection:(-26, -97, 0)
-2026-12-08 14:28:02,286 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(-26,-97,0) SPD:0
-2026-12-08 14:28:02,371 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:02,371 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4937,2952,6) DIR:(-26,-97,0) SPD:300
-2026-12-08 14:28:02,381 [ 1] INFO  Unity: SetDirection:(-5, -100, 0)
-2026-12-08 14:28:02,381 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4936,2947,6) DIR:(-5,-100,0) SPD:300
-2026-12-08 14:28:02,488 [ 1] INFO  Unity: SetDirection:(16, -99, 0)
-2026-12-08 14:28:02,489 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4936,2917,6) DIR:(16,-99,0) SPD:300
-2026-12-08 14:28:02,587 [ 1] INFO  Unity: SetDirection:(36, -93, 0)
-2026-12-08 14:28:02,587 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4942,2887,6) DIR:(36,-93,0) SPD:300
-2026-12-08 14:28:02,682 [ 1] INFO  Unity: SetDirection:(54, -84, 0)
-2026-12-08 14:28:02,682 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4954,2857,6) DIR:(54,-84,0) SPD:300
-2026-12-08 14:28:02,769 [ 1] INFO  Unity: SetDirection:(68, -73, 0)
-2026-12-08 14:28:02,770 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4969,2837,6) DIR:(68,-73,0) SPD:300
-2026-12-08 14:28:02,866 [ 1] INFO  Unity: SetDirection:(82, -57, 0)
-2026-12-08 14:28:02,866 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(4987,2813,6) DIR:(82,-57,0) SPD:300
-2026-12-08 14:28:02,973 [ 1] INFO  Unity: SetDirection:(92, -39, 0)
-2026-12-08 14:28:02,974 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5011,2795,6) DIR:(92,-39,0) SPD:300
-2026-12-08 14:28:03,071 [ 1] INFO  Unity: SetDirection:(98, -20, 0)
-2026-12-08 14:28:03,071 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5041,2783,6) DIR:(98,-20,0) SPD:300
-2026-12-08 14:28:03,223 [ 1] INFO  Unity: SetDirection:(100, -2, 0)
-2026-12-08 14:28:03,224 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5086,2774,6) DIR:(100,-2,0) SPD:300
-2026-12-08 14:28:03,620 [ 1] INFO  Unity: SetDirection:(98, -20, 0)
-2026-12-08 14:28:03,620 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5206,2774,6) DIR:(98,-20,0) SPD:300
-2026-12-08 14:28:03,722 [ 1] INFO  Unity: SetDirection:(92, -38, 0)
-2026-12-08 14:28:03,723 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5236,2768,6) DIR:(92,-38,0) SPD:300
-2026-12-08 14:28:03,808 [ 1] INFO  Unity: SetDirection:(84, -54, 0)
-2026-12-08 14:28:03,808 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5261,2758,6) DIR:(84,-54,0) SPD:300
-2026-12-08 14:28:03,901 [ 1] INFO  Unity: SetDirection:(71, -70, 0)
-2026-12-08 14:28:03,901 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5285,2740,6) DIR:(71,-70,0) SPD:300
-2026-12-08 14:28:04,021 [ 1] INFO  Unity: SetDirection:(58, -82, 0)
-2026-12-08 14:28:04,022 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5313,2712,6) DIR:(58,-82,0) SPD:300
-2026-12-08 14:28:04,399 [ 1] INFO  Unity: BattleManager.SetTarget:[2:恶鬼]
-2026-12-08 14:28:07,497 [ 1] INFO  Unity: SetDirection:(42, -91, 0)
-2026-12-08 14:28:07,497 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5937,1880,6) DIR:(42,-91,0) SPD:300
-2026-12-08 14:28:07,626 [ 1] INFO  Unity: SetDirection:(23, -97, 0)
-2026-12-08 14:28:07,627 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5953,1840,6) DIR:(23,-97,0) SPD:300
-2026-12-08 14:28:07,709 [ 1] INFO  Unity: SetDirection:(6, -100, 0)
-2026-12-08 14:28:07,709 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5958,1815,6) DIR:(6,-100,0) SPD:300
-2026-12-08 14:28:07,816 [ 1] INFO  Unity: SetDirection:(-14, -99, 0)
-2026-12-08 14:28:07,816 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5958,1785,6) DIR:(-14,-99,0) SPD:300
-2026-12-08 14:28:07,961 [ 1] INFO  Unity: SetDirection:(-32, -95, 0)
-2026-12-08 14:28:07,961 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5949,1740,6) DIR:(-32,-95,0) SPD:300
-2026-12-08 14:28:08,363 [ 1] INFO  Unity: SetPosition:(5908, 1671, 6)
-2026-12-08 14:28:08,364 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5908,1671,6) DIR:(-32,-95,0) SPD:300
-2026-12-08 14:28:08,497 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:08,497 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5892,1631,6) DIR:(-32,-95,0) SPD:0
-2026-12-08 14:28:08,617 [ 1] INFO  Unity: SendSkillCast: skill:101 caster:10 target:2 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:08,635 [ 1] INFO  Unity: OnSkillCast: skill:101 caster:10 target:2 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:09,332 [ 1] INFO  Unity: MoveBack
-2026-12-08 14:28:09,332 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5892,1631,6) DIR:(-32,-95,0) SPD:-300
-2026-12-08 14:28:09,798 [ 1] INFO  Unity: SetDirection:(-49, -87, 0)
-2026-12-08 14:28:09,799 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5948,1771,6) DIR:(-49,-87,0) SPD:-300
-2026-12-08 14:28:09,916 [ 1] INFO  Unity: SetDirection:(-65, -76, 0)
-2026-12-08 14:28:09,916 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5962,1799,6) DIR:(-65,-76,0) SPD:-300
-2026-12-08 14:28:09,932 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:09,932 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5965,1803,6) DIR:(-65,-76,0) SPD:0
-2026-12-08 14:28:10,017 [ 1] INFO  Unity: SetDirection:(-79, -61, 0)
-2026-12-08 14:28:10,017 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5965,1803,6) DIR:(-79,-61,0) SPD:0
-2026-12-08 14:28:10,097 [ 1] INFO  Unity: SetDirection:(-89, -46, 0)
-2026-12-08 14:28:10,097 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5965,1803,6) DIR:(-89,-46,0) SPD:0
-2026-12-08 14:28:10,200 [ 1] INFO  Unity: SetDirection:(-96, -29, 0)
-2026-12-08 14:28:10,200 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5965,1803,6) DIR:(-96,-29,0) SPD:0
-2026-12-08 14:28:10,365 [ 1] INFO  Unity: SetDirection:(-99, -11, 0)
-2026-12-08 14:28:10,366 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5965,1803,6) DIR:(-99,-11,0) SPD:0
-2026-12-08 14:28:10,485 [ 1] INFO  Unity: BattleManager.SetTarget:[3:山丘巨人]
-2026-12-08 14:28:10,685 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:10,686 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5965,1803,6) DIR:(-99,-11,0) SPD:300
-2026-12-08 14:28:11,558 [ 1] INFO  Unity: SendSkillCast: skill:102 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:11,583 [ 1] INFO  Unity: OnSkillCast: skill:102 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:11,634 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:11,635 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5680,1746,6) DIR:(-99,-11,0) SPD:0
-2026-12-08 14:28:11,637 [ 1] INFO  Unity: SetPosition:(5685, 1797, 6)
-2026-12-08 14:28:11,637 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5685,1797,6) DIR:(-99,-11,0) SPD:0
-2026-12-08 14:28:12,087 [ 1] INFO  Unity: DoDamage:SkillBridge.Message.NDamageInfo
-2026-12-08 14:28:13,045 [ 1] INFO  Unity: SendSkillCast: skill:103 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:13,111 [ 1] INFO  Unity: OnSkillCast: skill:103 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:13,605 [ 1] INFO  Unity: DoDamage:SkillBridge.Message.NDamageInfo
-2026-12-08 14:28:14,641 [ 1] INFO  Unity: SendSkillCast: skill:101 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:14,750 [ 1] INFO  Unity: OnSkillCast: skill:101 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:16,463 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:16,464 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5685,1797,6) DIR:(-99,-11,0) SPD:300
-2026-12-08 14:28:16,515 [ 1] INFO  Unity: SetDirection:(-96, -29, 0)
-2026-12-08 14:28:16,517 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5670,1794,6) DIR:(-96,-29,0) SPD:300
-2026-12-08 14:28:16,580 [ 1] INFO  Unity: SetPosition:(5674, 1814, 57)
-2026-12-08 14:28:16,580 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5674,1814,57) DIR:(-96,-29,0) SPD:300
-2026-12-08 14:28:16,600 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:16,601 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5669,1813,57) DIR:(-96,-29,0) SPD:0
-2026-12-08 14:28:16,735 [ 1] INFO  Unity: SendSkillCast: skill:104 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:16,836 [ 1] INFO  Unity: OnSkillCast: skill:104 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:16,897 [ 1] INFO  Unity: SetPosition:(5674, 1814, 5)
-2026-12-08 14:28:16,897 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5674,1814,5) DIR:(-96,-29,0) SPD:0
-2026-12-08 14:28:17,331 [ 1] INFO  Unity: DoDamage:SkillBridge.Message.NDamageInfo
-2026-12-08 14:28:18,391 [ 1] INFO  Unity: SendSkillCast: skill:101 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:18,477 [ 1] INFO  Unity: OnSkillCast: skill:101 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:20,016 [ 1] INFO  Unity: SendSkillCast: skill:102 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:20,116 [ 1] INFO  Unity: OnSkillCast: skill:102 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:21,141 [ 1] INFO  Unity: SendSkillCast: skill:103 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:21,200 [ 1] INFO  Unity: OnSkillCast: skill:103 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:21,741 [ 1] INFO  Unity: MoveBack
-2026-12-08 14:28:21,742 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5674,1814,5) DIR:(-96,-29,0) SPD:-300
-2026-12-08 14:28:22,054 [ 1] INFO  Unity: SetDirection:(-89, -46, 0)
-2026-12-08 14:28:22,056 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5769,1833,5) DIR:(-89,-46,0) SPD:-300
-2026-12-08 14:28:22,172 [ 1] INFO  Unity: SetDirection:(-77, -63, 0)
-2026-12-08 14:28:22,173 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5797,1847,5) DIR:(-77,-63,0) SPD:-300
-2026-12-08 14:28:22,254 [ 1] INFO  Unity: SetDirection:(-65, -76, 0)
-2026-12-08 14:28:22,255 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5817,1862,5) DIR:(-65,-76,0) SPD:-300
-2026-12-08 14:28:22,358 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:22,359 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1886,5) DIR:(-65,-76,0) SPD:0
-2026-12-08 14:28:22,359 [ 1] INFO  Unity: SetDirection:(-48, -88, 0)
-2026-12-08 14:28:22,359 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1886,5) DIR:(-48,-88,0) SPD:0
-2026-12-08 14:28:22,459 [ 1] INFO  Unity: SetDirection:(-29, -96, 0)
-2026-12-08 14:28:22,459 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1886,5) DIR:(-29,-96,0) SPD:0
-2026-12-08 14:28:22,542 [ 1] INFO  Unity: SetDirection:(-12, -99, 0)
-2026-12-08 14:28:22,542 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1886,5) DIR:(-12,-99,0) SPD:0
-2026-12-08 14:28:22,658 [ 1] INFO  Unity: SetDirection:(7, -100, 0)
-2026-12-08 14:28:22,659 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1886,5) DIR:(7,-100,0) SPD:0
-2026-12-08 14:28:22,811 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:22,811 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1886,5) DIR:(7,-100,0) SPD:300
-2026-12-08 14:28:23,561 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:23,561 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1661,5) DIR:(7,-100,0) SPD:0
-2026-12-08 14:28:26,685 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:26,685 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5835,1661,5) DIR:(7,-100,0) SPD:300
-2026-12-08 14:28:26,850 [ 1] INFO  Unity: SetPosition:(5842, 1662, 6)
-2026-12-08 14:28:26,850 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5842,1662,6) DIR:(7,-100,0) SPD:300
-2026-12-08 14:28:27,034 [ 1] INFO  Unity: SetPosition:(5842, 1662, 6)
-2026-12-08 14:28:27,035 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5842,1662,6) DIR:(7,-100,0) SPD:300
-2026-12-08 14:28:27,202 [ 1] INFO  Unity: SetPosition:(5841, 1662, 6)
-2026-12-08 14:28:27,202 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5841,1662,6) DIR:(7,-100,0) SPD:300
-2026-12-08 14:28:27,349 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:27,350 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5841,1617,6) DIR:(7,-100,0) SPD:0
-2026-12-08 14:28:27,838 [ 1] INFO  Unity: SetDirection:(25, -97, 0)
-2026-12-08 14:28:27,839 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5841,1617,6) DIR:(25,-97,0) SPD:0
-2026-12-08 14:28:27,986 [ 1] INFO  Unity: SetDirection:(44, -90, 0)
-2026-12-08 14:28:27,986 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5841,1617,6) DIR:(44,-90,0) SPD:0
-2026-12-08 14:28:28,240 [ 1] INFO  Unity: SetDirection:(59, -81, 0)
-2026-12-08 14:28:28,240 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5841,1617,6) DIR:(59,-81,0) SPD:0
-2026-12-08 14:28:28,369 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:28,369 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5841,1617,6) DIR:(59,-81,0) SPD:300
-2026-12-08 14:28:28,403 [ 1] INFO  Unity: SetDirection:(72, -69, 0)
-2026-12-08 14:28:28,403 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5847,1609,6) DIR:(72,-69,0) SPD:300
-2026-12-08 14:28:28,404 [ 1] INFO  Unity: SetPosition:(5841, 1662, 6)
-2026-12-08 14:28:28,404 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5841,1662,6) DIR:(72,-69,0) SPD:300
-2026-12-08 14:28:28,501 [ 1] INFO  Unity: SetDirection:(84, -55, 0)
-2026-12-08 14:28:28,501 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5865,1644,6) DIR:(84,-55,0) SPD:300
-2026-12-08 14:28:28,583 [ 1] INFO  Unity: SetDirection:(92, -39, 0)
-2026-12-08 14:28:28,584 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5885,1629,6) DIR:(92,-39,0) SPD:300
-2026-12-08 14:28:28,585 [ 1] INFO  Unity: SetPosition:(5842, 1662, 6)
-2026-12-08 14:28:28,585 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5842,1662,6) DIR:(92,-39,0) SPD:300
-2026-12-08 14:28:28,689 [ 1] INFO  Unity: SetDirection:(98, -20, 0)
-2026-12-08 14:28:28,689 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5872,1650,6) DIR:(98,-20,0) SPD:300
-2026-12-08 14:28:28,771 [ 1] INFO  Unity: SetPosition:(5852, 1667, 6)
-2026-12-08 14:28:28,771 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5852,1667,6) DIR:(98,-20,0) SPD:300
-2026-12-08 14:28:28,967 [ 1] INFO  Unity: SetDirection:(92, -38, 0)
-2026-12-08 14:28:28,968 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5912,1655,6) DIR:(92,-38,0) SPD:300
-2026-12-08 14:28:29,053 [ 1] INFO  Unity: SetPosition:(5893, 1673, 6)
-2026-12-08 14:28:29,054 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5893,1673,6) DIR:(92,-38,0) SPD:300
-2026-12-08 14:28:29,134 [ 1] INFO  Unity: SendSkillCast: skill:103 caster:10 target:3 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:29,190 [ 1] INFO  Unity: OnSkillCast: skill:103 caster:10 target:3 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:29,269 [ 1] INFO  Unity: SetDirection:(84, -54, 0)
-2026-12-08 14:28:29,269 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5958,1647,6) DIR:(84,-54,0) SPD:300
-2026-12-08 14:28:29,373 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:29,374 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5982,1629,6) DIR:(84,-54,0) SPD:0
-2026-12-08 14:28:29,424 [ 1] INFO  Unity: SetDirection:(73, -68, 0)
-2026-12-08 14:28:29,424 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5982,1629,6) DIR:(73,-68,0) SPD:0
-2026-12-08 14:28:29,519 [ 1] INFO  Unity: SetDirection:(59, -81, 0)
-2026-12-08 14:28:29,520 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5982,1629,6) DIR:(59,-81,0) SPD:0
-2026-12-08 14:28:29,623 [ 1] INFO  Unity: SetDirection:(41, -91, 0)
-2026-12-08 14:28:29,624 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5982,1629,6) DIR:(41,-91,0) SPD:0
-2026-12-08 14:28:29,757 [ 1] INFO  Unity: SetDirection:(24, -97, 0)
-2026-12-08 14:28:29,757 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5982,1629,6) DIR:(24,-97,0) SPD:0
-2026-12-08 14:28:30,023 [ 1] INFO  Unity: SetDirection:(6, -100, 0)
-2026-12-08 14:28:30,023 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5982,1629,6) DIR:(6,-100,0) SPD:0
-2026-12-08 14:28:30,073 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:30,073 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5982,1629,6) DIR:(6,-100,0) SPD:300
-2026-12-08 14:28:30,275 [ 1] INFO  Unity: SetPosition:(5976, 1619, 6)
-2026-12-08 14:28:30,275 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5976,1619,6) DIR:(6,-100,0) SPD:300
-2026-12-08 14:28:30,294 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:30,294 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5976,1614,6) DIR:(6,-100,0) SPD:0
-2026-12-08 14:28:30,458 [ 1] INFO  Unity: SetDirection:(-12, -99, 0)
-2026-12-08 14:28:30,458 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5976,1614,6) DIR:(-12,-99,0) SPD:0
-2026-12-08 14:28:31,007 [ 1] INFO  Unity: BattleManager.SetTarget:[2:恶鬼]
-2026-12-08 14:28:31,907 [ 1] INFO  Unity: SendSkillCast: skill:101 caster:10 target:2 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:32,027 [ 1] INFO  Unity: OnSkillCast: skill:101 caster:10 target:2 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:33,127 [ 1] INFO  Unity: SendSkillCast: skill:102 caster:10 target:2 pos:SkillBridge.Message.NVector3
-2026-12-08 14:28:33,224 [ 1] INFO  Unity: OnSkillCast: skill:102 caster:10 target:2 pos:SkillBridge.Message.NVector3 result:Success
-2026-12-08 14:28:34,348 [ 1] INFO  Unity: MoveBack
-2026-12-08 14:28:34,348 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5976,1614,6) DIR:(-12,-99,0) SPD:-300
-2026-12-08 14:28:34,630 [ 1] INFO  Unity: SetDirection:(-29, -96, 0)
-2026-12-08 14:28:34,630 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(5993,1699,6) DIR:(-29,-96,0) SPD:-300
-2026-12-08 14:28:34,768 [ 1] INFO  Unity: SetDirection:(-46, -89, 0)
-2026-12-08 14:28:34,768 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6001,1739,6) DIR:(-46,-89,0) SPD:-300
-2026-12-08 14:28:34,865 [ 1] INFO  Unity: SetDirection:(-63, -78, 0)
-2026-12-08 14:28:34,865 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6013,1763,6) DIR:(-63,-78,0) SPD:-300
-2026-12-08 14:28:34,966 [ 1] INFO  Unity: SetDirection:(-77, -63, 0)
-2026-12-08 14:28:34,966 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6031,1787,6) DIR:(-77,-63,0) SPD:-300
-2026-12-08 14:28:35,065 [ 1] INFO  Unity: SetDirection:(-89, -46, 0)
-2026-12-08 14:28:35,066 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6055,1805,6) DIR:(-89,-46,0) SPD:-300
-2026-12-08 14:28:35,148 [ 1] INFO  Unity: SetDirection:(-95, -30, 0)
-2026-12-08 14:28:35,149 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6075,1815,6) DIR:(-95,-30,0) SPD:-300
-2026-12-08 14:28:35,236 [ 1] INFO  Unity: SetDirection:(-99, -13, 0)
-2026-12-08 14:28:35,237 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6100,1825,6) DIR:(-99,-13,0) SPD:-300
-2026-12-08 14:28:35,315 [ 1] INFO  Unity: SetDirection:(-100, 5, 0)
-2026-12-08 14:28:35,316 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6125,1830,6) DIR:(-100,5,0) SPD:-300
-2026-12-08 14:28:35,418 [ 1] INFO  Unity: SetDirection:(-97, 25, 0)
-2026-12-08 14:28:35,419 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6155,1830,6) DIR:(-97,25,0) SPD:-300
-2026-12-08 14:28:35,501 [ 1] INFO  Unity: SetDirection:(-91, 42, 0)
-2026-12-08 14:28:35,501 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6180,1825,6) DIR:(-91,42,0) SPD:-300
-2026-12-08 14:28:35,601 [ 1] INFO  Unity: SetDirection:(-80, 60, 0)
-2026-12-08 14:28:35,601 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6210,1813,6) DIR:(-80,60,0) SPD:-300
-2026-12-08 14:28:35,701 [ 1] INFO  Unity: SetDirection:(-66, 75, 0)
-2026-12-08 14:28:35,701 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6234,1795,6) DIR:(-66,75,0) SPD:-300
-2026-12-08 14:28:35,802 [ 1] INFO  Unity: SetDirection:(-52, 85, 0)
-2026-12-08 14:28:35,803 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6252,1771,6) DIR:(-52,85,0) SPD:-300
-2026-12-08 14:28:36,366 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:36,367 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6354,1635,6) DIR:(-52,85,0) SPD:0
-2026-12-08 14:28:36,734 [ 1] INFO  Unity: MoveForward
-2026-12-08 14:28:36,734 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6354,1635,6) DIR:(-52,85,0) SPD:300
-2026-12-08 14:28:38,055 [ 1] INFO  Unity: Stop
-2026-12-08 14:28:38,056 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:10 POS:(6117,1951,6) DIR:(-52,85,0) SPD:0
-2026-12-08 14:28:38,429 [ 1] INFO  Unity: OnDestroy NetworkManager.
-2026-12-08 14:28:38,430 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
+2026-12-14 15:54:49,490 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,491 [ 1] INFO  Unity: There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+2026-12-14 15:54:49,576 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-12-14 15:54:49,615 [ 1] INFO  Unity: SetChannel:Local
+2026-12-14 15:54:49,998 [ 1] INFO  Unity: MoveForward
+2026-12-14 15:54:49,999 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5000,4000,820) DIR:(100,0,0) SPD:300
+2026-12-14 15:54:50,137 [ 1] INFO  Unity: SetDirection:(98, -17, 0)
+2026-12-14 15:54:50,138 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5040,4000,820) DIR:(98,-17,0) SPD:300
+2026-12-14 15:54:50,233 [ 1] INFO  Unity: SetDirection:(94, -35, 0)
+2026-12-14 15:54:50,234 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5070,3994,820) DIR:(94,-35,0) SPD:300
+2026-12-14 15:54:50,318 [ 1] INFO  Unity: SetDirection:(86, -51, 0)
+2026-12-14 15:54:50,319 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5095,3984,820) DIR:(86,-51,0) SPD:300
+2026-12-14 15:54:50,416 [ 1] INFO  Unity: SetDirection:(74, -68, 0)
+2026-12-14 15:54:50,417 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5119,3966,820) DIR:(74,-68,0) SPD:300
+2026-12-14 15:54:50,516 [ 1] INFO  Unity: SetDirection:(58, -81, 0)
+2026-12-14 15:54:50,517 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5143,3948,820) DIR:(58,-81,0) SPD:300
+2026-12-14 15:54:50,601 [ 1] INFO  Unity: SetDirection:(43, -90, 0)
+2026-12-14 15:54:50,601 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5158,3928,820) DIR:(43,-90,0) SPD:300
+2026-12-14 15:54:50,683 [ 1] INFO  Unity: SetDirection:(27, -96, 0)
+2026-12-14 15:54:50,684 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5168,3903,820) DIR:(27,-96,0) SPD:300
+2026-12-14 15:54:50,767 [ 1] INFO  Unity: SetDirection:(10, -100, 0)
+2026-12-14 15:54:50,768 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5173,3878,820) DIR:(10,-100,0) SPD:300
+2026-12-14 15:54:50,856 [ 1] INFO  Unity: SetDirection:(-8, -100, 0)
+2026-12-14 15:54:50,857 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5178,3853,820) DIR:(-8,-100,0) SPD:300
+2026-12-14 15:54:50,952 [ 1] INFO  Unity: SetDirection:(-28, -96, 0)
+2026-12-14 15:54:50,952 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5178,3823,820) DIR:(-28,-96,0) SPD:300
+2026-12-14 15:54:51,037 [ 1] INFO  Unity: SetDirection:(-45, -90, 0)
+2026-12-14 15:54:51,037 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5173,3798,820) DIR:(-45,-90,0) SPD:300
+2026-12-14 15:54:51,136 [ 1] INFO  Unity: SetDirection:(-62, -78, 0)
+2026-12-14 15:54:51,136 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5161,3768,820) DIR:(-62,-78,0) SPD:300
+2026-12-14 15:54:51,239 [ 1] INFO  Unity: SetDirection:(-76, -65, 0)
+2026-12-14 15:54:51,239 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5143,3744,820) DIR:(-76,-65,0) SPD:300
+2026-12-14 15:54:51,388 [ 1] INFO  Unity: SetDirection:(-86, -50, 0)
+2026-12-14 15:54:51,389 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(5107,3717,820) DIR:(-86,-50,0) SPD:300
+2026-12-14 15:54:52,020 [ 1] INFO  Unity: SetDirection:(-76, -65, 0)
+2026-12-14 15:54:52,021 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4955,3603,820) DIR:(-76,-65,0) SPD:300
+2026-12-14 15:54:54,241 [ 1] INFO  Unity: SetDirection:(-86, -50, 0)
+2026-12-14 15:54:54,243 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4423,3204,820) DIR:(-86,-50,0) SPD:300
+2026-12-14 15:54:54,679 [ 1] INFO  Unity: Stop
+2026-12-14 15:54:54,679 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4319,3126,820) DIR:(-86,-50,0) SPD:0
+2026-12-14 15:54:54,696 [ 1] INFO  Unity: MoveForward
+2026-12-14 15:54:54,697 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4319,3126,820) DIR:(-86,-50,0) SPD:300
+2026-12-14 15:54:55,446 [ 1] INFO  Unity: SetDirection:(-94, -33, 0)
+2026-12-14 15:54:55,446 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4139,2991,820) DIR:(-94,-33,0) SPD:300
+2026-12-14 15:54:56,281 [ 1] INFO  Unity: SetDirection:(-99, -16, 0)
+2026-12-14 15:54:56,282 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3889,2891,820) DIR:(-99,-16,0) SPD:300
+2026-12-14 15:54:56,516 [ 1] INFO  Unity: SetPosition:(3824, 2925, 804)
+2026-12-14 15:54:56,517 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3824,2925,804) DIR:(-99,-16,0) SPD:300
+2026-12-14 15:55:00,637 [ 1] INFO  Unity: SetPosition:(2599, 2727, 804)
+2026-12-14 15:55:00,638 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2599,2727,804) DIR:(-99,-16,0) SPD:300
+2026-12-14 15:55:01,004 [ 1] INFO  Unity: Stop
+2026-12-14 15:55:01,005 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2489,2705,804) DIR:(-99,-16,0) SPD:0
+2026-12-14 15:55:01,374 [ 1] INFO  Unity: MoveForward
+2026-12-14 15:55:01,375 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2489,2705,804) DIR:(-99,-16,0) SPD:300
+2026-12-14 15:55:03,664 [ 1] INFO  Unity: TeleproterObject: Character [111] Enter Teleporter [3:主城传入点1]
+2026-12-14 15:55:03,760 [ 1] INFO  Unity: SetDirection:(-100, 2, 0)
+2026-12-14 15:55:03,761 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(1774,2562,804) DIR:(-100,2,0) SPD:300
+2026-12-14 15:55:06,084 [ 1] INFO  Unity: SetDirection:(-99, -16, 0)
+2026-12-14 15:55:06,085 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(1079,2562,804) DIR:(-99,-16,0) SPD:300
+2026-12-14 15:55:06,366 [ 1] INFO  Unity: SetPosition:(1000, 2595, 804)
+2026-12-14 15:55:06,366 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(1000,2595,804) DIR:(-99,-16,0) SPD:300
+2026-12-14 15:55:07,403 [ 1] INFO  Unity: Stop
+2026-12-14 15:55:07,404 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(690,2533,804) DIR:(-99,-16,0) SPD:0
+2026-12-14 15:55:07,752 [ 1] INFO  Unity: MoveForward
+2026-12-14 15:55:07,753 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(690,2533,804) DIR:(-99,-16,0) SPD:300
+2026-12-14 15:55:07,940 [ 1] INFO  Unity: TeleproterObject: Character [111] Enter Teleporter [1:主城->野外]
+2026-12-14 15:55:07,940 [ 1] INFO  Unity: MapTeleportRequest :teleporterID:1
+2026-12-14 15:55:07,953 [ 1] INFO  Unity: OnMapCharacterLeave: CharID: 1
+2026-12-14 15:55:07,954 [ 1] INFO  Unity: RemoveCharacter: 1
+2026-12-14 15:55:07,956 [ 1] INFO  Unity: OnMapCharacterEnter:Map:2 Count:1
+2026-12-14 15:55:07,956 [ 1] INFO  Unity: AddCharacter:1:111 Map:2 Entity:1
+2026-12-14 15:55:07,962 [ 1] INFO  Unity: LoadLevel: Map01
+2026-12-14 15:55:08,109 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(2850, 3971, 65) DIR:(100, 0, 0) SPD:300 
+2026-12-14 15:55:08,110 [ 1] INFO  Unity: SetPosition:(2850, 3971, 802)
+2026-12-14 15:55:08,110 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2850,3971,802) DIR:(100,0,0) SPD:300
+2026-12-14 15:55:08,119 [ 1] INFO  Unity: MoveForward
+2026-12-14 15:55:08,119 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2855,3971,802) DIR:(100,0,0) SPD:300
+2026-12-14 15:55:08,340 [ 1] INFO  Unity: LevelLoadCompleted:1
+2026-12-14 15:55:08,342 [ 1] INFO  Unity: Stop
+2026-12-14 15:55:08,342 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2915,3971,802) DIR:(100,0,0) SPD:0
+2026-12-14 15:55:08,664 [ 1] INFO  Unity: SetPosition:(2909, 3971, 752)
+2026-12-14 15:55:08,664 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2909,3971,752) DIR:(100,0,0) SPD:0
+2026-12-14 15:55:08,797 [ 1] INFO  Unity: SetPosition:(2909, 3971, 700)
+2026-12-14 15:55:08,798 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2909,3971,700) DIR:(100,0,0) SPD:0
+2026-12-14 15:55:08,915 [ 1] INFO  Unity: SetPosition:(2909, 3971, 641)
+2026-12-14 15:55:08,915 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2909,3971,641) DIR:(100,0,0) SPD:0
+2026-12-14 15:55:08,965 [ 1] INFO  Unity: MoveForward
+2026-12-14 15:55:08,966 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2909,3971,641) DIR:(100,0,0) SPD:300
+2026-12-14 15:55:09,001 [ 1] INFO  Unity: SetPosition:(2924, 3971, 590)
+2026-12-14 15:55:09,001 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2924,3971,590) DIR:(100,0,0) SPD:300
+2026-12-14 15:55:09,083 [ 1] INFO  Unity: SetPosition:(2950, 3971, 533)
+2026-12-14 15:55:09,083 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2950,3971,533) DIR:(100,0,0) SPD:300
+2026-12-14 15:55:09,117 [ 1] INFO  Unity: SetDirection:(98, -19, 0)
+2026-12-14 15:55:09,117 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2960,3971,533) DIR:(98,-19,0) SPD:300
+2026-12-14 15:55:09,150 [ 1] INFO  Unity: SetPosition:(2971, 3969, 482)
+2026-12-14 15:55:09,151 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2971,3969,482) DIR:(98,-19,0) SPD:300
+2026-12-14 15:55:09,215 [ 1] INFO  Unity: SetDirection:(93, -37, 0)
+2026-12-14 15:55:09,216 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2991,3965,482) DIR:(93,-37,0) SPD:300
+2026-12-14 15:55:09,217 [ 1] INFO  Unity: SetPosition:(2991, 3965, 427)
+2026-12-14 15:55:09,217 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(2991,3965,427) DIR:(93,-37,0) SPD:300
+2026-12-14 15:55:09,284 [ 1] INFO  Unity: SetPosition:(3010, 3957, 367)
+2026-12-14 15:55:09,285 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3010,3957,367) DIR:(93,-37,0) SPD:300
+2026-12-14 15:55:09,316 [ 1] INFO  Unity: SetDirection:(83, -55, 0)
+2026-12-14 15:55:09,316 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3020,3953,367) DIR:(83,-55,0) SPD:300
+2026-12-14 15:55:09,350 [ 1] INFO  Unity: SetPosition:(3029, 3948, 303)
+2026-12-14 15:55:09,351 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3029,3948,303) DIR:(83,-55,0) SPD:300
+2026-12-14 15:55:09,403 [ 1] INFO  Unity: SetPosition:(3041, 3939, 252)
+2026-12-14 15:55:09,403 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3041,3939,252) DIR:(83,-55,0) SPD:300
+2026-12-14 15:55:09,414 [ 1] INFO  Unity: SetDirection:(72, -69, 0)
+2026-12-14 15:55:09,414 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3045,3936,252) DIR:(72,-69,0) SPD:300
+2026-12-14 15:55:09,451 [ 1] INFO  Unity: SetPosition:(3053, 3929, 199)
+2026-12-14 15:55:09,452 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3053,3929,199) DIR:(72,-69,0) SPD:300
+2026-12-14 15:55:09,499 [ 1] INFO  Unity: SetPosition:(3064, 3919, 143)
+2026-12-14 15:55:09,499 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3064,3919,143) DIR:(72,-69,0) SPD:300
+2026-12-14 15:55:09,551 [ 1] INFO  Unity: TeleproterObject: Character [111] Enter Teleporter [6:野外传入点]
+2026-12-14 15:55:09,552 [ 1] INFO  Unity: SetPosition:(3076, 3908, 85)
+2026-12-14 15:55:09,552 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3076,3908,85) DIR:(72,-69,0) SPD:300
+2026-12-14 15:55:09,599 [ 1] INFO  Unity: SetPosition:(3087, 3897, 24)
+2026-12-14 15:55:09,600 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3087,3897,24) DIR:(72,-69,0) SPD:300
+2026-12-14 15:55:10,104 [ 1] INFO  Unity: SetDirection:(83, -55, 0)
+2026-12-14 15:55:10,104 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3207,3807,24) DIR:(83,-55,0) SPD:300
+2026-12-14 15:55:10,253 [ 1] INFO  Unity: SetDirection:(92, -39, 0)
+2026-12-14 15:55:10,254 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3243,3780,24) DIR:(92,-39,0) SPD:300
+2026-12-14 15:55:11,603 [ 1] INFO  Unity: SetPosition:(3602, 3614, 4)
+2026-12-14 15:55:11,603 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(3602,3614,4) DIR:(92,-39,0) SPD:300
+2026-12-14 15:55:13,006 [ 1] INFO  Unity: SetDirection:(83, -55, 0)
+2026-12-14 15:55:13,007 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4022,3446,4) DIR:(83,-55,0) SPD:300
+2026-12-14 15:55:15,280 [ 1] INFO  Unity: SetDirection:(92, -40, 0)
+2026-12-14 15:55:15,280 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4566,3038,4) DIR:(92,-40,0) SPD:300
+2026-12-14 15:55:15,414 [ 1] INFO  Unity: SetDirection:(97, -23, 0)
+2026-12-14 15:55:15,415 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4606,3022,4) DIR:(97,-23,0) SPD:300
+2026-12-14 15:55:15,927 [ 1] INFO  Unity: SetDirection:(91, -42, 0)
+2026-12-14 15:55:15,928 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4761,2991,4) DIR:(91,-42,0) SPD:300
+2026-12-14 15:55:16,027 [ 1] INFO  Unity: SetDirection:(80, -60, 0)
+2026-12-14 15:55:16,027 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4791,2979,4) DIR:(80,-60,0) SPD:300
+2026-12-14 15:55:16,134 [ 1] INFO  Unity: SetDirection:(66, -75, 0)
+2026-12-14 15:55:16,134 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4815,2961,4) DIR:(66,-75,0) SPD:300
+2026-12-14 15:55:16,199 [ 1] INFO  Unity: Stop
+2026-12-14 15:55:16,199 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4827,2945,4) DIR:(66,-75,0) SPD:0
+2026-12-14 15:55:16,261 [ 1] INFO  Unity: SetDirection:(51, -86, 0)
+2026-12-14 15:55:16,261 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4827,2945,4) DIR:(51,-86,0) SPD:0
+2026-12-14 15:55:39,436 [ 1] INFO  Unity: OnMapCharacterEnter:Map:2 Count:1
+2026-12-14 15:55:39,436 [ 1] INFO  Unity: AddCharacter:0:恶鬼 Map:2 Entity:2
+2026-12-14 15:55:39,521 [ 1] INFO  Unity: OnMapCharacterEnter:Map:2 Count:1
+2026-12-14 15:55:39,523 [ 1] INFO  Unity: AddCharacter:0:山丘巨人 Map:2 Entity:3
+2026-12-14 15:55:39,568 [ 1] INFO  Unity: OnMapCharacterEnter:Map:2 Count:1
+2026-12-14 15:55:39,568 [ 1] INFO  Unity: AddCharacter:0:小恶魔 Map:2 Entity:4
+2026-12-14 15:55:39,597 [ 1] INFO  Unity: OnMapCharacterEnter:Map:2 Count:1
+2026-12-14 15:55:39,597 [ 1] INFO  Unity: AddCharacter:0:死神 Map:2 Entity:5
+2026-12-14 15:55:44,225 [ 1] INFO  Unity: MoveBack
+2026-12-14 15:55:44,226 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4827,2945,4) DIR:(51,-86,0) SPD:-300
+2026-12-14 15:55:44,227 [ 1] INFO  Unity: SetPosition:(4799, 2987, 10)
+2026-12-14 15:55:44,227 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4799,2987,10) DIR:(51,-86,0) SPD:-300
+2026-12-14 15:55:44,503 [ 1] INFO  Unity: Stop
+2026-12-14 15:55:44,503 [ 1] INFO  Unity: MapEntityUpdateRequest :ID:1 POS:(4748,3055,10) DIR:(51,-86,0) SPD:0
+2026-12-14 15:55:44,783 [ 1] INFO  Unity: BattleManager.SetTarget:[4:小恶魔]
+2026-12-14 15:55:45,720 [ 1] INFO  Unity: SendSkillCast: skill:301 caster:1 target:4 pos:SkillBridge.Message.NVector3
+2026-12-14 15:55:45,787 [ 1] INFO  Unity: OnSkillCast: skill:301 caster:1 target:4 pos:SkillBridge.Message.NVector3 result:Success
+2026-12-14 15:55:48,355 [ 1] INFO  Unity: SendSkillCast: skill:302 caster:1 target:4 pos:SkillBridge.Message.NVector3
+2026-12-14 15:55:48,399 [ 1] INFO  Unity: OnSkillCast: skill:302 caster:1 target:4 pos:SkillBridge.Message.NVector3 result:Success
+2026-12-14 15:55:58,468 [ 1] INFO  Unity: SendSkillCast: skill:304 caster:1 target:4 pos:SkillBridge.Message.NVector3
+2026-12-14 15:55:58,487 [ 1] INFO  Unity: OnSkillCast: skill:304 caster:1 target:4 pos:SkillBridge.Message.NVector3 result:Success
+2026-12-14 15:56:05,977 [ 1] INFO  Unity: Character_1_111 OnDestroy :ID:1 POS:(4748, 3055, 10) DIR:(51, -86, 0) SPD:0 
+2026-12-14 15:56:05,977 [ 1] INFO  Unity: Character_0_恶鬼 OnDestroy :ID:2 POS:(5887, 1573, 7) DIR:(9, 100, 0) SPD:0 
+2026-12-14 15:56:05,977 [ 1] INFO  Unity: Character_0_山丘巨人 OnDestroy :ID:3 POS:(5540, 1682, 4) DIR:(20, 98, 0) SPD:0 
+2026-12-14 15:56:05,977 [ 1] INFO  Unity: Character_0_小恶魔 OnDestroy :ID:4 POS:(4775, 2865, 14) DIR:(-30, 95, 0) SPD:0 
+2026-12-14 15:56:05,978 [ 1] INFO  Unity: Character_0_死神 OnDestroy :ID:5 POS:(5683, 4173, 0) DIR:(28, -96, 0) SPD:0 
+2026-12-14 15:56:05,978 [ 1] INFO  Unity: OnDestroy NetworkManager.
+2026-12-14 15:56:05,978 [ 1] WARN  Unity: CloseConnection(), errorCode: 1007
 UnityEngine.Debug:LogWarning(Object)
 Network.NetClient:CloseConnection(Int32) (at Assets/Scripts/Network/NetClient.cs:177)
 Network.NetClient:OnDestroy() (at Assets/Scripts/Network/NetClient.cs:172)
 
-2026-12-08 14:28:38,431 [ 1] INFO  Unity: Character_3_222 OnDestroy :ID:10 POS:(6117, 1951, 6) DIR:(-52, 85, 0) SPD:0 
-2026-12-08 14:28:38,431 [ 1] INFO  Unity: Character_0_恶鬼 OnDestroy :ID:2 POS:(5887, 1573, 7) DIR:(9, 100, 0) SPD:0 
-2026-12-08 14:28:38,431 [ 1] INFO  Unity: Character_0_山丘巨人 OnDestroy :ID:3 POS:(5540, 1682, 4) DIR:(20, 98, 0) SPD:0 
-2026-12-08 14:28:38,431 [ 1] INFO  Unity: Character_0_小恶魔 OnDestroy :ID:4 POS:(4775, 2865, 14) DIR:(-30, 95, 0) SPD:0 
-2026-12-08 14:28:38,431 [ 1] INFO  Unity: Character_0_死神 OnDestroy :ID:5 POS:(5683, 4173, 0) DIR:(28, -96, 0) SPD:0 
