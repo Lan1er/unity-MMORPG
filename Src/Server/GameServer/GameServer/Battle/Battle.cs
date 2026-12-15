@@ -1,4 +1,5 @@
-﻿using GameServer.Entities;
+﻿using GameServer.Core;
+using GameServer.Entities;
 using GameServer.Managers;
 using GameServer.Models;
 using Network;
@@ -17,6 +18,7 @@ namespace GameServer.Battle
 
         Dictionary<int,Creature> AllUnits = new Dictionary<int, Creature>();
         Queue<NSkillCastInfo> Actions = new Queue<NSkillCastInfo>();
+        List<NSkillHitInfo> Hits = new List<NSkillHitInfo>();
         List<Creature> DeathPool = new List<Creature>();
 
         public Battle(Map map)
@@ -38,12 +40,25 @@ namespace GameServer.Battle
 
         internal void Update()
         {
+            this.Hits.Clear();
             if(this.Actions.Count > 0)
             {
                 NSkillCastInfo skillCast = this.Actions.Dequeue();
                 this.ExecuteAction(skillCast);
             }
             this.UpdateUnits();
+            this.BroadcastHitsMessage();  
+        }
+
+        private void BroadcastHitsMessage()
+        {
+            if(this.Hits.Count == 0) return;
+            NetMessageResponse message = new NetMessageResponse();
+            message.skillHits = new SkillHitResponse();
+            message.skillHits.Hits.AddRange(this.Hits);
+            message.skillHits.Result = Result.Success;
+            message.skillHits.Errormsg = "";
+            this.Map.BroadcastBattleResponse(message);
         }
 
         public void JoinBattle(Creature unit)
@@ -88,6 +103,24 @@ namespace GameServer.Battle
             {
                 this.LeaveBattle(unit);
             }
+        }
+
+        internal List<Creature> FindUnitsInRange(Vector3Int pos, int range)
+        {
+            List<Creature> result = new List<Creature>();
+            foreach(var unit in this.AllUnits)
+            {
+                if(unit.Value.Distance(pos) < range)
+                {
+                    result.Add(unit.Value);
+                }
+            }
+            return result;
+        }
+
+        public void AddHitInfo(NSkillHitInfo hit)
+        {
+            this.Hits.Add(hit);
         }
     }
 }

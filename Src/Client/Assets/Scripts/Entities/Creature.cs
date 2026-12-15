@@ -144,5 +144,16 @@ namespace Entities
             this.Attributes.HP -= damage.Damage;
             this.PlayAnim("Hurt");
         }
+
+        internal void DoSkillHit(int skillId, int hitId, List<NDamageInfo> damages)
+        {
+            var skill = this.SkillMgr.GetSkill(skillId);
+            skill.DoHit(hitId, damages);    
+        }
+
+        internal int Distance(Creature target)
+        {
+            return (int)Vector3Int.Distance(this.position,target.position);
+        }
     }
 }

@@ -102,6 +102,8 @@ namespace GameServer.Models
                 this.SendCharacterLeaveMap(kv.Value.connection, cha);
             }
             this.MapCharacters.Remove(cha.Id);
+
+            this.Battle.LeaveBattle(cha);
         }
 
         private void SendCharacterLeaveMap(NetConnection<NetSession> conn, Character character)
@@ -145,7 +147,10 @@ namespace GameServer.Models
         {
             foreach(var kv in this.MapCharacters)
             {
-                kv.Value.connection.Session.Response.skillCast = response.skillCast;
+                if(response.skillCast != null)
+                    kv.Value.connection.Session.Response.skillCast = response.skillCast;
+                if(response.skillHits != null) 
+                    kv.Value.connection.Session.Response.skillHits = response.skillHits;
                 kv.Value.connection.SendResponse();
             }
         }

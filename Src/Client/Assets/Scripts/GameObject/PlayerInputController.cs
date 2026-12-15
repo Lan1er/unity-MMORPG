@@ -28,7 +28,7 @@ public class PlayerInputController : MonoBehaviour {
     // Use this for initialization
     void Start () {
         state = SkillBridge.Message.CharacterState.Idle;
-        if(this.character == null)
+        /*if(this.character == null)
         {
             DataManager.Instance.Load();
             NCharacterInfo cinfo = new NCharacterInfo();
@@ -45,7 +45,7 @@ public class PlayerInputController : MonoBehaviour {
             this.character = new Character(cinfo);
 
             if (entityController != null) entityController.entity = this.character;
-        }
+        }*/
         if(agent == null)
         {
             agent = this.gameObject.AddComponent<NavMeshAgent>();
