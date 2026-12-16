@@ -1617,6 +1617,9 @@ namespace SkillBridge.Message
         [global::ProtoBuf.ProtoMember(4, Name = @"damages")]
         public global::System.Collections.Generic.List<NDamageInfo> Damages { get; } = new global::System.Collections.Generic.List<NDamageInfo>();
 
+        [global::ProtoBuf.ProtoMember(5)]
+        public bool isBullet { get; set; }
+
     }
 
     [global::ProtoBuf.ProtoContract()]

@@ -792,6 +792,7 @@ message NSkillHitInfo
 	int32 casterId = 2;
 	int32 hitId = 3;
 	repeated NDamageInfo damages = 4;
+	bool isBullet = 5;
 }
 
 message SkillCastRequest
